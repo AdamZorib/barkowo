@@ -70,11 +70,21 @@ Tak podaje opracowanie Adama Kisielowskiego. Nie wskazuje ono jednak dokumentu, 
 
 ### Dwa stare dokumenty z młyna
 
-Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Wiemy o tym dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
+Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Na to potwierdzenie powołał się jeszcze młynarz w 1664 roku. Płacił dwadzieścia florenów czynszu. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) O sprzedaży wiemy dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
 
 ### Wojna i zaraza
 
-W latach 1655–1660 najazd szwedzki i zaraza spustoszyły wieś. Wiele gospodarstw spłonęło, pola leżały odłogiem. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Ponad sto lat później, w lutym 1773 roku, pruscy urzędnicy naliczyli w Barkowie tylko 203 osoby. Dwie trzecie było katolikami, jedna trzecia luteranami. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+W latach 1655–1660 najazd szwedzki i zaraza spustoszyły wieś. Wiele gospodarstw spłonęło, pola leżały odłogiem. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
+
+W 1664 roku przyjechali urzędnicy króla i policzyli, co zostało. [Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało tu trzydziestu. Zostało dwóch. Czterech innych miało po pół gospodarstwa. „Drugi gburstwa pusto leżą”, zapisali. Były trzy karczmy i wszystkie trzy „spustoszały”. Kur, gęsi i jajek od półgospodarzy nikt jeszcze nie brał. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Teraz jest gburow 2”](assets/wies1664.webp)
+
+Opis wsi „Barkienfeldt” po wojnie ze Szwedami, druk z 1938 roku. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Dwaj sołtysi pokazali prawo krzyżackie. Urzędnik zapisał przy nim rok 1357. Przywilej, który znamy, jest o dziesięć lat starszy, więc to może być pomyłka. Mieszkał tu też borowy. Pilnował puszczy i używał pustej włóki, „nic z niej nie płacąc”. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Ponad sto lat później, w lutym 1773 roku, pruscy urzędnicy naliczyli w Barkowie tylko 203 osoby. Dwie trzecie było katolikami, jedna trzecia luteranami. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 ## 1772–1871 · Szosa, jabłka i nocna poczta
 
@@ -154,9 +164,9 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 
 ![Spis z 1910 roku](assets/g1910.webp)
 
-811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [80](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
+811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [81](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
-Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [80](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [81](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Profesor na Wielkim Jeziorze
 
@@ -322,6 +332,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1655–1660** — Najazd szwedzki i zaraza. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
+**1664** — Z trzydziestu gburów zostało dwóch. Trzy karczmy stoją puste. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 **23 II 1773** — Pruski kataster: 203 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 **1779** — Najstarsza wzmianka o szkole. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
@@ -486,7 +498,7 @@ W niemieckich wykazach szukaj zestawu *Barkenfelde, Kreis Schlochau*. Urząd st
 
 Ewangelicy należeli kolejno do Bińcza, Olszanowa i od końca dziewiętnastego wieku do parafii w samym Barkowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jej księgi zaczynają się około 1890 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Katolicy należeli do Człuchowa, a później do Chrząstowa. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -816,10 +828,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 78. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 6 „Barkenfelde”: 782 osoby, 84 domy, 404 urodzone na miejscu; w 1867 roku 767 osób. — Odczyt ze skanu · XII 2026
 
-79. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+79. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 168 (obraz 186): „Wieś Barkienfeldt”, cały opis; s. 176 (obraz 194): „Młyn Barkienfeldski”. — Odczyt ze skanu · XII 2026
+
+80. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy stanu cywilnego, parafie i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
-80. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
+81. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
