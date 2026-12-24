@@ -116,9 +116,9 @@ Gazeta dodała, że był w kwiecie wieku. I że wystarczyło przed pracą obej
 
 Toruńska gazeta z 14 kwietnia 1869 roku przedrukowała tę wiadomość z grudziądzkiego „Geselligera”. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
 
-### Wieś w 1868 roku
+### Wieś w 1871 roku
 
-W książce z 1868 roku Barkowo ma 76 domów i 686 mieszkańców: 360 katolików i 319 ewangelików. W młynie mieszka osobno 25 osób. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) Obie grupy były więc prawie równe, a dzieci chodziły do jednej szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=438) Kościół stał jednak tylko jeden, katolicki.
+W grudniu 1867 roku Barkowo miało 767 mieszkańców, a cztery lata później 782. W 1871 roku żyło tu 402 ewangelików, 372 katolików i 8 Żydów. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Obie grupy były więc prawie równe, a dzieci chodziły do jednej szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=438) Kościół stał jednak tylko jeden, katolicki.
 
 ## 1871–1918 · Dolina łąk, jeziora i nowy kościół
 
@@ -154,9 +154,9 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 
 ![Spis z 1910 roku](assets/g1910.webp)
 
-811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [79](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
+811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [80](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
-Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [79](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [80](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Profesor na Wielkim Jeziorze
 
@@ -280,7 +280,7 @@ Od 1991 roku grekokatolicy mają własną cerkiew w Człuchowie. Do Barkowa je
 
 Jesienią 1966 roku reporter „Głosu Koszalińskiego” obejrzał na końcu wsi dwie zagrody. Paweł Śledź miał około dziesięciu hektarów, Eliasz Serbin dwa. Obaj postawili w tym roku jednakowe budynki dla krów i koni, murowane, pod czerwoną dachówką. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346)
 
-Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo Polnicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
+Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo [Polnicy](https://adamzorib.github.io/polnica/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
 
 ### Boisko pod asfaltem
 
@@ -298,7 +298,7 @@ Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę pi�
 
 ### Po roku 2000
 
-W 2002 roku podzielono się szkołami. Podstawówka została w Stołcznie, a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
 29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
 
@@ -336,9 +336,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1867** — Poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332)
 
-**1868** — 76 domów i 686 mieszkańców, młyn osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
-
 **III 1869** — Śmierć gospodarza Berndta w dole marglowym. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
+
+**1871** — 84 domy i 782 mieszkańców. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 **1878** — 805 mieszkańców i cegielnia. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83)
 
@@ -412,13 +412,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Barkowie?
 
-*Liczby dotyczą całej wsi, chyba że piszemy inaczej. W 1868 roku młyn liczono osobno*
+*Liczby dotyczą całej wsi, chyba że piszemy inaczej. W książce z 1868 roku młyn policzono osobno*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1773 | 203 | Pruski kataster podatkowy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
 | 1818 | 248 | 37 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
-| 1868 | 686 | 76 domów. W młynie dodatkowo 25 osób. Data wydania książki, liczby są trochę starsze. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| przed 1867 | 686 | 76 domów. W młynie dodatkowo 25 osób. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| 1867 | 767 | Spis powszechny. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 782 | 84 domy. 402 ewangelików, 372 katolików, 8 Żydów. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1878 | 805 | Opis pocztowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83) |
 | 1885 | 918 | 97 domów. Najwięcej w znanych nam spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 769 | 94 domy. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -484,7 +486,7 @@ W niemieckich wykazach szukaj zestawu *Barkenfelde, Kreis Schlochau*. Urząd st
 
 Ewangelicy należeli kolejno do Bińcza, Olszanowa i od końca dziewiętnastego wieku do parafii w samym Barkowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jej księgi zaczynają się około 1890 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Katolicy należeli do Człuchowa, a później do Chrząstowa. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -530,7 +532,7 @@ Najbliższa stacja w stronę Szczecinka. W latach pięćdziesiątych grekokato
 
 Jedna z pięciu wsi nowej parafii ewangelickiej z 1893 roku. W 1942 roku telefony łączyła centrala w Barkowie. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Słupia](https://adamzorib.github.io/slupia/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
@@ -558,7 +560,7 @@ Jedynka na mapie to numer szosy. Zajęcie wsi w lutym 1945 roku przecięło t�
 
 ### Młyn (Barkenfeldermühle)
 
-Dziś Barkówko. W 1868 roku mieszkało tu 25 osób. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+Dziś Barkówko. W latach sześćdziesiątych XIX wieku mieszkało tu 25 osób. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
 
 ### Most na strumieniu (Haakenfließ)
 
@@ -811,10 +813,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 77. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Barkowo: 61 rodzin polskich i 46 ukraińskich. — Odczyt ze skanu · XII 2026
 
-78. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+78. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   S. 482–483, nr 6 „Barkenfelde”: 782 osoby, 84 domy, 404 urodzone na miejscu; w 1867 roku 767 osób. — Odczyt ze skanu · XII 2026
+
+79. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy stanu cywilnego, parafie i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
-79. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
+80. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
