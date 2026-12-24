@@ -154,9 +154,9 @@ Dziesięć lat później jest o 149 osób mniej. [33](https://www.digitale-sam
 
 ![Spis z 1910 roku](assets/g1910.webp)
 
-811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [74](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
+811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [75](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
-Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [74](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [29](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [75](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [29](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Profesor na Wielkim Jeziorze
 
@@ -260,7 +260,7 @@ Od 1954 roku Barkowo miało własną radę dla kilku wsi. Od końca 1959 roku 
 
 ### Msza po ukraińsku
 
-Wśród nowych mieszkańców byli Ukraińcy, przesiedleni w 1947 roku z południowego wschodu Polski. Wielu z nich należało do Kościoła greckokatolickiego, którego państwo długo nie uznawało. W latach pięćdziesiątych chodzili pieszo na nabożeństwa do Bińcza. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+Wśród nowych mieszkańców byli Ukraińcy, przesiedleni w 1947 roku z południowego wschodu Polski. We wrześniu tego roku było ich tu 46 rodzin, a polskich 61. [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu z nich należało do Kościoła greckokatolickiego, którego państwo długo nie uznawało. W latach pięćdziesiątych chodzili pieszo na nabożeństwa do Bińcza. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 Od 1961 roku msze we wschodnim obrządku odprawiano w kościele w Barkowie. Według innego źródła zaczęło się to rok wcześniej. Księża dojeżdżali z Wałcza, Białego Boru i Koszalina, wierni z całej okolicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Nie zawsze było zgodnie. 12 kwietnia 1969 roku miejscowy proboszcz odmówił przyjezdnemu księdzu klucza. Oddał go dopiero, gdy wstawili się za nim wierni. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) W styczniu 1970 roku urządzono we wsi „małankę”, ukraińską zabawę noworoczną. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70182)
 
@@ -370,6 +370,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Urzędowa nazwa Barkowo. [47](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
+**14 IX 1947** — 61 rodzin polskich i 46 ukraińskich. [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 **31 XII 1959** — Bińcze przyłączone do gromady Barkowo. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **1961** — Początek nabożeństw greckokatolickich. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
@@ -468,7 +470,7 @@ W niemieckich wykazach szukaj zestawu *Barkenfelde, Kreis Schlochau*. Urząd st
 
 Ewangelicy należeli kolejno do Bińcza, Olszanowa i od końca dziewiętnastego wieku do parafii w samym Barkowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jej księgi zaczynają się około 1890 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Katolicy należeli do Człuchowa, a później do Chrząstowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -780,10 +782,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
    Popularny magazyn w języku francuskim, bez przypisów. 24 II 1945 roku batalion Obitza pod Barkowem. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+73. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Barkowo: 61 rodzin polskich i 46 ukraińskich. — Odczyt ze skanu · XII 2026
+
+74. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy stanu cywilnego, parafie i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
-74. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
+75. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
