@@ -164,9 +164,9 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 
 ![Spis z 1910 roku](assets/g1910.webp)
 
-811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [81](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
+811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [82](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
-Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [81](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [82](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Profesor na Wielkim Jeziorze
 
@@ -439,6 +439,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 741 | 95 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 811 | 102 domy. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 801 | 419 katolików i 380 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
+| 1933 | 902 | Spis powszechny. Cała gmina. [80](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 808 | 177 gospodarstw domowych. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
 | 2021 | 370 | Spis powszechny. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
 
@@ -498,7 +499,7 @@ W niemieckich wykazach szukaj zestawu *Barkenfelde, Kreis Schlochau*. Urząd st
 
 Ewangelicy należeli kolejno do Bińcza, Olszanowa i od końca dziewiętnastego wieku do parafii w samym Barkowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jej księgi zaczynają się około 1890 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Katolicy należeli do Człuchowa, a później do Chrząstowa. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -831,10 +832,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 79. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 168 (obraz 186): „Wieś Barkienfeldt”, cały opis; s. 176 (obraz 194): „Młyn Barkienfeldski”. — Odczyt ze skanu · XII 2026
 
-80. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Barkenfelde: 1925: 801, 1933: 902, 1939: 808. — Sprawdzono ze źródłem · XII 2026
+
+81. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy stanu cywilnego, parafie i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
-81. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
+82. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
