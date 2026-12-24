@@ -50,7 +50,7 @@ Dokument komtura Konrada von Wallenrode. Wydawca pytał w przypisie, co właśc
 
 ### Osiemdziesiąt włók w 1570 roku
 
-Po wojnie trzynastoletniej Barkowo należało do polskiego króla, a zarządzał nim starosta człuchowski. Chłopi odrabiali pańszczyznę w folwarkach w Strzeczonie i Kołdowie. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
+Po wojnie trzynastoletniej Barkowo należało do polskiego króla, a zarządzał nim starosta człuchowski. Chłopi odrabiali pańszczyznę w folwarkach w Strzeczonie i [Kołdowie](https://adamzorib.github.io/koldowo/). [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
 W 1570 roku za wieś zapłacił podatek podstarości Andrzej Obieszierski, ten sam co w [Biskupnicy](https://adamzorib.github.io/biskupnica/#pobor). Rejestr wymienia 80 włók, z czego 14 pustych. Były dwie dziedziczne karczmy, jeden rzemieślnik, młyn, trzech ogrodników i kościół. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) Obietnica jednej karczmy sprzed dwustu lat już więc nie obowiązywała.
 
@@ -322,7 +322,7 @@ Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę pi�
 
 ### Po roku 2000
 
-W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z [Koczały](https://adamzorib.github.io/koczala/). [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
 29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
 
