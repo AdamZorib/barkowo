@@ -88,7 +88,7 @@ Dwaj sołtysi pokazali prawo krzyżackie. Urzędnik zapisał przy nim rok 1357. 
 
 Trzydzieści lat po spisie w Barkowie wciąż były puste gospodarstwa. 15 lipca 1696 roku zamek zawarł ze wsią umowę na trzy lata. Gospodarze nie musieli już stale pracować na pańskim. Każdy, kto miał gospodarstwo, płacił za to dwanaście złotych rocznie. [71](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Trochę pracy zostało. Każdy miał obsiać sześć mórg folwarku w [Strzeczonie](https://adamzorib.github.io/strzeczona/) i zebrać z nich plon, trzy dni kosić łąki i trzy dni wozić nawóz. Cała wieś woziła co roku zboże do Gdańska. Zimą jeden człowiek czekał na wezwanie do zamkowych sieci, „w botach rybackich ustawicznie”. [71](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Trochę pracy zostało. Każdy miał obsiać sześć mórg folwarku w [Strzeczonie](https://adamzorib.github.io/strzeczona/) i zebrać z nich plon, trzy dni kosić łąki i trzy dni wozić nawóz. Cała wieś woziła co roku zboże do Gdańska. Przez całą zimę wieś trzymała jednego człowieka do zamkowych sieci, „w botach rybackich ustawicznie”. [71](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Domy i stodoły na pustych placach mieli budować wspólnie. Karczmarzowi i wszystkim bez przywileju zakazano łowić ryby. Kara wynosiła dziesięć talarów. [71](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Jak łowiono na wielkich jeziorach, opisuje strona [Ryby i miód](https://adamzorib.github.io/czarne/ryby-i-miod.html).
 
@@ -124,9 +124,9 @@ Miał pracę dla ludzi, którzy lubią nie spać. Według rozkładu z 1865 rok
 
 Od października 1867 roku doszła poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332) Semrau, najpewniej ten sam, został później także sołtysem i urzędnikiem stanu cywilnego. W 1878 roku zastąpił go w urzędzie gospodarz Rutz. [22](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=272) Ten sam albo inny Rutz prowadził już wcześniej miejscowe towarzystwo rolnicze. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239)
 
-### Pięć blizn
+### Sześć blizn
 
-Friedrich Martin Krause urodził się w Barkowie i pracował przy owcach. W marcu 1863 roku sąd w Bydgoszczy dał mu rok więzienia za trzy kradzieże. 13 maja uciekł z miejsca pracy. List gończy opisał go od głowy do rąk: 28 lat, jasny wąs, szare oczy, brak dwóch zębów trzonowych. I blizny: na czole, pod brodą, trzy małe na lewym kciuku. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
+Friedrich Martin Krause urodził się w Barkowie i pracował przy owcach. W marcu 1863 roku sąd w Bydgoszczy dał mu rok więzienia za trzy kradzieże. 13 maja uciekł z miejsca pracy. List gończy opisał go od głowy do rąk: 28 lat, jasny wąs, szare oczy, brak dwóch zębów trzonowych. I blizny: na czole, pod brodą, trzy małe na lewym kciuku i jedna przy łokciu, po puszczaniu krwi. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
 
 ### Wielki Tydzień 1869 roku
 
@@ -360,7 +360,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1861** — Codzienna poczta do Debrzna po nowej szosie. [15](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
-**13 V 1863** — Friedrich Krause ucieka z więzienia. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up)
+**13 V 1863** — Więzień Friedrich Krause ucieka z miejsca pracy. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up)
 
 **1864** — Pocztę obejmuje były nauczyciel Semrau. [16](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=46)
 
@@ -540,7 +540,7 @@ Młyn działał już w 1375 roku. Tu miała się rozegrać zasadzka z 1612 r
 
 Wielkie Jezioro, nazywane też Wieldządzem. W 1887 roku kwitła w nim lobelia. Na półwyspie leży grodzisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
-### Schildberg (Schildberg)
+### Podlasie (Schildberg)
 
 Dwór należący do okręgu Barkowa. W 1893 roku także do nowej parafii ewangelickiej. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
