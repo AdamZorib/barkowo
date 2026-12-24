@@ -564,7 +564,7 @@ Najbliższa stacja w stronę Szczecinka. W latach pięćdziesiątych grekokato
 
 Jedna z pięciu wsi nowej parafii ewangelickiej z 1893 roku. W 1942 roku telefony łączyła centrala w Barkowie. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Słupia](https://adamzorib.github.io/slupia/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Słupia](https://adamzorib.github.io/slupia/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
