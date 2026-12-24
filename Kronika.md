@@ -50,7 +50,7 @@ Dokument komtura Konrada von Wallenrode. Wydawca pytał w przypisie, co właśc
 
 ### Osiemdziesiąt włók w 1570 roku
 
-Po wojnie trzynastoletniej Barkowo należało do polskiego króla, a zarządzał nim starosta człuchowski. Chłopi odrabiali pańszczyznę w folwarkach w Strzeczonie i Kołdowie. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
+Po wojnie trzynastoletniej Barkowo należało do polskiego króla, a zarządzał nim starosta człuchowski. Chłopi odrabiali pańszczyznę w folwarkach w [Strzeczonie](https://adamzorib.github.io/strzeczona/) i Kołdowie. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
 W 1570 roku za wieś zapłacił podatek podstarości Andrzej Obieszierski, ten sam co w [Biskupnicy](https://adamzorib.github.io/biskupnica/#pobor). Rejestr wymienia 80 włók, z czego 14 pustych. Były dwie dziedziczne karczmy, jeden rzemieślnik, młyn, trzech ogrodników i kościół. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) Obietnica jednej karczmy sprzed dwustu lat już więc nie obowiązywała.
 
@@ -60,7 +60,7 @@ Po łacinie: wieś, w której jest kościół, ma osiemdziesiąt włók. Cztery
 
 ### Własny proboszcz i filia
 
-W połowie szesnastego wieku Barkowo miało własną parafię. Trzydziestu gospodarzy oddawało kościołowi żyto. W 1617 roku wieś została filią Chrząstowa. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Oznacza to, że kościół stał dalej, ale proboszcz mieszkał gdzie indziej. Tak jest do dziś.
+W połowie szesnastego wieku Barkowo miało własną parafię. Trzydziestu gospodarzy oddawało kościołowi żyto. W 1617 roku wieś została filią [Chrząstowa](https://adamzorib.github.io/chrzastowo/). [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Oznacza to, że kościół stał dalej, ale proboszcz mieszkał gdzie indziej. Tak jest do dziś.
 
 ### Zasadzka przy młynie
 
@@ -160,7 +160,7 @@ Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa
 
 ### Profesor na Wielkim Jeziorze
 
-18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w Bińczu. W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w [Bińczu](https://adamzorib.github.io/bincze/). W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 W Wielkim Jeziorze czekała na niego nagroda. Rosła tam lobelia jeziorna, roślina bardzo czystej wody, i właśnie kwitła. Zapisał też poryblin, który dziś także należy do rzadkości. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Sprawozdanie z podróży wydrukowano już po śmierci profesora.
 
@@ -190,7 +190,7 @@ W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Ant
 
 ### Kościół, na który czekano kilkanaście lat
 
-Ewangelicy z Barkowa należeli kolejno do parafii w Bińczu i w Olszanowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) W 1892 roku dostali własnego duchownego, Hansa Zollenkopfa. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Opiekował się pięcioma wsiami. Kościoła nie było. Nabożeństwa odbywały się w sali katolickiej szkoły, w której robiło się ciasno. [32](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
+Ewangelicy z Barkowa należeli kolejno do parafii w Bińczu i w [Olszanowie](https://adamzorib.github.io/olszanowo/). [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) W 1892 roku dostali własnego duchownego, Hansa Zollenkopfa. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Opiekował się pięcioma wsiami. Kościoła nie było. Nabożeństwa odbywały się w sali katolickiej szkoły, w której robiło się ciasno. [32](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
 ![Nowa parafia bez kościoła](assets/diaspora1893.webp)
 
@@ -244,7 +244,7 @@ Rolnicy, trzej karczmarze, położna, rybak, młynarz i posterunek żandarmerii
 
 W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [45](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [72](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
-Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i Cierzni przecięło główną szosę między Gdańskiem a Kostrzynem. [63](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
+Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i [Cierzni](https://adamzorib.github.io/cierznie/) przecięło główną szosę między Gdańskiem a Kostrzynem. [63](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 W lutym spłonął stary, drewniany kościół katolicki. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Ewangelicki ocalał.
 
@@ -270,7 +270,7 @@ Od 1991 roku grekokatolicy mają własną cerkiew w Człuchowie. Do Barkowa je
 
 Jesienią 1966 roku reporter „Głosu Koszalińskiego” obejrzał na końcu wsi dwie zagrody. Paweł Śledź miał około dziesięciu hektarów, Eliasz Serbin dwa. Obaj postawili w tym roku jednakowe budynki dla krów i koni, murowane, pod czerwoną dachówką. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346)
 
-Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do Rzeczenicy albo Polnicy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
+Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo Polnicy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
 
 ### Boisko pod asfaltem
 
@@ -514,7 +514,7 @@ W latach pięćdziesiątych grekokatolicy z Barkowa chodzili tam pieszo na nab
 
 Jedna z pięciu wsi nowej parafii ewangelickiej z 1893 roku. W 1942 roku telefony łączyła centrala w Barkowie. [32](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) [44](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
