@@ -4,11 +4,11 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Siedemdziesiąt cztery włóki i kapusta
 
-Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z Człuchowa do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [72](https://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
+Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z Człuchowa do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [73](https://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
 ### Wały na półwyspie
 
-Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [73](https://igrek.amzp.pl/) Kto usypał wały i kiedy, źródła, do których dotarliśmy, nie mówią.
+Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [74](https://igrek.amzp.pl/) Kto usypał wały i kiedy, źródła, do których dotarliśmy, nie mówią.
 
 ### 3 lutego 1347 roku
 
@@ -70,19 +70,19 @@ Tak podaje opracowanie Adama Kisielowskiego. Nie wskazuje ono jednak dokumentu, 
 
 ### Dwa stare dokumenty z młyna
 
-Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Na to potwierdzenie powołał się jeszcze młynarz w 1664 roku. Płacił dwadzieścia florenów czynszu. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) O sprzedaży wiemy dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
+Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Na to potwierdzenie powołał się jeszcze młynarz w 1664 roku. Płacił dwadzieścia florenów czynszu. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) O sprzedaży wiemy dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
 
 ### Wojna i zaraza
 
 W latach 1655–1660 najazd szwedzki i zaraza spustoszyły wieś. Wiele gospodarstw spłonęło, pola leżały odłogiem. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
-W 1664 roku przyjechali urzędnicy króla i policzyli, co zostało. [Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało tu trzydziestu. Zostało dwóch. Czterech innych miało po pół gospodarstwa. „Drugi gburstwa pusto leżą”, zapisali. Były trzy karczmy i wszystkie trzy „spustoszały”. Kur, gęsi i jajek od półgospodarzy nikt jeszcze nie brał. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku przyjechali urzędnicy króla i policzyli, co zostało. [Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało tu trzydziestu. Zostało dwóch. Czterech innych miało po pół gospodarstwa. „Drugi gburstwa pusto leżą”, zapisali. Były trzy karczmy i wszystkie trzy „spustoszały”. Kur, gęsi i jajek od półgospodarzy nikt jeszcze nie brał. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz jest gburow 2”](assets/wies1664.webp)
 
-Opis wsi „Barkienfeldt” po wojnie ze Szwedami, druk z 1938 roku. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Opis wsi „Barkienfeldt” po wojnie ze Szwedami, druk z 1938 roku. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Dwaj sołtysi pokazali prawo krzyżackie. Urzędnik zapisał przy nim rok 1357. Przywilej, który znamy, jest o dziesięć lat starszy, więc to może być pomyłka. Mieszkał tu też borowy. Pilnował puszczy i używał pustej włóki, „nic z niej nie płacąc”. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dwaj sołtysi pokazali prawo krzyżackie. Urzędnik zapisał przy nim rok 1357. Przywilej, który znamy, jest o dziesięć lat starszy, więc to może być pomyłka. Mieszkał tu też borowy. Pilnował puszczy i używał pustej włóki, „nic z niej nie płacąc”. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 Ponad sto lat później, w lutym 1773 roku, pruscy urzędnicy naliczyli w Barkowie tylko 203 osoby. Dwie trzecie było katolikami, jedna trzecia luteranami. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -98,7 +98,7 @@ Wieś królewska z katolickim kościołem filialnym parafii człuchowskiej, 32 
 
 ![Wieś, jezioro i młyn](assets/schroetter.webp)
 
-Wycinek mapy Schroettera. Pod nazwą wsi młyn, zapisany jako Barkenfeldsche M. [74](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Wycinek mapy Schroettera. Pod nazwą wsi młyn, zapisany jako Barkenfeldsche M. [75](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Owoce na sprzedaż
 
@@ -116,6 +116,10 @@ Miał pracę dla ludzi, którzy lubią nie spać. Według rozkładu z 1865 rok
 
 Od października 1867 roku doszła poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332) Semrau, najpewniej ten sam, został później także sołtysem i urzędnikiem stanu cywilnego. W 1878 roku zastąpił go w urzędzie gospodarz Rutz. [22](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=272) Ten sam albo inny Rutz prowadził już wcześniej miejscowe towarzystwo rolnicze. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239)
 
+### Pięć blizn
+
+Friedrich Martin Krause urodził się w Barkowie i pracował przy owcach. W marcu 1863 roku sąd w Bydgoszczy dał mu rok więzienia za trzy kradzieże. 13 maja uciekł z miejsca pracy. List gończy opisał go od głowy do rąk: 28 lat, jasny wąs, szare oczy, brak dwóch zębów trzonowych. I blizny: na czole, pod brodą, trzy małe na lewym kciuku. [71](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
+
 ### Wielki Tydzień 1869 roku
 
 Żeby poprawić pola, gospodarze wozili na nie margiel. To wapienna ziemia, którą trzeba było wykopać z głębokich dołów. W Wielkim Tygodniu 1869 roku pracował w takim dole gospodarz Berndt. Oberwała się krawędź i go przysypała. Odkopano go żywego, ale prawe kolano miał zmiażdżone. Lekarz odjął mu nogę. Berndt przeżył operację tylko o kilka godzin. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
@@ -128,7 +132,7 @@ Toruńska gazeta z 14 kwietnia 1869 roku przedrukowała tę wiadomość z gru
 
 ### Wieś w 1871 roku
 
-W grudniu 1867 roku Barkowo miało 767 mieszkańców, a cztery lata później 782. W 1871 roku żyło tu 402 ewangelików, 372 katolików i 8 Żydów. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Obie grupy były więc prawie równe, a dzieci chodziły do jednej szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=438) Kościół stał jednak tylko jeden, katolicki.
+W grudniu 1867 roku Barkowo miało 767 mieszkańców, a cztery lata później 782. W 1871 roku żyło tu 402 ewangelików, 372 katolików i 8 Żydów. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Obie grupy były więc prawie równe, a dzieci chodziły do jednej szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=438) Kościół stał jednak tylko jeden, katolicki.
 
 ## 1871–1918 · Dolina łąk, jeziora i nowy kościół
 
@@ -142,9 +146,9 @@ Hasło w urzędowym opisie obszaru pocztowego: wieś leży nisko, po obu strona
 
 ![Cztery drogi i jedna dolina](assets/kdr1874.webp)
 
-Mapa sztabowa. Na zachód od wsi Gr. See, czyli Wielkie Jezioro. Na południu Barkenfelder M., czyli młyn. [73](https://igrek.amzp.pl/)
+Mapa sztabowa. Na zachód od wsi Gr. See, czyli Wielkie Jezioro. Na południu Barkenfelder M., czyli młyn. [74](https://igrek.amzp.pl/)
 
-Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na środku przecina je szosa. Strumień płynie dalej na południe, do młyna. [72](https://igrek.amzp.pl/TK25_2369)
+Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na środku przecina je szosa. Strumień płynie dalej na południe, do młyna. [73](https://igrek.amzp.pl/TK25_2369)
 
 ### Od 918 do 811 mieszkańców
 
@@ -164,9 +168,9 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 
 ![Spis z 1910 roku](assets/g1910.webp)
 
-811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [83](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
+811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [84](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
-Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [83](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [84](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### Profesor na Wielkim Jeziorze
 
@@ -222,7 +226,7 @@ Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powst
 
 ![Kościół Trójcy Świętej](assets/kosciol07.webp)
 
-Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [75](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie))
+Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [76](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie))
 
 ### Kasa i order
 
@@ -262,7 +266,7 @@ Rolnicy, karczmarze, położna, rybak, młyn i posterunek żandarmerii w Bisku
 
 ### 24 lutego 1945 roku
 
-W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [76](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [77](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i [Cierzni](https://adamzorib.github.io/cierznie/) przecięło główną szosę między Gdańskiem a Kostrzynem. [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
@@ -280,7 +284,7 @@ Od 1954 roku Barkowo miało własną radę dla kilku wsi. Od końca 1959 roku 
 
 ### Msza po ukraińsku
 
-Wśród nowych mieszkańców byli Ukraińcy, przesiedleni w 1947 roku z południowego wschodu Polski. We wrześniu tego roku było ich tu 46 rodzin, a polskich 61. [77](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu z nich należało do Kościoła greckokatolickiego, którego państwo długo nie uznawało. W latach pięćdziesiątych szli pieszo do Bińcza, wsiadali tam do pociągu i jechali na nabożeństwo do Szczecinka. Niektórzy jeździli aż pod Nowy Dwór Gdański albo na Mazury, w okolice Ełku. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+Wśród nowych mieszkańców byli Ukraińcy, przesiedleni w 1947 roku z południowego wschodu Polski. We wrześniu tego roku było ich tu 46 rodzin, a polskich 61. [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu z nich należało do Kościoła greckokatolickiego, którego państwo długo nie uznawało. W latach pięćdziesiątych szli pieszo do Bińcza, wsiadali tam do pociągu i jechali na nabożeństwo do Szczecinka. Niektórzy jeździli aż pod Nowy Dwór Gdański albo na Mazury, w okolice Ełku. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 Od 1961 roku msze we wschodnim obrządku odprawiano w kościele w Barkowie. Według innego źródła zaczęło się to rok wcześniej. Księża dojeżdżali z Wałcza, Białego Boru i Koszalina, wierni z całej okolicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Nie zawsze było zgodnie. 12 kwietnia 1969 roku miejscowy proboszcz odmówił przyjezdnemu księdzu klucza. Oddał go dopiero, gdy wstawili się za nim wierni. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) W styczniu 1970 roku urządzono we wsi „małankę”, ukraińską zabawę noworoczną. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70182)
 
@@ -332,7 +336,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1655–1660** — Najazd szwedzki i zaraza. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
-**1664** — Z trzydziestu gburów zostało dwóch. Trzy karczmy stoją puste. [79](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1664** — Z trzydziestu gburów zostało dwóch. Trzy karczmy stoją puste. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **23 II 1773** — Pruski kataster: 203 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -344,13 +348,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1861** — Codzienna poczta do Debrzna po nowej szosie. [15](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
+**13 V 1863** — Friedrich Krause ucieka z więzienia. [71](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up)
+
 **1864** — Pocztę obejmuje były nauczyciel Semrau. [16](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=46)
 
 **1 X 1867** — Poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332)
 
 **III 1869** — Śmierć gospodarza Berndta w dole marglowym. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
 
-**1871** — 84 domy i 782 mieszkańców. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
+**1871** — 84 domy i 782 mieszkańców. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 **1878** — 805 mieszkańców i cegielnia. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83)
 
@@ -396,7 +402,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Urzędowa nazwa Barkowo. [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
-**14 IX 1947** — 61 rodzin polskich i 46 ukraińskich. [77](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 61 rodzin polskich i 46 ukraińskich. [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **31 XII 1959** — Bińcze przyłączone do gromady Barkowo. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
@@ -431,17 +437,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1773 | 203 | Pruski kataster podatkowy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
 | 1818 | 248 | 37 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
 | przed 1867 | 686 | 76 domów. W młynie dodatkowo 25 osób. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
-| 1867 | 767 | Spis powszechny. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
-| 1871 | 782 | 84 domy. 402 ewangelików, 372 katolików, 8 Żydów. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1867 | 767 | Spis powszechny. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 782 | 84 domy. 402 ewangelików, 372 katolików, 8 Żydów. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1878 | 805 | Opis pocztowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83) |
 | 1885 | 918 | 97 domów. Najwięcej w znanych nam spisach. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 769 | 94 domy. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 741 | 95 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 811 | 102 domy. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 801 | 419 katolików i 380 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
-| 1933 | 902 | Spis powszechny. Cała gmina. [80](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 902 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 808 | 177 gospodarstw domowych. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
-| 2002 | 387 | Spis powszechny. [81](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
+| 2002 | 387 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
 | 2021 | 370 | Spis powszechny. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
 
 ### Imiona i nazwiska
@@ -500,7 +506,7 @@ W niemieckich wykazach szukaj zestawu *Barkenfelde, Kreis Schlochau*. Urząd st
 
 Ewangelicy należeli kolejno do Bińcza, Olszanowa i od końca dziewiętnastego wieku do parafii w samym Barkowie. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jej księgi zaczynają się około 1890 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Katolicy należeli do Człuchowa, a później do Chrząstowa. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -512,7 +518,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Barkowem. Możesz przełą
 
 ### Barkowo (Barkenfelde)
 
-Wieś na skrzyżowaniu dróg, założona w 1347 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [72](https://igrek.amzp.pl/TK25_2369)
+Wieś na skrzyżowaniu dróg, założona w 1347 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [73](https://igrek.amzp.pl/TK25_2369)
 
 ### Młyn (Barkenfeldermühle)
 
@@ -554,11 +560,11 @@ Mapa pokazuje Barkowo w latach trzydziestych. Numery prowadzą z góry na dó�
 
 ### Cmentarz na górce (Friedhof)
 
-Założono go najpewniej w drugiej połowie dziewiętnastego wieku. W 1990 roku rósł tu wiąz o obwodzie 430 centymetrów. [71](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo-cmentarz-2.html)
+Założono go najpewniej w drugiej połowie dziewiętnastego wieku. W 1990 roku rósł tu wiąz o obwodzie 430 centymetrów. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo-cmentarz-2.html)
 
 ### Stary kościół (Katholische Kirche)
 
-Mapa pokazuje dwa kościoły. Ten bliżej skrzyżowania to najpewniej katolicki, spalony w lutym 1945 roku. [72](https://igrek.amzp.pl/TK25_2369) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+Mapa pokazuje dwa kościoły. Ten bliżej skrzyżowania to najpewniej katolicki, spalony w lutym 1945 roku. [73](https://igrek.amzp.pl/TK25_2369) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 ### Kościół Trójcy Świętej (Evangelische Kirche)
 
@@ -566,7 +572,7 @@ Dawny kościół ewangelicki z 1907 roku, przy szosie do Chrząstowa. [10](htt
 
 ### Skrzyżowanie (Reichsstraße 1)
 
-Jedynka na mapie to numer szosy. Zajęcie wsi w lutym 1945 roku przecięło tę drogę. [72](https://igrek.amzp.pl/TK25_2369) [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
+Jedynka na mapie to numer szosy. Zajęcie wsi w lutym 1945 roku przecięło tę drogę. [73](https://igrek.amzp.pl/TK25_2369) [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 ### Dolina (Wiesental)
 
@@ -806,43 +812,46 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 70. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
    S. 155–162: Barkowo w gminie Strzeczona (1948), gromada Barkowo 1954–1971, gmina Chrząstowo od 1973 r., gmina Człuchów od 1976 r. — Opracowanie wtórne · odczyt XII 2026
 
-71. [Łukasz Sikorra, Barkowo – dawny cmentarz naprzeciw kościoła](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo-cmentarz-2.html) · PL  
+71. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Regierung zu Marienwerder nr 21, 1863](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) · DE  
+   S. 259: list gończy sądu w Bydgoszczy z 16 V 1863 za Friedrichem Martinem Krausem, parobkiem przy owcach, urodzonym w Barkowie. — Odczyt ze skanu · XII 2026
+
+72. [Łukasz Sikorra, Barkowo – dawny cmentarz naprzeciw kościoła](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo-cmentarz-2.html) · PL  
    Atlas dziedzictwa Poewangelicku. Opis według karty cmentarza z czerwca 1990 roku. — Opracowanie wtórne · odczyt XII 2026
 
-72. [Meßtischblatt 1∶25 000, arkusze 2369, 2368, 2468 i 2469](https://igrek.amzp.pl/TK25_2369) · DE  
+73. [Meßtischblatt 1∶25 000, arkusze 2369, 2368, 2468 i 2469](https://igrek.amzp.pl/TK25_2369) · DE  
    Christfelde, Ruthenberg, Peterswalde i Preußisch Friedland, uzupełnienia z lat 1935 i 1938. Mapy na tej stronie są złożone z tych czterech arkuszy. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-73. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland](https://igrek.amzp.pl/) · DE  
+74. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland](https://igrek.amzp.pl/) · DE  
    Mapa sztabowa po otwarciu kolei w 1878 roku. Skan w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-74. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+75. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
-75. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie)) · PL  
+76. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie)) · PL  
    Autor podpisuje się Gdaniec, 2007 rok, licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-76. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
+77. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
    Popularny magazyn w języku francuskim, bez przypisów. 24 II 1945 roku batalion Obitza pod Barkowem. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+78. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Barkowo: 61 rodzin polskich i 46 ukraińskich. — Odczyt ze skanu · XII 2026
 
-78. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+79. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 6 „Barkenfelde”: 782 osoby, 84 domy, 404 urodzone na miejscu; w 1867 roku 767 osób. — Odczyt ze skanu · XII 2026
 
-79. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+80. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 168 (obraz 186): „Wieś Barkienfeldt”, cały opis; s. 176 (obraz 194): „Młyn Barkienfeldski”. — Odczyt ze skanu · XII 2026
 
-80. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Barkenfelde: 1925: 801, 1933: 902, 1939: 808. — Sprawdzono ze źródłem · XII 2026
 
-81. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) · PL  
+82. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 387 w 2002 roku i 370 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-82. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+83. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy stanu cywilnego, parafie i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
-83. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
+84. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
