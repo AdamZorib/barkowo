@@ -110,6 +110,12 @@ Wieś królewska z katolickim kościołem filialnym parafii człuchowskiej, 32 
 
 Wycinek mapy Schroettera. Pod nazwą wsi młyn, zapisany jako Barkenfeldsche M. [76](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Barkenfelde”, czyli szkoła wiejska w Barkowie. [97](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Wsie ułożono według alfabetu, więc Barkowo otwiera całą listę wiejską.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [97](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Owoce na sprzedaż
 
 W latach trzydziestych dziewiętnastego wieku przez wieś biegła już szosa. Rosły przy niej drzewa owocowe. Należały do państwa, więc co lato urząd sprzedawał zbiory temu, kto dał najwięcej. 13 lipca 1839 roku o dziesiątej rano w Człuchowie licytowano owoce z odcinka do Barkowa. Dwa dni później przyszła kolej na drzewa od Barkowa do Uniechowa. [13](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449) Takie same ogłoszenia ukazywały się jeszcze sześć lat później. [14](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=467) Jakie to były owoce, gazeta nie pisze.
@@ -369,6 +375,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1779** — Najstarsza wzmianka o szkole. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
 **1789** — 32 domy. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156)
+
+**1823** — Szkoła w Barkowie zamawia kronikę wydaną w Królewcu. [97](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **13 VII 1839** — Licytacja owoców z drzew przy szosie. [13](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
@@ -916,6 +924,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n2) · DE  
    S. 3: kronika szkoły: wyprawa do Czarnego 20 czerwca 1882. — Odczyt ze skanu · XII 2026
+
+97. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Barkenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
