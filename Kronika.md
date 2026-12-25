@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Siedemdziesiąt cztery włóki i kapusta
 
-Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z Człuchowa do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](https://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
+Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](https://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
 ### Wały na półwyspie
 
