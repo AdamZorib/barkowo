@@ -68,6 +68,10 @@ Najgłośniejsza opowieść z Barkowa dotyczy roku 1612. Przez okolicę szli za
 
 Tak podaje opracowanie Adama Kisielowskiego. Nie wskazuje ono jednak dokumentu, z którego pochodzi ta liczba. Szukaliśmy zapisu z epoki i na razie go nie mamy. Traktujemy więc tę historię jako przekaz do potwierdzenia.
 
+Historię znano już przed wojną. Kalendarz powiatu wałeckiego na 1936 rok wydrukował o niej opowiadanie Brunona Giersche. Są w nim cztery wsie: Barkowo, Uniechów, Chrząstowo i Strzeczona. 16 czerwca o świcie chłopi leżą na zboczach wąwozu przy młynie i czekają na pułkownika Dönhoffa. Napadają na niego i jego ludzi, a najgorszych z tych, którzy się poddali, wieszają na drzewach. Latem czterej sołtysi stają przed sądem w Chojnicach i sąd ich uniewinnia. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61)
+
+To literatura, nie dowód. Rozmowy i większość postaci autor najpewniej wymyślił. Pisał w czasach nazizmu i winni są u niego głównie Polacy. Skąd wziął datę 16 czerwca i wyrok, nie podał.
+
 ### Dwa stare dokumenty z młyna
 
 Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Na to potwierdzenie powołał się jeszcze młynarz w 1664 roku. Płacił dwadzieścia florenów czynszu. [81](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) O sprzedaży wiemy dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
@@ -123,6 +127,16 @@ W latach trzydziestych dziewiętnastego wieku przez wieś biegła już szosa. R
 ![Owoce z drzew przy szosie](assets/owoce1839.webp)
 
 Dodatek do dziennika urzędowego z 5 lipca 1839 roku. Zbiór z odcinka od Człuchowa do Barkowa licytowano w sobotę 13 lipca o dziesiątej. [13](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
+
+### Człowiek bez nazwiska
+
+4 września 1845 roku w Barkowie zatrzymano żebraka. Miał około dwudziestu czterech lat i żadnych papierów. Był głuchoniemy. Nie umiał pisać i nikt nie potrafił się z nim porozumieć. Odstawiono go do Człuchowa. [98](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=667)
+
+Po osiemnastu dniach urząd wciąż nie wiedział, kim on jest. Wydrukował więc jego opis: jasne włosy, szare oczy, okrągła twarz, zdrowa cera. Miał wytartą lnianą kurtkę w niebiesko-czerwoną kratę, starą kamizelkę, połatane spodnie, buty i szarobiałą czapkę ze skórzanym daszkiem. [98](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=667) Czy ktoś go rozpoznał, nie wiemy.
+
+![Opis nieznajomego](assets/u_gluchy1845.webp)
+
+Ogłoszenie urzędu w Człuchowie. W pierwszym wierszu: „in dem Dorfe Barkenfeld ein taubstummer Mensch”, czyli głuchoniemy człowiek w Barkowie. [98](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=667)
 
 ### Druga w nocy
 
@@ -204,6 +218,8 @@ Sprawozdanie z podróży Roberta Caspary’ego. Dwie rośliny z Wielkiego Jezi
 
 W 1885 roku zarządca Streitz sprowadził do Barkowa owce mleczne z Fryzji Wschodniej. Nikt w okolicy takich nie znał. Chwalił je w gazecie. Zimą i latem, dzień i noc szukają paszy na dworze. Wełny dają od ośmiu do dwunastu funtów, a mleko mają lepsze niż krowy. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81670141/page/n1/mode/1up)
 
+Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska gazeta wydrukowała list Leo Streitza, właściciela majątku w Barkowie, do fabrykanta piwa słodowego. Dawał je chorej żonie trzy razy dziennie po kieliszku i prosił o następną skrzynkę. Dodał, że piwo „chętnie się pije”. [104](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) List wybrał sam sprzedawca, więc trudno wiedzieć, ile w nim prawdy.
+
 ### Barkowo na egzaminie oficerskim
 
 W 1894 roku młyn w Barkowie trafił na egzamin do berlińskiej Akademii Wojennej. Kandydaci mieli w trzy godziny narysować dokładny szkic okolicy od młyńskiego stawu po Schildberg. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157) Żaden nie musiał tu przyjeżdżać. Wystarczyła mapa.
@@ -219,6 +235,10 @@ Pod koniec wieku przed sądem stanął 65-letni właściciel gospody, Fritz A. P
 ![Sprawa oberżysty Fritza A.](assets/karczmarz1899.webp)
 
 Sprawozdanie zakładu dla chorych psychicznie. Nazwisko skrócono już w druku. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407)
+
+### Potrzebny piekarz
+
+W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry piekarz znajdzie w Barkowie pewnych klientów i dobry zarobek, bo nie ma tu jeszcze konkurencji. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7) Kto je dał, nie napisano. Czy ktoś przyjechał, nie wiemy.
 
 ### Pszczoły i kandydat
 
@@ -238,7 +258,7 @@ Ewangelicy z Barkowa należeli kolejno do parafii w Bińczu i w [Olszanowie](
 
 Opis pięciu wsi połączonych w jedną parafię. Ostatnie zdanie mówi o ciasnej sali w katolickiej szkole. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
-Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) Na kościół wciąż brakowało. W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
+Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
 Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -248,7 +268,7 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 
 ### Kasa i order
 
-We wsi działała kasa pożyczkowa. W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
+We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
 ### Kto chciał budować statki
 
@@ -324,6 +344,10 @@ Jesienią 1966 roku reporter „Głosu Koszalińskiego” obejrzał na końcu w
 
 Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo [Polnicy](https://adamzorib.github.io/polnica/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
 
+### Pięćdziesiąt numerów
+
+W październiku 1967 roku gazeta pisała o telefonach na wsi. W Barkowie ręczną centralę miała zastąpić automatyczna, na 25 numerów. Zanim ją założono, zgłosiło się tylu chętnych, że trzeba było wstawić dwa razy większą, na pięćdziesiąt. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66945)
+
 ### Boisko pod asfaltem
 
 W 1985 roku dawna przewodnicząca koła młodzieży opowiedziała gazecie historię, o której we wsi wciąż pamiętano. Mieszkańcy sami zrobili boisko. Potem na tym miejscu postawiono wytwórnię asfaltu. Firma obiecała pomóc w budowie nowego. „Na obietnicach się skończyło”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
@@ -380,6 +404,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 VII 1839** — Licytacja owoców z drzew przy szosie. [13](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
+**4 IX 1845** — Zatrzymanie głuchoniemego człowieka bez papierów. [98](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=667)
+
 **XII 1861** — Codzienna poczta do Debrzna po nowej szosie. [15](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
 **13 V 1863** — Więzień Friedrich Krause ucieka z miejsca pracy. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up)
@@ -407,6 +433,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 I 1893** — Śmierć robotnika Nitza na szosie do Bińcza. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n4/mode/1up)
 
 **1894** — Okolica młyna w zadaniu dla oficerów. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157)
+
+**VI 1894** — Ogłoszenie w gazecie: Barkowo potrzebuje piekarza. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7)
 
 **2 XII 1895** — Spis: 769 mieszkańców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
@@ -443,6 +471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1961** — Początek nabożeństw greckokatolickich. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 **VIII 1966** — Gotowe dwie jednakowe obory. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346)
+
+**X 1967** — Gazeta pisze o nowej centrali telefonicznej na 50 numerów. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66945)
 
 **17 I 1970** — Zabawa noworoczna, czyli małanka. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70182)
 
@@ -927,6 +957,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Barkenfelde”. — Odczyt ze skanu · XII 2026
+
+98. [„Amtsblatt” rejencji w Kwidzynie, rocznik 35, 1845, s. 264–265](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=667) · DE  
+   Ogłoszenie urzędu w Człuchowie z 22 września 1845 roku o głuchoniemym człowieku zatrzymanym w Barkowie. — Odczyt ze skanu · XII 2026
+
+99. [Bruno Giersche, Die letzte Hilfe, „Heimatkalender für den Kreis Dt. Krone 1936”, od s. 60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) · DE  
+   Opowiadanie o zasadzce z 1612 roku. Literatura z czasów nazizmu, nie dowód. — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, nr 232, 3 października 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) · DE  
+   Sprawozdanie z synodu: budowa kościoła w Barkowie „dzięki łasce cesarza” ma być bliska. — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, nr 127, 3 czerwca 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) · DE  
+   Obroty kas pożyczkowych w powiecie za poprzedni rok, na pierwszym miejscu kasa w Barkowie. — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, nr 130, 7 czerwca 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7) · DE  
+   Ogłoszenie: Barkowo szuka piekarza. — Odczyt ze skanu · XII 2026
+
+103. [„Głos Koszaliński”, nr 250 z 18 października 1967 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66945) · PL  
+   O telefonach na wsi. W Barkowie zamiast centrali na 25 numerów założono centralę na 50. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [„Stettiner Zeitung”, nr 607, 29 grudnia 1883, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) · DE  
+   Reklama piwa słodowego Hoffa z listem Leo Streitza z Barkowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
