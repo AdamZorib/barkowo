@@ -8,7 +8,7 @@ Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągn
 
 ### Wały na półwyspie
 
-Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Kto usypał wały i kiedy, źródła, do których dotarliśmy, nie mówią.
+Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Konserwator datuje je na IX–XI wiek. Od 1966 roku są w rejestrze zabytków. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Kto je usypał, nie wiemy. Gród nie był tu pierwszy. W okolicy wsi archeolodzy zapisali ponad czterdzieści dawnych miejsc. W kilku mieszkali pierwsi rolnicy, jeszcze w epoce kamienia. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### 3 lutego 1347 roku
 
@@ -276,7 +276,7 @@ Rolnicy, karczmarze, położna, rybak, młyn i posterunek żandarmerii w Bisku
 
 ### 24 lutego 1945 roku
 
-W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [78](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Generał zapamiętał, że wieś leżała na wzniesieniu. Jeden z jego pułków wziął ją z marszu. Do niewoli poszło 55 żołnierzy. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [78](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i [Cierzni](https://adamzorib.github.io/cierznie/) przecięło główną szosę między Gdańskiem a Kostrzynem. [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
@@ -324,7 +324,9 @@ Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę pi�
 
 W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z [Koczały](https://adamzorib.github.io/koczala/). [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
-29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
+29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
+
+W wykazie zabytków gminy zapisano całą zagrodę młynarza: młyn, dom, chlewik i magazyn na zboże, wszystko z początku XX wieku. Jest tam też kilka domów z XIX wieku i trzy cmentarze. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Kalendarium
 
@@ -436,7 +438,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 XI 2007** — Kościół w rejestrze zabytków, nr A-1819. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
-**2021** — 370 mieszkańców. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie)
+**2021** — 370 mieszkańców. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie)
 
 ## Liczby, nazwy, osoby
 
@@ -460,7 +462,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 902 | Spis powszechny. Cała gmina. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 808 | 177 gospodarstw domowych. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
 | 2002 | 387 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
-| 2021 | 370 | Spis powszechny. [65](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
+| 2021 | 370 | Spis powszechny. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) |
+| 2025 | 349 | Zameldowani na stałe, dane gminy. [88](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -871,6 +874,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Gemeindelexikon 1910, druga połowa tabeli](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) · DE  
    S. 53, nr 6: osoby, które podały dwa języki, oraz parafie. — Odczyt ze skanu · XII 2026
+
+87. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+88. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
