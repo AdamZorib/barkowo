@@ -218,7 +218,7 @@ Sprawozdanie z podróży Roberta Caspary’ego. Dwie rośliny z Wielkiego Jezi
 
 W 1885 roku zarządca Streitz sprowadził do Barkowa owce mleczne z Fryzji Wschodniej. Nikt w okolicy takich nie znał. Chwalił je w gazecie. Zimą i latem, dzień i noc szukają paszy na dworze. Wełny dają od ośmiu do dwunastu funtów, a mleko mają lepsze niż krowy. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81670141/page/n1/mode/1up)
 
-Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska gazeta wydrukowała list Leo Streitza, właściciela majątku w Barkowie, do fabrykanta piwa słodowego. Dawał je chorej żonie trzy razy dziennie po kieliszku i prosił o następną skrzynkę. Dodał, że piwo „chętnie się pije”. [104](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) List wybrał sam sprzedawca, więc trudno wiedzieć, ile w nim prawdy.
+Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska gazeta wydrukowała kwietniowy list Leo Streitza, właściciela majątku w Barkowie, do fabrykanta piwa słodowego. Dawał je chorej żonie trzy razy dziennie po kieliszku i prosił o następną skrzynkę. Dodał, że piwo „chętnie się pije”. [104](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) List wybrał sam sprzedawca, więc trudno wiedzieć, ile w nim prawdy.
 
 ### Barkowo na egzaminie oficerskim
 
