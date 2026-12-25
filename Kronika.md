@@ -220,6 +220,10 @@ W 1885 roku zarządca Streitz sprowadził do Barkowa owce mleczne z Fryzji Ws
 
 Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska gazeta wydrukowała kwietniowy list Leo Streitza, właściciela majątku w Barkowie, do fabrykanta piwa słodowego. Dawał je chorej żonie trzy razy dziennie po kieliszku i prosił o następną skrzynkę. Dodał, że piwo „chętnie się pije”. [104](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) List wybrał sam sprzedawca, więc trudno wiedzieć, ile w nim prawdy.
 
+### Majątek w kawałkach
+
+W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
+
 ### Barkowo na egzaminie oficerskim
 
 W 1894 roku młyn w Barkowie trafił na egzamin do berlińskiej Akademii Wojennej. Kandydaci mieli w trzy godziny narysować dokładny szkic okolicy od młyńskiego stawu po Schildberg. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157) Żaden nie musiał tu przyjeżdżać. Wystarczyła mapa.
@@ -245,6 +249,10 @@ W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry p
 W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
 
 30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+
+### Kolej na papierze
+
+Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała iść przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/), [Słupię](https://adamzorib.github.io/slupia/) i Barkowo, a dalej przez Uniechów i Lędyczek. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapach z lat 1935 i 1938 torów w Barkowie nie ma. [74](http://igrek.amzp.pl/TK25_2369)
 
 ### Wiosna 1900 roku
 
@@ -427,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1885** — Spis: 918 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 **18 VIII 1887** — Robert Caspary bada jeziora. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+**12–14 XI 1891** — Agent chce sprzedać majątek pani von Lieber, w całości albo w kawałkach. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5)
 
 **1892** — Własny duchowny ewangelicki, Hans Zollenkopf. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -978,6 +988,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [„Stettiner Zeitung”, nr 607, 29 grudnia 1883, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) · DE  
    Reklama piwa słodowego Hoffa z listem Leo Streitza z Barkowa. — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 257, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) · DE  
+   Ogłoszenie agenta ze Złotowa z listopada: majątek w Barkowie i Uniechowie na sprzedaż — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
