@@ -282,6 +282,8 @@ Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [50](https:
 
 W lutym spłonął stary, drewniany kościół katolicki. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Ewangelicki ocalał.
 
+Na powojennej liście zaginionych z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów, jest Herbert Kramolowsky. Miał 66 lat i zajmował się krowami. Ślad po nim urywa się w styczniu 1945 roku w [Lędyczku](https://adamzorib.github.io/ledyczek/). Nazwę wsi wydrukowano jako „Bartenfelde”. To najpewniej Barkenfelde, czyli Barkowo. [89](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Dwa obrządki, dwie obory i wyprawa w góry
 
 ### Jeden kościół, który ocalał
@@ -880,6 +882,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+89. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Herbert Kramolowsky, ur. 2 VII 1878, „Bartenfelde”; Landeck, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
