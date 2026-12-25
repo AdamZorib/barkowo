@@ -72,6 +72,8 @@ Tak podaje opracowanie Adama Kisielowskiego. Nie wskazuje ono jednak dokumentu, 
 
 Młyn przetrwał. 6 września 1620 roku ktoś go sprzedał, a dwa lata później umowę potwierdził król Zygmunt III. Na to potwierdzenie powołał się jeszcze młynarz w 1664 roku. Płacił dwadzieścia florenów czynszu. [81](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) O sprzedaży wiemy dzięki Kaunowi, właścicielowi majątku w Barkowie. W 1882 roku podarował on oba stare dokumenty szkole w Debrznie. Rektor zauważył w nich dziwną datę: 31 czerwca, choć czerwiec ma trzydzieści dni. Wysłał dokumenty do oceny profesorom w Królewcu i Greifswaldzie i obiecał, że zostaną wydrukowane. [9](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21/mode/1up) W sprawozdaniu szkoły z następnego roku ich nie ma. Gdzie są dziś, nie wiemy.
 
+Kaun i Dogs z Barkowa dali też tej szkole wozy na wycieczkę do Czarnego. Było to w czerwcu 1882 roku. [96](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n2)
+
 ### Wojna i zaraza
 
 W latach 1655–1660 najazd szwedzki i zaraza spustoszyły wieś. Wiele gospodarstw spłonęło, pola leżały odłogiem. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
@@ -241,6 +243,14 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 ### Kasa i order
 
 We wsi działała kasa pożyczkowa. W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
+
+### Kto chciał budować statki
+
+Kilku chłopaków z Barkowa poszło do szkół w mieście. Julius Meinhold miał dwadzieścia lat, kiedy 30 marca 1871 roku zdał maturę w Chojnicach. Chciał studiować teologię w Królewcu. Piętnaście lat później był pastorem w Gdańsku. [90](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [91](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44)
+
+Paul Dogs urodził się w 1879 roku, a Wilhelm Dogs w 1881. Obaj zdali maturę w Chojnicach. Paul wybrał prawo, a Wilhelm zapisał, że chce budować statki. [92](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40) [93](https://archive.org/details/kpbc.umk.pl.588_konitz_konigliches_1902_001_211684/page/n28)
+
+Willy Brüssau i Paul Brüssau skończyli progimnazjum w Debrznie, pierwszy w 1909, drugi w 1911 roku. Willy chciał zostać technikiem, a Paul iść do marynarki. [94](https://archive.org/details/kpbc.umk.pl.1781_Preusich_Friedland_Konigliches_Progymnasium_zu_1909_002_243532/page/n9) [95](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534/page/n10) Kto z nich został tym, kim chciał, nie wiemy.
 
 ### Następca tronu i haubice
 
@@ -885,6 +895,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Herbert Kramolowsky, ur. 2 VII 1878, „Bartenfelde”; Landeck, I 1945. — Odczyt ze skanu · XII 2026
+
+90. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1871](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) · DE  
+   S. 47: maturzyści, 30 marca i 10 lipca 1871. — Odczyt ze skanu · XII 2026
+
+91. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) · DE  
+   S. 50: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+92. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1899](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40) · DE  
+   S. 41: maturzyści, 3 marca 1899. — Odczyt ze skanu · XII 2026
+
+93. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1902](https://archive.org/details/kpbc.umk.pl.588_konitz_konigliches_1902_001_211684/page/n28) · DE  
+   S. 29: maturzyści, 28 sierpnia 1901 i 5 marca 1902. — Odczyt ze skanu · XII 2026
+
+94. [Program progimnazjum w Debrznie (Pr. Friedland), 1909](https://archive.org/details/kpbc.umk.pl.1781_Preusich_Friedland_Konigliches_Progymnasium_zu_1909_002_243532/page/n9) · DE  
+   S. 10: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1908/09. — Odczyt ze skanu · XII 2026
+
+95. [Program progimnazjum w Debrznie (Pr. Friedland), 1911](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534/page/n10) · DE  
+   S. 11: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1910/11. — Odczyt ze skanu · XII 2026
+
+96. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n2) · DE  
+   S. 3: kronika szkoły: wyprawa do Czarnego 20 czerwca 1882. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
