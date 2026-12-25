@@ -4,11 +4,11 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Siedemdziesiąt cztery włóki i kapusta
 
-Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z [Debrzna](https://adamzorib.github.io/debrzno/) do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](https://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
+Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z [Debrzna](https://adamzorib.github.io/debrzno/) do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](http://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
 ### Wały na półwyspie
 
-Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](https://igrek.amzp.pl/) Kto usypał wały i kiedy, źródła, do których dotarliśmy, nie mówią.
+Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Kto usypał wały i kiedy, źródła, do których dotarliśmy, nie mówią.
 
 ### 3 lutego 1347 roku
 
@@ -154,9 +154,9 @@ Hasło w urzędowym opisie obszaru pocztowego: wieś leży nisko, po obu strona
 
 ![Cztery drogi i jedna dolina](assets/kdr1874.webp)
 
-Mapa sztabowa. Na zachód od wsi Gr. See, czyli Wielkie Jezioro. Na południu Barkenfelder M., czyli młyn. [75](https://igrek.amzp.pl/)
+Mapa sztabowa. Na zachód od wsi Gr. See, czyli Wielkie Jezioro. Na południu Barkenfelder M., czyli młyn. [75](http://igrek.amzp.pl/)
 
-Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na środku przecina je szosa. Strumień płynie dalej na południe, do młyna. [74](https://igrek.amzp.pl/TK25_2369)
+Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na środku przecina je szosa. Strumień płynie dalej na południe, do młyna. [74](http://igrek.amzp.pl/TK25_2369)
 
 ### Od 918 do 811 mieszkańców
 
@@ -530,7 +530,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Barkowem. Możesz przełą
 
 ### Barkowo (Barkenfelde)
 
-Wieś na skrzyżowaniu dróg, założona w 1347 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [74](https://igrek.amzp.pl/TK25_2369)
+Wieś na skrzyżowaniu dróg, założona w 1347 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [74](http://igrek.amzp.pl/TK25_2369)
 
 ### Młyn (Barkenfeldermühle)
 
@@ -576,7 +576,7 @@ Założono go najpewniej w drugiej połowie dziewiętnastego wieku. W 1990 ro
 
 ### Stary kościół (Katholische Kirche)
 
-Mapa pokazuje dwa kościoły. Ten bliżej skrzyżowania to najpewniej katolicki, spalony w lutym 1945 roku. [74](https://igrek.amzp.pl/TK25_2369) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+Mapa pokazuje dwa kościoły. Ten bliżej skrzyżowania to najpewniej katolicki, spalony w lutym 1945 roku. [74](http://igrek.amzp.pl/TK25_2369) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 ### Kościół Trójcy Świętej (Evangelische Kirche)
 
@@ -584,7 +584,7 @@ Dawny kościół ewangelicki z 1907 roku, przy szosie do Chrząstowa. [10](htt
 
 ### Skrzyżowanie (Reichsstraße 1)
 
-Jedynka na mapie to numer szosy. Zajęcie wsi w lutym 1945 roku przecięło tę drogę. [74](https://igrek.amzp.pl/TK25_2369) [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
+Jedynka na mapie to numer szosy. Zajęcie wsi w lutym 1945 roku przecięło tę drogę. [74](http://igrek.amzp.pl/TK25_2369) [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 ### Dolina (Wiesental)
 
@@ -833,10 +833,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Łukasz Sikorra, Barkowo – dawny cmentarz naprzeciw kościoła](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo-cmentarz-2.html) · PL  
    Atlas dziedzictwa Poewangelicku. Opis według karty cmentarza z czerwca 1990 roku. — Opracowanie wtórne · odczyt XII 2026
 
-74. [Meßtischblatt 1∶25 000, arkusze 2369, 2368, 2468 i 2469](https://igrek.amzp.pl/TK25_2369) · DE  
+74. [Meßtischblatt 1∶25 000, arkusze 2369, 2368, 2468 i 2469](http://igrek.amzp.pl/TK25_2369) · DE  
    Christfelde, Ruthenberg, Peterswalde i Preußisch Friedland, uzupełnienia z lat 1935 i 1938. Mapy na tej stronie są złożone z tych czterech arkuszy. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-75. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland](https://igrek.amzp.pl/) · DE  
+75. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland](http://igrek.amzp.pl/) · DE  
    Mapa sztabowa po otwarciu kolei w 1878 roku. Skan w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 76. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
