@@ -338,7 +338,7 @@ Opis pięciu wsi połączonych w jedną parafię. Ostatnie zdanie mówi o cias
 
 Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. Pastor Zollenkopf odszedł, zanim go zbudowano. 7 sierpnia 1898 roku w Kisielicach, wtedy Freystadt, uroczyście wprowadzono go na nowe stanowisko. Został tam drugim duchownym. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
-Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W marcu 1903 roku gazeta podała, że jej pastorem zostaje Robert Richard Höhne. Dotąd był tu duchownym pomocniczym. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W marcu 1903 roku gazeta podała, że jej pastorem zostaje Robert Richard Höhne. Dotąd był tu duchownym pomocniczym. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Pod koniec tego roku parafia dostała 150 marek od Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. [150](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 ![Nowy pastor](assets/u_hoehne1903.webp)
 
@@ -350,7 +350,7 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 
 ### Kasa i order
 
-We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
+We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Na początku 1913 roku pastor Richard Höhne odszedł z zarządu. Przewodniczącym wybrano właściciela majątku Ernsta Panknina. Do zarządu wszedł też Franz Rutz. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
 ### Kto chciał budować statki
 
@@ -418,7 +418,7 @@ Zimą 1930 roku związek osadników z Münsteru zawiózł do Barkowa grupę ro
 
 Po południu obejrzeli Bińcze, a Barkowo następnego ranka. Nie było tu jeszcze nowych domów, stajni ani stodół. Miały stanąć wiosną. Rolnicy spod Münsteru woleliby, żeby domy stały dalej od siebie. Ziemię autor nazwał całkiem dobrą, a przy jeziorze bardziej piaszczystą. Podobała mu się droga do kościoła i jeziora w całej okolicy. „Tylko mieszka tam jeszcze o wiele za mało gospodarzy”, napisał o tych stronach. Sam wybrał ziemię w innym majątku. Na długą drogę radził brać karty. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
 
-W marcu Barkowo oglądało osiemnastu rolników z południa Niemiec. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) Na czerwiec zapowiedziano następny nocny pociąg z Münsteru. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYOE573U7BO7JQJWT6X6RUTSMGX3ZQ3W?issuepage=3) Ilu ludzi naprawdę się tu osiedliło, nie wiemy. W 1925 roku wieś miała 801 mieszkańców, [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) a w 1933 roku 902. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Część z nich to najpewniej osadnicy.
+W marcu Barkowo oglądało osiemnastu rolników z południa Niemiec. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) Na czerwiec zapowiedziano następny nocny pociąg z Münsteru. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYOE573U7BO7JQJWT6X6RUTSMGX3ZQ3W?issuepage=3) W czerwcu nowe osiedla objechało też ośmiu księży z zachodu Niemiec. Towarzyszył im prałat Maximilian Kaller z Piły, zwierzchnik tutejszych katolików. Zatrzymali się także w Barkowie. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) Więcej o tym jest w [kronice Bińcza](https://adamzorib.github.io/bincze/#osadnicy29). Ilu ludzi naprawdę się tu osiedliło, nie wiemy. W 1925 roku wieś miała 801 mieszkańców, [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) a w 1933 roku 902. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Część z nich to najpewniej osadnicy.
 
 ### Nowy młyn w ogniu
 
@@ -626,6 +626,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 XII 1912** — Piekarz Brzezinski podobno sieje żyto w sylwestra. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
 
+**20 II 1913** — Kasa ma nowego przewodniczącego, Ernsta Panknina. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40)
+
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
 **IX 1920** — Majątek Ritgena sprzedaje rozrzutnik nawozu, za ciężki na górki. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7)
@@ -637,6 +639,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1930** — Gazety zapowiadają podział majątku między osadników. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEKV4TPJDYELAPWEAXF5N36XIB6VUCKX?issuepage=4)
 
 **II 1930** — Gazety drukują relację rolnika, który oglądał tu ziemię. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
+**VI 1930** — Ośmiu księży i prałat Kaller oglądają nowe osiedle. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5)
 
 **XII 1931** — Gazeta donosi o pożarze nowego młyna. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7)
 
@@ -1302,6 +1306,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [„Die Presse”, Toruń, nr 62, 14 III 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) · DE  
    Wiadomość urzędowa: Robert Richard Höhne pastorem w Barkowie — Odczyt ze skanu · XII 2026
+
+149. [Deutscher Reichsanzeiger, 17 III 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) · DE  
+   S. 40: zmiany w zarządzie kasy pożyczkowej, wpis z 20 lutego. — Odczyt ze skanu · XII 2026
+
+150. [„Thorner Zeitung”, nr 282, 2 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) · DE  
+   Towarzystwo Gustawa Adolfa rozdziela pieniądze. Barkenfelde 150 marek, Flötenstein 100. — Odczyt ze skanu · XII 2026
+
+151. [Bürener Zeitung, 19 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) · DE  
+   S. 5: relacja z objazdu ośmiu księży z prałatem Kallerem po nowych osiedlach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
