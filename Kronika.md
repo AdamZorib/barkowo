@@ -466,6 +466,12 @@ Na powojennej liście zaginionych z Volkssturmu, czyli z oddziałów, do któr
 
 Dotychczasowi mieszkańcy musieli wyjechać. Na ich miejsce przyszli osadnicy. 14 lipca 1946 roku ksiądz Degler poświęcił dawny kościół ewangelicki jako katolicki. Wrócił do niego stary patron, Trójca Święta. Kościół został filią Chrząstowa. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) W 1947 roku wieś dostała urzędową nazwę Barkowo, a elektryczny młyn przejęło państwo. [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up) [52](https://polona.pl/preview/6b1ef635-ed90-4285-bfc4-c1188c773a69)
 
+### Z Barkowa do Buchowa
+
+W 1945 roku przyjechał do Barkowa człowiek, który należał już do Polskiej Partii Robotniczej, czyli partii komunistów. Najpierw miał własne gospodarstwo. Około 1953 roku poszedł do pracy w gospodarstwie państwowym w pobliskim Buchowie. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
+
+„Długo trwało, zanim ludzie zrozumieli, że w państwowym gospodarstwie też trzeba dobrze pracować”, powiedział gazecie w 1970 roku, przed konferencją partii. Mówił, że dwa lata wcześniej Buchowo miało półtora miliona złotych strat, a teraz już na siebie zarabia. Innego źródła na te liczby nie mamy. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647)
+
 ### Siedziba gromady
 
 Od 1954 roku Barkowo miało własną radę dla kilku wsi. Od końca 1959 roku należało do niej nawet Bińcze. W 1971 roku gromadę zniesiono, a wieś przyłączono do Chrząstowa. Od 1973 roku należała do gminy Chrząstowo, a od 1976 roku do gminy Człuchów. [70](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) W 1957 roku działały tu dwie spółdzielnie rolnicze: „Chłopska Zdobycz” i „9 Maja”. [53](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
@@ -1375,6 +1381,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536) · PL  
    S. 14: „Pieczyste z dzika i wielkie strzelanie”, piknik myśliwych pod Barkowem. — Tekst rozpoznany maszynowo · XII 2026
+
+162. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
+   S. 5: rozmowy przed powiatową konferencją partii w Człuchowie, pracownik PGR w Buchowie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
