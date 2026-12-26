@@ -206,7 +206,7 @@ Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa
 
 ### Profesor na Wielkim Jeziorze
 
-18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w [Bińczu](https://adamzorib.github.io/bincze/). W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w Bińczu. W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 W Wielkim Jeziorze czekała na niego nagroda. Rosła tam lobelia jeziorna, roślina bardzo czystej wody, i właśnie kwitła. Zapisał też poryblin, który dziś także należy do rzadkości. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Sprawozdanie z podróży wydrukowano już po śmierci profesora.
 
@@ -248,7 +248,7 @@ W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry p
 
 W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
 
-30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up) W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
 
 ### Kolej na papierze
 
@@ -994,6 +994,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Der Gesellige”, Grudziądz, nr 257, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) · DE  
    Ogłoszenie agenta ze Złotowa z listopada: majątek w Barkowie i Uniechowie na sprzedaż — Odczyt ze skanu · XII 2026
+
+107. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich leśniczy Röpke z Bińcza, przewodniczący koła w Barkowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
