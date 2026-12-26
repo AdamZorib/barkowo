@@ -298,6 +298,10 @@ Relacja z manewrów w toruńskiej gazecie „Die Presse”, 13 września 1912�
 
 Widzowie myśleli, że książę pojedzie teraz na kwaterę do [Uniechowa](https://adamzorib.github.io/uniechow/). On jednak zatrzymał huzarów na północ od Barkowa, kazał im zsiąść z koni i strzelać do cofającej się piechoty. Potem zapytał o dalsze rozkazy. Odpowiedź brzmiała: „Wróg całkowicie zniszczony, huzarzy mogą odjechać na kwatery”. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up) Dwa lata później wybuchła prawdziwa wojna.
 
+### Żyto w sylwestra
+
+Żyto sieje się jesienią. Piekarz Brzezinski z Barkowa podobno zasiał je dopiero w sylwestra 1912 roku, na kawałku pola o wielkości jednej morgi, czyli około ćwierć hektara. Gazeta uznała, że to chyba jedyny taki przypadek. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4) Czy żyto wzeszło, nie wiemy.
+
 ## 1918–1945 · Czterdzieści dwa telefony
 
 ### Jedna szkoła dla wszystkich
@@ -465,6 +469,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1912** — Schwarz z Koszalina kupuje majątek. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4)
 
 **IX 1912** — Następca tronu szarżuje na baterię haubic. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+
+**31 XII 1912** — Piekarz Brzezinski podobno sieje żyto w sylwestra. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
 
 **16 VI 1925** — Spis: 801 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1004,6 +1010,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [„Die Presse”, Toruń, nr 89, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) · DE  
    Wiadomość z 12 kwietnia: majątek w Barkowie kupuje Schwarz z Koszalina — Odczyt ze skanu · XII 2026
+
+109. [„Die Presse”, Toruń, nr 6, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4) · DE  
+   Wiadomość z Debrzna z 4 stycznia: siew żyta w sylwestra — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
