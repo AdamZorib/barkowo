@@ -260,7 +260,11 @@ W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże 
 
 W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
 
-W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
+W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy. Czy to były dawne pola pani von Lieber, nie wiemy.
+
+![Fabryka Isenberga](assets/u_cemryc1908.webp)
+
+Wpis fabryki wyrobów z cementu w Barkowie, 10 listopada 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35)
 
 ### Barkowo na egzaminie oficerskim
 
@@ -350,7 +354,7 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 
 ### Kasa i order
 
-We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Na początku 1913 roku pastor Richard Höhne odszedł z zarządu. Przewodniczącym wybrano właściciela majątku Ernsta Panknina. Do zarządu wszedł też Franz Rutz. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
+We wsi działała kasa pożyczkowa. Założono ją 23 maja 1883 roku. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10) W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Na początku 1913 roku pastor Richard Höhne odszedł z zarządu. Przewodniczącym wybrano właściciela majątku Ernsta Panknina. Do zarządu wszedł też Franz Rutz. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
 ### Kto chciał budować statki
 
@@ -565,6 +569,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1871** — 84 domy i 782 mieszkańców. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 **1878** — 805 mieszkańców i cegielnia. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83)
+
+**23 V 1883** — Powstaje kasa pożyczkowa. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10)
 
 **III 1885** — Owce mleczne zarządcy Streitza. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81670141/page/n1/mode/1up)
 
@@ -1315,6 +1321,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 151. [Bürener Zeitung, 19 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5) · DE  
    S. 5: relacja z objazdu ośmiu księży z prałatem Kallerem po nowych osiedlach. — Odczyt ze skanu · XII 2026
+
+152. [Deutscher Reichsanzeiger, 13 VI 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10) · DE  
+   S. 10: wpis kasy pożyczkowej w Barkowie, założonej 23 maja. — Odczyt ze skanu · XII 2026
+
+153. [Deutscher Reichsanzeiger, 30 XI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) · DE  
+   S. 35: wpis fabryki wyrobów z cementu Friedricha Isenberga z 10 listopada. — Odczyt ze skanu · XII 2026
+
+154. [Deutscher Reichsanzeiger, 12 VII 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) · DE  
+   S. 21: fabryka wykreślona 28 czerwca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
