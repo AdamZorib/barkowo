@@ -224,7 +224,7 @@ Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska ga
 
 W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
 
-W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
+W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
 
 ### Barkowo na egzaminie oficerskim
 
@@ -278,7 +278,7 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 
 ### Kasa i order
 
-We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
+We wsi działała kasa pożyczkowa. W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
 ### Kto chciał budować statki
 
@@ -301,6 +301,10 @@ Widzowie myśleli, że książę pojedzie teraz na kwaterę do [Uniechowa](https
 ### Żyto w sylwestra
 
 Żyto sieje się jesienią. Piekarz Brzezinski z Barkowa podobno zasiał je dopiero w sylwestra 1912 roku, na kawałku pola o wielkości jednej morgi, czyli około ćwierć hektara. Gazeta uznała, że to chyba jedyny taki przypadek. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4) Czy żyto wzeszło, nie wiemy.
+
+![„Ackerbestellung im Winter”](assets/u_zyto1913.webp)
+
+Po polsku: praca w polu zimą. Wiadomość przyszła z Debrzna, ale Barkenfelde to Barkowo. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
 
 ## 1918–1945 · Czterdzieści dwa telefony
 
@@ -913,7 +917,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Mapa sztabowa po otwarciu kolei w 1878 roku. Skan w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 76. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 77. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie)) · PL  
    Autor podpisuje się Gdaniec, 2007 rok, licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
