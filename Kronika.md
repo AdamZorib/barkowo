@@ -252,6 +252,12 @@ W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczy
 
 30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up) W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
 
+### Lekarz przy aparacie
+
+We wrześniu 1898 roku gazeta z Grudziądza napisała, że z Barkowa można już zadzwonić do Człuchowa, Debrzna i ponad trzydziestu innych miejscowości. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów, a przywołanie rozmówcy drugie tyle. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+Gazeta podała przykład. Ktoś ze wsi rozmawia z lekarzem albo weterynarzem w mieście i lekarz może wcale nie musi przyjeżdżać. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Kolej na papierze
 
 Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała iść przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/), [Słupię](https://adamzorib.github.io/slupia/) i Barkowo, a dalej przez Uniechów i Lędyczek. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapach z lat 1935 i 1938 torów w Barkowie nie ma. [74](http://igrek.amzp.pl/TK25_2369)
@@ -467,6 +473,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 769 mieszkańców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **30 VII 1896** — Grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+
+**30 IX 1898** — Gazeta: z Barkowa można już zadzwonić do Człuchowa i Debrzna. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **V 1900** — Zgoda na zbiórkę na kościół w całej prowincji. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
@@ -1030,6 +1038,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 170 wpisów z miejscem Barkenfelde, Kreis Schlochau, 136 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berkenfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
