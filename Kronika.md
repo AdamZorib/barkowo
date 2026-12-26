@@ -8,7 +8,7 @@ Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągn
 
 ### Wały na półwyspie
 
-Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Konserwator datuje je na IX–XI wiek. Od 1966 roku są w rejestrze zabytków. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Kto je usypał, nie wiemy. Gród nie był tu pierwszy. W okolicy wsi archeolodzy zapisali ponad czterdzieści dawnych miejsc. W kilku mieszkali pierwsi rolnicy, jeszcze w epoce kamienia. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Konserwator datuje wały na IX–XI wiek. Od 1966 roku są w rejestrze zabytków. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Kto je usypał, nie wiemy. Gród nie był tu pierwszy. W okolicy wsi archeolodzy zapisali ponad czterdzieści dawnych miejsc. W kilku mieszkali pierwsi rolnicy, jeszcze w epoce kamienia. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### 3 lutego 1347 roku
 
@@ -192,7 +192,7 @@ Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na ś
 
 W 1885 roku Barkowo miało 918 mieszkańców, w tym trzynastu Żydów. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Dziesięć lat później było ich już tylko 769. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) W całym powiecie ludzie wyjeżdżali wtedy do miast i na zachód, najpewniej więc i stąd. W 1910 roku liczba wzrosła do 811. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-W 1887 roku do szkoły chodziło 199 dzieci, katolickich i ewangelickich razem. Nauczycieli było dwóch. Joachim Kopal, katolik, urodził się w 1816 roku. Wilhelm Raguse, ewangelik, był od niego młodszy o 47 lat. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
+W 1887 roku do szkoły chodziło 199 dzieci, katolickich i ewangelickich razem. Nauczycieli było dwóch. Joachim Kopal, katolik, urodził się w 1816 roku. W 1841 roku nauczyciel o tym samym imieniu i nazwisku zaczął uczyć w [Żychcach](https://adamzorib.github.io/zychce/#szkola1841). [156](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) To najpewniej on. Wilhelm Raguse, ewangelik, był od niego młodszy o 47 lat. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
 
 ![Spis z 1885 roku](assets/g1885.webp)
 
@@ -260,7 +260,7 @@ W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże 
 
 W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
 
-W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy. Czy to były dawne pola pani von Lieber, nie wiemy.
+W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy były to dawne pola pani von Lieber, nie wiemy. Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy.
 
 ![Fabryka Isenberga](assets/u_cemryc1908.webp)
 
@@ -320,7 +320,7 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała i
 
 ### Wiosna 1900 roku
 
-W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli miejscowych Żydów i doszło do zamieszek. Sędzia śledczy szukał trzech parobków, którzy mogli coś wiedzieć. Jego wezwanie przedrukowała nawet gazeta z Kaiserslautern. Jeden miał pochodzić „z Chrząstowa albo z Barkowa”. [41](https://www.digitale-sammlungen.de/de/view/bsb12042325?page=703) Zabójcy nigdy nie znaleziono, a opowieści o żydowskim mordzie były zmyślone.
+W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli miejscowych Żydów i doszło do zamieszek. Sędzia śledczy szukał trzech parobków, którzy mogli coś wiedzieć. Jego wezwanie przedrukowała nawet gazeta z Kaiserslautern. Jeden miał pochodzić „z Chrząstowa albo z Barkowa”. [41](https://www.digitale-sammlungen.de/de/view/bsb12042325?page=703) Zabójcy nigdy nie znaleziono. Oskarżenie Żydów było kłamstwem.
 
 ### Las, woda i nauczyciel
 
@@ -441,6 +441,12 @@ Centrala Barkenfelde obsługiwała też sąsiednie wsie. Jej lista z 1942 roku
 ![Wszystkie telefony centrali Barkenfelde](assets/telefony1942.webp)
 
 Rolnicy, karczmarze, położna, rybak, młyn i posterunek żandarmerii w Biskupnicy. Są tu także abonenci z Biskupnicy, Bińcza, Chrząstowa i Schildbergu. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+
+### Nocleg w młynie
+
+Rano 13 lutego 1945 roku rodzina, która uciekała przed frontem, musiała opuścić Debrzno. Zabrali ją żołnierze, którzy wieźli amunicję do Barkowa. Jedna z kobiet prowadziła dziennik. Po latach wydrukowało go niemieckie pismo i podpisało imieniem Anita M. „Mamy przyjemny pokój z kilkoma łóżkami”, zapisała. Był to pokój w młynie w Barkowie, u gospodarza Rittkena. [155](https://archive.org/details/courage_202505) Chodzi najpewniej o Georga Ritgena, który miał tam telefon. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+
+Wieczorem burmistrz obiecał pomoc. Następnego dnia o dziewiątej zaprzągł konie i zawiózł rodzinę do [Bińcza](https://adamzorib.github.io/bincze/). 16 lutego Anita wróciła na rowerze, bo szukała zgubionego wozu. Dojechała aż do pustego Debrzna. W Barkowie dwaj wojskowi nie chcieli jej uwierzyć, że tam była. Myśleli, że miasto leży już za frontem. Dali jej chleb z serem, wódkę i papierosy. [155](https://archive.org/details/courage_202505) Dalszy ciąg tej podróży jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
 ### 24 lutego 1945 roku
 
@@ -651,6 +657,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1931** — Gazeta donosi o pożarze nowego młyna. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7)
 
 **1939** — 808 mieszkańców, 49 zagród poza wsią. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+
+**13 II 1945** — Uciekinierzy z Debrzna nocują w młynie. [155](https://archive.org/details/courage_202505)
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. W lutym płonie kościół katolicki. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1330,6 +1338,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [Deutscher Reichsanzeiger, 12 VII 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) · DE  
    S. 21: fabryka wykreślona 28 czerwca. — Odczyt ze skanu · XII 2026
+
+155. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
+   S. 38 (plik courage_sh03): dziennik podpisany Anita M., wpisy z 13, 14 i 16 lutego 1945 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [„Amtsblatt” rejencji w Kwidzynie, 1841, s. 320](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) · DE  
+   Nauczyciel Joachim Kopal zatrudniony w Żychcach na dwa lata, 22 lipca 1841 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
