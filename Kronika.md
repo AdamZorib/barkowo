@@ -60,7 +60,7 @@ Po łacinie: wieś, w której jest kościół, ma osiemdziesiąt włók. Cztery
 
 ### Własny proboszcz i filia
 
-W połowie szesnastego wieku Barkowo miało własną parafię. Trzydziestu gospodarzy oddawało kościołowi żyto. W 1617 roku wieś została filią [Chrząstowa](https://adamzorib.github.io/chrzastowo/). [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Oznacza to, że kościół stał dalej, ale proboszcz mieszkał gdzie indziej. Po wojnie ze Szwedami obie wsie przyłączono do parafii w Człuchowie. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Dopiero w 1873 roku Chrząstowo znowu dostało księdza, a z nim Barkowo. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Tak jest do dziś.
+W połowie szesnastego wieku Barkowo miało własną parafię. Trzydziestu gospodarzy oddawało kościołowi żyto. W 1617 roku wieś została filią Chrząstowa. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Oznacza to, że kościół stał dalej, ale proboszcz mieszkał gdzie indziej. Po wojnie ze Szwedami obie wsie przyłączono do parafii w Człuchowie. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Dopiero w 1873 roku Chrząstowo znowu dostało księdza, a z nim Barkowo. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Tak jest do dziś.
 
 ### Zasadzka przy młynie
 
@@ -480,15 +480,29 @@ Niedługo później prostowano drogę. Świetlica podobno przeszkadzała, więc 
 
 W 1985 roku zaczęli od nowa. Było ich dwudziestu czterech. Urządzili festyn ze strażakami, na który przyszła prawie cała wieś, i drugi nad jeziorem Biały Zdrój. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
+### Kamienie dla drogowców
+
+W październiku 1995 roku gazeta pokazała na zdjęciu wytwórnię mas bitumicznych w Barkowie. Robiono w niej asfalt na drogi, od 220 do 250 ton dziennie. Należała do przedsiębiorstwa robót drogowych z Człuchowa. Bazalt przywożono ze Złotoryi. Kamienie polne kupowano na miejscu, po sześć złotych za tonę. Okoliczni rolnicy zwozili ich prawie dwa tysiące ton miesięcznie. Nowością była mieszanka robiona według niemieckiej technologii. Miała chronić drogę przed koleinami. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) Czy to ta sama wytwórnia, która zajęła boisko młodzieży, gazeta nie mówi.
+
 ### Kamienie za góry
 
 Wiosną 2000 roku 23 dzieci z Barkowa postanowiło pojechać na obóz do Popradu na Słowacji. Kosztował pięćset złotych od osoby. Większość tych pieniędzy trzeba było zdobyć. Dzieci czyściły rowy w lasach i zbierały kamienie z pól. Za tonę dostawały czternaście złotych. Grupka uczniów potrafiła w trzy godziny zebrać trzy pełne przyczepy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 
 Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę piłkarską. Kiedy brakowało zawodnika, sama stawała na bramce. Gdy dziewczyny zapytały, dlaczego trenują tylko chłopcy, założyła im drużynę siatkówki. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857) Pod koniec sierpnia dzieci opowiadały o wejściu na 2300 metrów i o wygranej z juniorami z Popradu. Wcześniej były nad morzem. „Góry są jednak dużo piękniejsze”, stwierdziły. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59877)
 
+### Poseł w sklepie z meblami
+
+W piątek 21 listopada 2003 roku poseł Sojuszu Lewicy Demokratycznej spotkał się z mieszkańcami Barkowa. Rozmawiano w sklepie z meblami. Mówiono o świetlicy, której nikt nie używa, o dowożeniu dzieci do szkoły i o tym, że nie opłaca się sprzedawać świń. Wieś od wielu lat czekała też na chodnik. „Ten chodnik jest naszą zmorą”, powiedziała jedna z mieszkanek. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
+
+Wójta nie było. Dzień wcześniej rozwieszono jego ogłoszenie, że spotkanie „zdaje się mieć wybitnie partyjny i prywatny charakter”. Wójt tłumaczył, że dowiedział się o nim dopiero we wtorek, a na piątek miał już umówione spotkanie w Gdańsku. Niezręcznie byłoby mu też rozmawiać z posłem w prywatnym lokalu. Organizator i poseł odpowiadali, że nie chodzi o partię. „Tu chodzi o dobro wsi”, mówił organizator i dodawał, że gmina wszystko blokuje. Na pytania odpowiadał sekretarz gminy. On i poseł obiecali upominać się o chodnik. Wójt powiedział gazecie, że gmina wstąpiła do stowarzyszenia, które stara się o przebudowę drogi nr 22. Gazeta uznała, że to szansa na chodnik w Barkowie. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
+
+W grudniu 2007 roku gmina zapowiadała, że w następnym roku przy tej drodze będą nowe chodniki w [Chrząstowie](https://adamzorib.github.io/chrzastowo/) i Barkowie. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) W grudniu 2008 roku otwarto przebudowaną drogę od Chrząstowa do [Lędyczka](https://adamzorib.github.io/ledyczek/). Czy powstał przy niej chodnik w Barkowie, gazeta nie napisała. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) W sierpniu 2009 roku gotowa była też droga z Barkowa do [Strzeczony](https://adamzorib.github.io/strzeczona/). Miała 5,6 kilometra i kosztowała 8,33 miliona złotych, z czego 5,9 miliona dała Unia Europejska. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) W projekcie tej drogi były nowe chodniki w Barkowie i Strzeczonie, razem ponad kilometr. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
+
 ### Po roku 2000
 
 W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+
+W listopadzie 2003 roku w filii gimnazjum w Barkowie otwarto salę komputerową. Remont i komputery kosztowały 43 tysiące złotych. Zapłaciła gmina. W oknach założono kraty, a w wejściu drzwi przeciw włamaniom. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
 
 W lipcu 2004 roku gazeta opisała jubileusz Koła Łowieckiego „Orzeł” z Barkowa. Koło miało pięćdziesiąt lat. W czasie uroczystości lał deszcz, ale ksiądz poświęcił nowy sztandar. Myśliwych było wtedy 44. Mówili, że nie tylko polują: sadzą też las i dokarmiają zwierzęta. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
@@ -644,15 +658,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1985** — Festyn ze strażakami i drugi nad jeziorem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
+**X 1995** — Gazeta pisze o skupie kamieni w wytwórni asfaltu. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
+
 **lato 2000** — Obóz w Popradzie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59877)
 
 **II 2002** — Porozumienie szkół, gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 **VII 2003** — Wybuch w wytwórni asfaltu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
+**21 XI 2003** — Spotkanie z posłem w sklepie z meblami. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
+
 **VII 2004** — Gazeta pisze o pięćdziesięciu latach Koła Łowieckiego „Orzeł”. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
 **29 XI 2007** — Kościół w rejestrze zabytków, nr A-1819. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+
+**VIII 2009** — Gazeta pisze, że droga do Strzeczony jest gotowa. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
 
 **2021** — 370 mieszkańców. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie)
 
@@ -1252,6 +1272,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 140. [„Wurzener Tageblatt”, 8 XII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7) · DE  
    S. 7: pożar młyna w Barkenfelde — Odczyt ze skanu · XII 2026
+
+141. [Głos Pomorza, 4 X 1995, nr 230 (13379)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) · PL  
+   S. 4: podpis pod zdjęciem z wytwórni mas bitumicznych w Barkowie. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XI 2003, nr 48/270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593) · PL  
+   S. 1 i 3: spotkanie posła z mieszkańcami Barkowa. Racje organizatora i wójta. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 XI 2003, nr 47/269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592) · PL  
+   S. 4: nowa sala komputerowa w filii gimnazjum w Barkowie. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 18: plany gminy Człuchów, tekst o inwestycjach. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   S. 7: otwarcie przebudowanej drogi nr 22 od Chrząstowa do Lędyczka. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360) · PL  
+   S. 10–11: projekt przebudowy drogi z Barkowa do Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+
+147. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) · PL  
+   S. 5: gotowa droga z Barkowa do Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
