@@ -232,6 +232,8 @@ Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska ga
 
 W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
 
+W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże gospodarstwa. Gustav Streitz miał 131 hektarów i cegielnię, Schmieder 198 hektarów, a wdowa Kaun na młynie 224 hektary. Największe gospodarstwo, 276 hektarów, należało do Richarda Reicha. Było w nim 300 owiec, 40 sztuk bydła, 12 koni i 10 świń. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+
 W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
 
 W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
@@ -310,7 +312,7 @@ Ewangelicy z Barkowa należeli kolejno do parafii w Bińczu i w [Olszanowie](
 
 Opis pięciu wsi połączonych w jedną parafię. Ostatnie zdanie mówi o ciasnej sali w katolickiej szkole. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
-Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
+Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. Pastor Zollenkopf odszedł, zanim go zbudowano. 7 sierpnia 1898 roku w Kisielicach, wtedy Freystadt, uroczyście wprowadzono go na nowe stanowisko. Został tam drugim duchownym. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
 Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -434,6 +436,8 @@ Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę pi�
 
 W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z [Koczały](https://adamzorib.github.io/koczala/). [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
+W lipcu 2004 roku gazeta opisała jubileusz Koła Łowieckiego „Orzeł” z Barkowa. Koło miało pięćdziesiąt lat. W czasie uroczystości lał deszcz, ale ksiądz poświęcił nowy sztandar. Myśliwych było wtedy 44. Mówili, że nie tylko polują: sadzą też las i dokarmiają zwierzęta. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
+
 29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
 
 W wykazie zabytków gminy zapisano całą zagrodę młynarza: młyn, dom, chlewik i magazyn na zboże, wszystko z początku XX wieku. Jest tam też kilka domów z XIX wieku i trzy cmentarze. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
@@ -518,11 +522,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1897** — Gazeta: w Barkowie powstaje młyn spółdzielczy na parę. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1)
 
+**7 VIII 1898** — Pastor Zollenkopf zostaje duchownym w Kisielicach. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4)
+
 **30 IX 1898** — Gazeta: z Barkowa można już zadzwonić do Człuchowa i Debrzna. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **V 1900** — Zgoda na zbiórkę na kościół w całej prowincji. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
 **1902** — Powstaje parafia ewangelicka. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+
+**1903** — Książka adresowa wymienia cztery duże gospodarstwa. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
 **1 XII 1905** — Spis: 741 mieszkańców. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
@@ -573,6 +581,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2002** — Porozumienie szkół, gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 **VII 2003** — Wybuch w wytwórni asfaltu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+
+**VII 2004** — Gazeta pisze o pięćdziesięciu latach Koła Łowieckiego „Orzeł”. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
 **29 XI 2007** — Kościół w rejestrze zabytków, nr A-1819. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1111,6 +1121,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [„Die Presse”, Toruń, nr 166, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1) · DE  
    Wiadomość z Człuchowa z 13 lipca: Zander sprzedaje majątek w Barkenfelde — Odczyt ze skanu · XII 2026
+
+120. [Westpreussisches Güter-Adressbuch, 1903, s. 140–141](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) · DE  
+   Cztery duże gospodarstwa w Barkowie. Liczby są na s. 140, nazwiska właścicieli na s. 141 — Odczyt ze skanu · XII 2026
+
+121. [„Der Gesellige”, Grudziądz, nr 185, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) · DE  
+   Wiadomość z Kisielic (Freystadt) z 7 sierpnia: wprowadzenie Zollenkopfa z Barkowa na drugiego duchownego — Odczyt ze skanu · XII 2026
+
+122. [Dziennik Człuchowski (Dziennik Bałtycki), 16 VII 2004, s. 7](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240) · PL  
+   Pięćdziesiąt lat Koła Łowieckiego „Orzeł” — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
