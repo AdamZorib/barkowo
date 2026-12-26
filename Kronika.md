@@ -338,7 +338,11 @@ Opis pięciu wsi połączonych w jedną parafię. Ostatnie zdanie mówi o cias
 
 Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. Pastor Zollenkopf odszedł, zanim go zbudowano. 7 sierpnia 1898 roku w Kisielicach, wtedy Freystadt, uroczyście wprowadzono go na nowe stanowisko. Został tam drugim duchownym. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
-Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W marcu 1903 roku gazeta podała, że jej pastorem zostaje Robert Richard Höhne. Dotąd był tu duchownym pomocniczym. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+
+![Nowy pastor](assets/u_hoehne1903.webp)
+
+Urzędowa wiadomość z 1903 roku o Robercie Richardzie Höhnem. „Barkenfelde” to Barkowo. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1)
 
 ![Kościół Trójcy Świętej](assets/kosciol07.webp)
 
@@ -603,6 +607,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1900** — Zgoda na zbiórkę na kościół w całej prowincji. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
 
 **1902** — Powstaje parafia ewangelicka. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+
+**III 1903** — Robert Richard Höhne zostaje pastorem. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1)
 
 **1903** — Książka adresowa wymienia cztery duże gospodarstwa. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
@@ -1293,6 +1299,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 147. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) · PL  
    S. 5: gotowa droga z Barkowa do Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+
+148. [„Die Presse”, Toruń, nr 62, 14 III 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) · DE  
+   Wiadomość urzędowa: Robert Richard Höhne pastorem w Barkowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
