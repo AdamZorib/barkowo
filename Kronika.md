@@ -222,11 +222,35 @@ W Wielkim Jeziorze czekała na niego nagroda. Rosła tam lobelia jeziorna, roś
 
 Sprawozdanie z podróży Roberta Caspary’ego. Dwie rośliny z Wielkiego Jeziora wyróżniono tłustym drukiem: poryblin i lobelię „w kwiecie”. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
+### Białe jagody
+
+W 1885 roku nauczyciel Sommer znalazł koło Barkowa białe jagody. To były zwykłe czarne jagody, tylko bez barwnika. Nie były chore i smakowały tak samo. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10)
+
+Kilka lat później, najpewniej w 1889 roku, takie same jagody zebrał w powiecie nauczyciel Kamp z [Koczały](https://adamzorib.github.io/koczala/). Był z nim wysłannik towarzystwa botaników. Krzaczki rosły w lesie koło jeziora, na dwóch metrach kwadratowych. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10)
+
 ### Owce do dojenia
 
 W 1885 roku zarządca Streitz sprowadził do Barkowa owce mleczne z Fryzji Wschodniej. Nikt w okolicy takich nie znał. Chwalił je w gazecie. Zimą i latem, dzień i noc szukają paszy na dworze. Wełny dają od ośmiu do dwunastu funtów, a mleko mają lepsze niż krowy. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81670141/page/n1/mode/1up)
 
 Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska gazeta wydrukowała kwietniowy list Leo Streitza, właściciela majątku w Barkowie, do fabrykanta piwa słodowego. Dawał je chorej żonie trzy razy dziennie po kieliszku i prosił o następną skrzynkę. Dodał, że piwo „chętnie się pije”. [104](https://archive.org/details/jbc.bj.uj.edu.pl.0607_NDIGCZAS042923_103076454/page/n2) List wybrał sam sprzedawca, więc trudno wiedzieć, ile w nim prawdy.
+
+### Barkowo w Afryce
+
+Streitz miał też większy plan. W marcu 1886 roku on i Rudolf Hilgendorff podpisali w Barkowie odezwę. Obaj byli zarządcami majątków. Chcieli uprawiać 10 000 mórg, czyli około 2500 hektarów, w Afryce Wschodniej. Prosili ludzi o 50 000 marek. Obiecywali, że za kilka lat ziemia będzie warta sto razy więcej. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CETEE6WVCXJOZWOARO7LWID6L7CUY2UN?issuepage=5)
+
+Gazety ostrzegały. Jedna nazwała odezwę krzykliwą reklamą. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CETEE6WVCXJOZWOARO7LWID6L7CUY2UN?issuepage=5) W drugiej szef towarzystwa kolonialnego, Carl Peters, oświadczył, że nikt nie prosił go o ziemię, a jej sprzedaż i tak jest wstrzymana. Odezwę dołączono też do gazety z Chojnic. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I3XIOXFIOGYR25BSB757HFC6FDCPBUF4?issuepage=3)
+
+Mimo to pojechali. 25 sierpnia 1886 roku Streitz napisał list koło stacji Dunda, w dzisiejszej Tanzanii. Nad datą stoi nazwa „Barkenfelde”, po niemiecku Barkowo. Najpewniej nazwał tak swoje nowe gospodarstwo. Miał przy sobie żonę i dziecko. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2)
+
+Pisał, że już nie tęsknią za Niemcami. O miejscowych robotnikach napisał, że są spokojni i zręczni, że ich szanuje i bardzo lubi. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2) To słowa człowieka, który korzystał z ich pracy. Co oni myśleli o nim, nie wiemy. Prosił o 1000 mórg ziemi, po marce za morgę, na kredyt. Czyja była ta ziemia wcześniej, nie napisał. List wydrukowała gazeta, która popierała kolonie. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2)
+
+![„Leo Streitz, Colonist”](assets/u_list1886.webp)
+
+Koniec listu z Afryki. Pod nim gazeta dodała, że Streitz i Hilgendorff pojechali wbrew radzie towarzystwa kolonialnego. 6 października 1886 roku. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2)
+
+Ta ziemia nie była niczyja. Stacja Dunda stała w Usaramo, kraju ludu Zaramo. W 1885 roku wysłannik towarzystwa kolonialnego podpisał tam 25 umów o oddaniu ziemi. Sam przyznał, że ludzie, którzy je podpisali, nawet w przybliżeniu ich nie rozumieli. [129](https://de.wikipedia.org/wiki/Usaramo_(Landschaft))
+
+Latem 1887 roku gazeta wymieniła rolnika Hilgendorffa na innej stacji. To najpewniej ten sam człowiek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5BOUXUE62HYHR5C6EDRDX25IAVXZXD42?issuepage=3) W 1888 roku ludzie na wybrzeżu wystąpili przeciw rządom towarzystwa. Niemcy stłumili powstanie siłą. Zginęło kilka tysięcy osób. [130](https://de.wikipedia.org/wiki/Aufstand_der_ostafrikanischen_K%C3%BCstenbev%C3%B6lkerung) W 1898 roku gazeta żałowała, że przez to powstanie przepadło, co zaczęli Hilgendorff i Streitz. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IECM625RDZW3KVMD3KRU3L7BI6YSUNVF?issuepage=10) Co było dalej z rodziną Streitza, nie wiemy. W 1903 roku majątek w Barkowie miał Gustav Streitz. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) Czy był krewnym Leo, też nie wiemy.
 
 ### Majątek w kawałkach
 
@@ -360,6 +384,14 @@ Wilhelm Latz z 43. pułku piechoty jest na listach trzy razy. W grudniu 1914 i
 
 ## 1918–1945 · Czterdzieści dwa telefony
 
+### Za ciężki na górki
+
+Po pierwszej wojnie majątek Ritgena w Barkowie dawał ogłoszenia do berlińskiej gazety dla rolników. W lutym 1919 roku sprzedawał łubin i sporek do siewu oraz sadzonki żywokostu. Żywokost miał dawać dużo paszy dla świń, krów i koni. Tysiąc sadzonek kosztowało 12 marek. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQU2NES2UZEM2ZKGR4PK4IFCLKKXBNU?issuepage=8)
+
+We wrześniu 1920 roku na sprzedaż był mało używany rozrzutnik nawozu, szeroki na cztery metry. Powód podano wprost: „weil für Berge zu schwer”, czyli za ciężki na górki. Kosztował 3000 marek. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7) Kilka dni później majątek miał do sprzedania 600 cetnarów sadzeniaków. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMOCZGTN5U3BN2IFHXLB2F3ZCZROEA45?issuepage=6)
+
+W 1942 roku przy młynie mieszkał Georg Ritgen. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Czy był z tej samej rodziny, nie wiemy.
+
 ### Jedna szkoła dla wszystkich
 
 Barkowo zostało po pierwszej wojnie w Niemczech. W 1925 roku mieszkało tu 801 osób: 419 katolików i 380 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Dwa lata później do szkoły chodziło 99 dzieci, 52 ewangelickie i 47 katolickich. Uczyły się razem w czterech klasach. Z trzech nauczycieli dwóch było katolikami, a jeden ewangelikiem. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
@@ -367,6 +399,28 @@ Barkowo zostało po pierwszej wojnie w Niemczech. W 1925 roku mieszkało tu 8
 ![Szkoła w liczbach](assets/szk1927.webp)
 
 Nr 22. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dla ewangelików i katolików. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Majątek z cennikiem
+
+Na początku 1930 roku gazety zapowiedziały podział majątku w Barkowie. W tych latach dzielono też [Bińcze](https://adamzorib.github.io/bincze/#osadnicy29), [Sąpolno](https://adamzorib.github.io/sapolno/#szwabi1930) i [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/#podzial1930). Tutejszy majątek miał 355 hektarów, w tym 55 hektarów wody. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4Z7CTVVI4IB35FIFEHGRQNMM4ZZTGVI3?issuepage=5)
+
+Planowano około dwudziestu gospodarstw i działek. Najwięcej, około jedenastu, miało mieć po 60 mórg, czyli 15 hektarów. Robotnicy mogli kupić po 6 mórg. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4Z7CTVVI4IB35FIFEHGRQNMM4ZZTGVI3?issuepage=5) Jedna działka była dla rybaka, razem z jeziorem. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEKV4TPJDYELAPWEAXF5N36XIB6VUCKX?issuepage=4) W domach miały być trzy pokoje, kuchnia i osobna kuchnia do gotowania paszy. Do każdego miał dojść prąd. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4Z7CTVVI4IB35FIFEHGRQNMM4ZZTGVI3?issuepage=5)
+
+Za 60 mórg trzeba było od razu wpłacić około 5000 marek, a za działkę robotnika 1500. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4Z7CTVVI4IB35FIFEHGRQNMM4ZZTGVI3?issuepage=5) W czerwcu pisano już o 5000–6000 marek. Kandydat musiał mieć ponad 8000. Resztę spłacał latami. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) Czerwcowy wyjazd z Münsteru był tylko dla katolików. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYOE573U7BO7JQJWT6X6RUTSMGX3ZQ3W?issuepage=3)
+
+### Nocnym pociągiem po ziemię
+
+Zimą 1930 roku związek osadników z Münsteru zawiózł do Barkowa grupę rolników. Wyjechali o północy i po dwunastu godzinach wysiedli w [Wierzchowie](https://adamzorib.github.io/wierzchowo/). Jeden z nich opisał to w gazecie. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
+Po południu obejrzeli Bińcze, a Barkowo następnego ranka. Nie było tu jeszcze nowych domów, stajni ani stodół. Miały stanąć wiosną. Rolnicy spod Münsteru woleliby, żeby domy stały dalej od siebie. Ziemię autor nazwał całkiem dobrą, a przy jeziorze bardziej piaszczystą. Podobała mu się droga do kościoła i jeziora w całej okolicy. „Tylko mieszka tam jeszcze o wiele za mało gospodarzy”, napisał o tych stronach. Sam wybrał ziemię w innym majątku. Na długą drogę radził brać karty. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
+W marcu Barkowo oglądało osiemnastu rolników z południa Niemiec. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) Na czerwiec zapowiedziano następny nocny pociąg z Münsteru. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYOE573U7BO7JQJWT6X6RUTSMGX3ZQ3W?issuepage=3) Ilu ludzi naprawdę się tu osiedliło, nie wiemy. W 1925 roku wieś miała 801 mieszkańców, [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) a w 1933 roku 902. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Część z nich to najpewniej osadnicy.
+
+### Nowy młyn w ogniu
+
+Na początku grudnia 1931 roku gazeta z Saksonii napisała o pożarze w Barkowie. Spłonął nowo zbudowany młyn Hermanna Prigranna, a w nim wszystkie maszyny. Przepadły też duże zapasy mąki i zboża. Ogień przeszedł już na sąsiednie budynki, ale strażacy je uratowali. Przyczyny nie znano. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7)
+
+W spisie telefonów z 1942 roku jest młyn gospodarza Georga Ritgena. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Czy to ten sam młyn, nie wiemy.
 
 ### Czterdzieści dziewięć samotnych zagród
 
@@ -434,7 +488,7 @@ Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę pi�
 
 ### Po roku 2000
 
-W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z [Koczały](https://adamzorib.github.io/koczala/). [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
 
 W lipcu 2004 roku gazeta opisała jubileusz Koła Łowieckiego „Orzeł” z Barkowa. Koło miało pięćdziesiąt lat. W czasie uroczystości lał deszcz, ale ksiądz poświęcił nowy sztandar. Myśliwych było wtedy 44. Mówili, że nie tylko polują: sadzą też las i dokarmiają zwierzęta. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
@@ -500,6 +554,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1885** — Spis: 918 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
+**1885** — Nauczyciel Sommer znajduje koło wsi białe jagody. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10)
+
+**III 1886** — Dwaj zarządcy z Barkowa zbierają pieniądze na plantację w Afryce Wschodniej. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CETEE6WVCXJOZWOARO7LWID6L7CUY2UN?issuepage=5)
+
+**25 VIII 1886** — Leo Streitz pisze list z afrykańskiego „Barkenfelde”. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2)
+
 **18 VIII 1887** — Robert Caspary bada jeziora. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 **12–14 XI 1891** — Agent chce sprzedać majątek pani von Lieber, w całości albo w kawałkach. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5)
@@ -548,9 +608,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
+**IX 1920** — Majątek Ritgena sprzedaje rozrzutnik nawozu, za ciężki na górki. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7)
+
 **16 VI 1925** — Spis: 801 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 **1 V 1927** — 99 dzieci w czterech klasach. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**I 1930** — Gazety zapowiadają podział majątku między osadników. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEKV4TPJDYELAPWEAXF5N36XIB6VUCKX?issuepage=4)
+
+**II 1930** — Gazety drukują relację rolnika, który oglądał tu ziemię. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
+
+**XII 1931** — Gazeta donosi o pożarze nowego młyna. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7)
 
 **1939** — 808 mieszkańców, 49 zagród poza wsią. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
 
@@ -1130,6 +1198,60 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Dziennik Człuchowski (Dziennik Bałtycki), 16 VII 2004, s. 7](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240) · PL  
    Pięćdziesiąt lat Koła Łowieckiego „Orzeł” — Tekst rozpoznany maszynowo · XII 2026
+
+123. [„Königsberger Hartungsche Zeitung”, 9 III 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10) · DE  
+   S. 10: sprawozdanie z posiedzenia Pruskiego Towarzystwa Botanicznego, białe jagody — Odczyt ze skanu · XII 2026
+
+124. [„Die Reform”, 26 III 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CETEE6WVCXJOZWOARO7LWID6L7CUY2UN?issuepage=5) · DE  
+   S. 5: odezwa Streitza i Hilgendorffa z Barkenfelde, z krytyką gazety — Odczyt ze skanu · XII 2026
+
+125. [„Berliner Tageblatt”, 28 III 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I3XIOXFIOGYR25BSB757HFC6FDCPBUF4?issuepage=3) · DE  
+   S. 3: ostrzeżenie przed odezwą Streitza i Hilgendorffa — Odczyt ze skanu · XII 2026
+
+126. [„Berliner Börsen-Zeitung”, 6 X 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2) · DE  
+   S. 2: list Leo Streitza z 25 sierpnia 1886. Gazeta popierała kolonie — Odczyt ze skanu · XII 2026
+
+127. [„Allgemeiner Anzeiger für Rheinland-Westphalen”, 12 VII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5BOUXUE62HYHR5C6EDRDX25IAVXZXD42?issuepage=3) · DE  
+   S. 3: obsada stacji w Afryce Wschodniej — Odczyt tekstu maszynowego · XII 2026
+
+128. [„Deutsche Zeitung”, 6 I 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IECM625RDZW3KVMD3KRU3L7BI6YSUNVF?issuepage=10) · DE  
+   S. 10: wspomnienie o pierwszych osadnikach w Afryce Wschodniej — Odczyt ze skanu · XII 2026
+
+129. [Usaramo, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Usaramo_(Landschaft)) · DE  
+   Kraj ludu Zaramo i umowy o ziemię z 1885 roku — Opracowanie wtórne · odczyt XII 2026
+
+130. [Aufstand der ostafrikanischen Küstenbevölkerung, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Aufstand_der_ostafrikanischen_K%C3%BCstenbev%C3%B6lkerung) · DE  
+   Powstanie z lat 1888–1890 w Afryce Wschodniej — Opracowanie wtórne · odczyt XII 2026
+
+131. [„Deutsche Tageszeitung”, 16 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQU2NES2UZEM2ZKGR4PK4IFCLKKXBNU?issuepage=8) · DE  
+   S. 8: ogłoszenia majątku Ritgena: żywokost, łubin i sporek — Odczyt tekstu maszynowego · XII 2026
+
+132. [„Deutsche Tageszeitung”, 6 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7) · DE  
+   S. 7: ogłoszenie majątku Ritgena: rozrzutnik nawozu — Odczyt ze skanu · XII 2026
+
+133. [„Deutsche Tageszeitung”, 10 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMOCZGTN5U3BN2IFHXLB2F3ZCZROEA45?issuepage=6) · DE  
+   S. 6: ogłoszenie majątku Ritgena: sadzeniaki — Odczyt tekstu maszynowego · XII 2026
+
+134. [„Bürener Zeitung”, 15 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEKV4TPJDYELAPWEAXF5N36XIB6VUCKX?issuepage=4) · DE  
+   S. 4: zapowiedź podziału majątku na 19 miejsc, działka rybaka z jeziorem — Odczyt ze skanu · XII 2026
+
+135. [„Oldenburgische Volkszeitung”, 2 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4Z7CTVVI4IB35FIFEHGRQNMM4ZZTGVI3?issuepage=5) · DE  
+   S. 5: podział majątku w Barkenfelde: powierzchnia, domy i ceny — Odczyt tekstu maszynowego · XII 2026
+
+136. [„Wittener Tageblatt”, 18 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5) · DE  
+   S. 5: relacja uczestnika wyjazdu, „Ostsiedlerfahrt durch die Ostmark”. Ten sam tekst: „Hörder Volksblatt”, 17 II, i „Oldenburgische Volkszeitung”, 18 II 1930 — Odczyt ze skanu · XII 2026
+
+137. [„Verbo Schussen-Bote”, 5 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TZSA7SRZC4LBLSJ6E64ATQ4WCJ5GWWL?issuepage=3) · DE  
+   S. 3: wyjazd osiemnastu rolników z południa Niemiec, 22–26 marca. Tę samą notatkę wydrukowały inne gazety z Wirtembergii — Odczyt ze skanu · XII 2026
+
+138. [„Sächsische Volkszeitung”, 13 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55RC55ZBPGYIABC3PFCONIRCR255ZXXW?issuepage=8) · DE  
+   S. 8: ogłoszenie o gospodarstwach w Barkenfelde i Sampohl, ceny i warunki — Odczyt ze skanu · XII 2026
+
+139. [„Bürener Zeitung”, 7 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DYOE573U7BO7JQJWT6X6RUTSMGX3ZQ3W?issuepage=3) · DE  
+   S. 3: zapowiedź wyjazdu do Barkenfelde i Sampohl w poniedziałek Zielonych Świątek — Odczyt ze skanu · XII 2026
+
+140. [„Wurzener Tageblatt”, 8 XII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ENRJ7O5ICDVK2VV4KZUL5PMXOOV6UE36?issuepage=7) · DE  
+   S. 7: pożar młyna w Barkenfelde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
