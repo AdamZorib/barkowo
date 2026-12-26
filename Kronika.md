@@ -356,6 +356,8 @@ Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 200
 
 We wsi działała kasa pożyczkowa. Założono ją 23 maja 1883 roku. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10) W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Na początku 1913 roku pastor Richard Höhne odszedł z zarządu. Przewodniczącym wybrano właściciela majątku Ernsta Panknina. Do zarządu wszedł też Franz Rutz. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
+Kaun z Barkowa stanął też w styczniu 1889 roku na czele związku rolników z Barkowa, [Strzeczony](https://adamzorib.github.io/strzeczona/#zwiazki1889) i [Uniechowa](https://adamzorib.github.io/uniechow/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Kto chciał budować statki
 
 Kilku chłopaków z Barkowa poszło do szkół w mieście. Julius Meinhold miał dwadzieścia lat, kiedy 30 marca 1871 roku zdał maturę w Chojnicach. Chciał studiować teologię w Królewcu. Piętnaście lat później był pastorem w Gdańsku. [90](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [91](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44)
@@ -1344,6 +1346,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [„Amtsblatt” rejencji w Kwidzynie, 1841, s. 320](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) · DE  
    Nauczyciel Joachim Kopal zatrudniony w Żychcach na dwa lata, 22 lipca 1841 roku. — Odczyt ze skanu · XII 2026
+
+157. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W trzecim Strzeczona, Barkowo i Uniechów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
