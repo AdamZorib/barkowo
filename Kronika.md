@@ -224,6 +224,8 @@ Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska ga
 
 W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
 
+W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
+
 ### Barkowo na egzaminie oficerskim
 
 W 1894 roku młyn w Barkowie trafił na egzamin do berlińskiej Akademii Wojennej. Kandydaci mieli w trzy godziny narysować dokładny szkic okolicy od młyńskiego stawu po Schildberg. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157) Żaden nie musiał tu przyjeżdżać. Wystarczyła mapa.
@@ -459,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1907** — Nowy kościół ewangelicki. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 **1 XII 1910** — Spis: 811 mieszkańców. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**IV 1912** — Schwarz z Koszalina kupuje majątek. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4)
 
 **IX 1912** — Następca tronu szarżuje na baterię haubic. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
@@ -997,6 +1001,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich leśniczy Röpke z Bińcza, przewodniczący koła w Barkowie — Odczyt ze skanu · XII 2026
+
+108. [„Die Presse”, Toruń, nr 89, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) · DE  
+   Wiadomość z 12 kwietnia: majątek w Barkowie kupuje Schwarz z Koszalina — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
