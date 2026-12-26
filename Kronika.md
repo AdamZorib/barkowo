@@ -306,6 +306,14 @@ Widzowie myśleli, że książę pojedzie teraz na kwaterę do [Uniechowa](https
 
 Po polsku: praca w polu zimą. Wiadomość przyszła z Debrzna, ale Barkenfelde to Barkowo. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 170 wpisów z miejscem Barkenfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Berkenfelde. To 136 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Franz Wolf, Ernst Binkowski, Wilhelm Gast. Z 1915 roku: Ernst Beduhn, Völz (bez imienia), Martin Stich, Richard August Teßmer, Wilhelm Dogs, Johannes Kowallick, Ernst Brüssau. Z 1916 roku: Alois Schmidt, Franz Bonin, Wilhelm Wolter, Franz Hoffmann. Z 1917 roku: Erich Oberfeld, Erich Wendtland, Kurt Paul Klemann, Paul Röding, Julius Maas, Franz Kanitz. Z 1918 roku: Ernst Gehrke, Albert Ulrich, Franz Bratz, Franz Teßmer, Hans Brüssau, Conrad Gehrke. [110](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Wilhelm Latz z 43. pułku piechoty jest na listach trzy razy. W grudniu 1914 i w kwietniu 1915 roku był ranny. W lutym 1917 roku stoi przy nim „zaginiony”. [110](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Czterdzieści dwa telefony
 
 ### Jedna szkoła dla wszystkich
@@ -475,6 +483,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1912** — Następca tronu szarżuje na baterię haubic. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
 **31 XII 1912** — Piekarz Brzezinski podobno sieje żyto w sylwestra. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
+
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
 **16 VI 1925** — Spis: 801 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1017,6 +1027,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [„Die Presse”, Toruń, nr 6, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4) · DE  
    Wiadomość z Debrzna z 4 stycznia: siew żyta w sylwestra — Odczyt ze skanu · XII 2026
+
+110. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 170 wpisów z miejscem Barkenfelde, Kreis Schlochau, 136 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berkenfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
