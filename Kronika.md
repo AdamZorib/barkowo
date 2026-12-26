@@ -10,9 +10,9 @@ Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągn
 
 Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów od Barkowa, na półwyspie jeziora Biały Zdrój, leży grodzisko. Jego wały są dobrze zachowane. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Jezioro ma też nazwę Wieldządz, a na niemieckich mapach zapisywano je po prostu jako Wielkie. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) [75](http://igrek.amzp.pl/) Konserwator datuje wały na IX–XI wiek. Od 1966 roku są w rejestrze zabytków. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Kto je usypał, nie wiemy. Gród nie był tu pierwszy. W okolicy wsi archeolodzy zapisali ponad czterdzieści dawnych miejsc. W kilku mieszkali pierwsi rolnicy, jeszcze w epoce kamienia. [87](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
-### 3 lutego 1347 roku
+### Przywilej dla sołtysa Janka
 
-Tego dnia komtur człuchowski Johannes de Barkenfelde wystawił [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) dla sołtysa. W łacińskim tekście sołtys nazywa się Janco, po polsku powiedzielibyśmy Janek. Dostał 74 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) do zasiedlenia. Osiem z nich mógł zatrzymać dla siebie, cztery przeznaczono dla proboszcza. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+3 lutego 1347 roku komtur człuchowski Johannes de Barkenfelde wystawił [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) dla sołtysa. W łacińskim tekście sołtys nazywa się Janco, po polsku powiedzielibyśmy Janek. Dostał 74 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) do zasiedlenia. Osiem z nich mógł zatrzymać dla siebie, cztery przeznaczono dla proboszcza. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Ziemia dla proboszcza miała służyć „na cześć Trójcy Świętej, Marii Panny i świętego Bartłomieja”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół w Barkowie do dziś nosi wezwanie Trójcy Świętej, choć jest to już inny budynek. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
@@ -98,13 +98,11 @@ Trochę pracy zostało. Każdy miał obsiać sześć mórg folwarku w [Strzeczon
 
 Domy i stodoły na pustych placach mieli budować wspólnie. Karczmarzowi i wszystkim bez przywileju zakazano łowić ryby. Kara wynosiła dziesięć talarów. [71](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Jak łowiono na wielkich jeziorach, opisuje strona [Ryby i miód](https://adamzorib.github.io/czarne/ryby-i-miod.html).
 
-W lutym 1773 roku pruscy urzędnicy naliczyli w Barkowie tylko 203 osoby. Dwie trzecie było katolikami, jedna trzecia luteranami. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
-
 ## 1772–1871 · Szosa, jabłka i nocna poczta
 
 ### Trzydzieści dwa domy
 
-Po pierwszym rozbiorze król polski zmienił się na pruskiego. W 1789 roku w Barkowie były 32 domy, w 1818 roku 37 domów i 248 mieszkańców. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Szkoła działała już w 1779 roku. Pierwszy własny budynek dostała w 1821 roku. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
+Po pierwszym rozbiorze król polski zmienił się na pruskiego. W lutym 1773 roku pruscy urzędnicy naliczyli w Barkowie tylko 203 osoby. Dwie trzecie było katolikami, jedna trzecia luteranami. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) W 1789 roku w Barkowie były 32 domy, w 1818 roku 37 domów i 248 mieszkańców. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Szkoła działała już w 1779 roku. Pierwszy własny budynek dostała w 1821 roku. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
 
 ![Barkenfelde w spisie miejscowości](assets/goldbeck1789.webp)
 
@@ -142,7 +140,7 @@ Ogłoszenie urzędu w Człuchowie. W pierwszym wierszu: „in dem Dorfe Barken
 
 W grudniu 1861 roku codzienna poczta z Człuchowa do Debrzna zaczęła jeździć nową szosą i zabierała podróżnych w Barkowie. [15](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Trzy lata później pocztę we wsi przejął były nauczyciel Semrau. [16](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=46)
 
-Miał pracę dla ludzi, którzy lubią nie spać. Według rozkładu z 1865 roku dyliżans z Piły odjeżdżał z Barkowa o wpół do drugiej w nocy, a dyliżans z Chojnic o drugiej. Pierwszy był w Chojnicach o wpół do piątej, drugi w Pile dopiero o dziesiątej rano. [17](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=291) Oba wozy mijały się więc gdzieś w pobliżu wsi.
+Według rozkładu z 1865 roku dyliżans z Piły odjeżdżał z Barkowa o wpół do drugiej w nocy, a dyliżans z Chojnic o drugiej. Pierwszy był w Chojnicach o wpół do piątej, drugi w Pile dopiero o dziesiątej rano. [17](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=291) Oba wozy mijały się więc gdzieś w pobliżu wsi.
 
 Od października 1867 roku doszła poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332) Semrau, najpewniej ten sam, został później także sołtysem i urzędnikiem stanu cywilnego. W 1878 roku zastąpił go w urzędzie gospodarz Rutz. [22](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=272) Ten sam albo inny Rutz prowadził już wcześniej miejscowe towarzystwo rolnicze. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239)
 
@@ -152,7 +150,7 @@ W maju 1896 roku gazeta podała, że Semerau, który prowadził pocztę w Bar
 
 Friedrich Martin Krause urodził się w Barkowie i pracował przy owcach. W marcu 1863 roku sąd w Bydgoszczy dał mu rok więzienia za trzy kradzieże. 13 maja uciekł z miejsca pracy. List gończy opisał go od głowy do rąk: 28 lat, jasny wąs, szare oczy, brak dwóch zębów trzonowych. I blizny: na czole, pod brodą, trzy małe na lewym kciuku i jedna przy łokciu, po puszczaniu krwi. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
 
-### Wielki Tydzień 1869 roku
+### Wypadek w dole z marglem
 
 Żeby poprawić pola, gospodarze wozili na nie margiel. To wapienna ziemia, którą trzeba było wykopać z głębokich dołów. W Wielkim Tygodniu 1869 roku pracował w takim dole gospodarz Berndt. Oberwała się krawędź i go przysypała. Odkopano go żywego, ale prawe kolano miał zmiażdżone. Lekarz odjął mu nogę. Berndt przeżył operację tylko o kilka godzin. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
 
@@ -166,7 +164,7 @@ Toruńska gazeta z 14 kwietnia 1869 roku przedrukowała tę wiadomość z gru
 
 Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. Na liście jest czworo ludzi z Barkowa, a przy każdym stoi 200 talarów. To właściciel majątku P. Klemann, C. Kannenberg, który żył ze swojego kapitału, właściciel wolnego sołectwa V. Rutz i pani J. Bruun z domu von Leska, wdowa po pułkowniku. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
-Spis z 1869 roku podaje, że miejscowym towarzystwem rolniczym kierował Rutz. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239) Czy ten sam, nie wiemy, bo imienia tam nie ma. Nie wiemy też, czy ktoś z czworga zapłacił, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale poszła przez [Biskupnicę](https://adamzorib.github.io/biskupnica/#stacja), nie przez Barkowo. [74](http://igrek.amzp.pl/TK25_2369)
+Czy V. Rutz to ten sam Rutz, który w 1869 roku prowadził towarzystwo rolnicze, nie wiemy, bo spis nie podaje imienia. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239) Nie wiemy też, czy ktoś z czworga zapłacił, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale poszła przez [Biskupnicę](https://adamzorib.github.io/biskupnica/#stacja), nie przez Barkowo. [74](http://igrek.amzp.pl/TK25_2369)
 
 ### Wieś w 1871 roku
 
@@ -192,8 +190,6 @@ Opis pasuje do mapy. Dwie ulice wsi biegną wzdłuż łąk ze strumieniem. Na ś
 
 W 1885 roku Barkowo miało 918 mieszkańców, w tym trzynastu Żydów. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Dziesięć lat później było ich już tylko 769. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) W całym powiecie ludzie wyjeżdżali wtedy do miast i na zachód, najpewniej więc i stąd. W 1910 roku liczba wzrosła do 811. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-W 1887 roku do szkoły chodziło 199 dzieci, katolickich i ewangelickich razem. Nauczycieli było dwóch. Joachim Kopal, katolik, urodził się w 1816 roku. W 1841 roku nauczyciel o tym samym imieniu i nazwisku zaczął uczyć w [Żychcach](https://adamzorib.github.io/zychce/#szkola1841). [156](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) To najpewniej on. Wilhelm Raguse, ewangelik, był od niego młodszy o 47 lat. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
-
 ![Spis z 1885 roku](assets/g1885.webp)
 
 918 mieszkańców w 97 domach. Więcej nie ma w żadnym znanym nam spisie. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
@@ -211,16 +207,6 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 811 mieszkańców, 772 mówi po niemiecku, 13 po polsku. Pozostałych 26 podało dwa języki. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [86](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up)
 
 Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [86](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
-
-### Profesor na Wielkim Jeziorze
-
-18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w Bińczu. W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
-
-W Wielkim Jeziorze czekała na niego nagroda. Rosła tam lobelia jeziorna, roślina bardzo czystej wody, i właśnie kwitła. Zapisał też poryblin, który dziś także należy do rzadkości. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Sprawozdanie z podróży wydrukowano już po śmierci profesora.
-
-![Rośliny z jezior](assets/caspary1887.webp)
-
-Sprawozdanie z podróży Roberta Caspary’ego. Dwie rośliny z Wielkiego Jeziora wyróżniono tłustym drukiem: poryblin i lobelię „w kwiecie”. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 ### Białe jagody
 
@@ -252,29 +238,47 @@ Ta ziemia nie była niczyja. Stacja Dunda stała w Usaramo, kraju ludu Zaramo. 
 
 Latem 1887 roku gazeta wymieniła rolnika Hilgendorffa na innej stacji. To najpewniej ten sam człowiek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5BOUXUE62HYHR5C6EDRDX25IAVXZXD42?issuepage=3) W 1888 roku ludzie na wybrzeżu wystąpili przeciw rządom towarzystwa. Niemcy stłumili powstanie siłą. Zginęło kilka tysięcy osób. [130](https://de.wikipedia.org/wiki/Aufstand_der_ostafrikanischen_K%C3%BCstenbev%C3%B6lkerung) W 1898 roku gazeta żałowała, że przez to powstanie przepadło, co zaczęli Hilgendorff i Streitz. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IECM625RDZW3KVMD3KRU3L7BI6YSUNVF?issuepage=10) Co było dalej z rodziną Streitza, nie wiemy. W 1903 roku majątek w Barkowie miał Gustav Streitz. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) Czy był krewnym Leo, też nie wiemy.
 
+### Dwaj nauczyciele
+
+W 1887 roku do szkoły chodziło 199 dzieci, katolickich i ewangelickich razem. Nauczycieli było dwóch. Joachim Kopal, katolik, urodził się w 1816 roku. W 1841 roku nauczyciel o tym samym imieniu i nazwisku zaczął uczyć w [Żychcach](https://adamzorib.github.io/zychce/#szkola1841). [156](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) To najpewniej on. Wilhelm Raguse, ewangelik, był od niego młodszy o 47 lat. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
+
+### Profesor na Wielkim Jeziorze
+
+18 sierpnia 1887 roku nad jeziora koło Barkowa przyjechał botanik Robert Caspary z Królewca. Mieszkał wtedy w majątku w Bińczu. W jeden dzień zbadał cztery wody: jezioro Schwan, Wielkie Jezioro, staw młyński i jezioro w Uniechowie. Do tego jeszcze torfowisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+W Wielkim Jeziorze rosła lobelia jeziorna, roślina bardzo czystej wody, i właśnie kwitła. Zapisał też poryblin, który dziś także należy do rzadkości. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Sprawozdanie z podróży wydrukowano już po śmierci profesora.
+
+![Rośliny z jezior](assets/caspary1887.webp)
+
+Sprawozdanie z podróży Roberta Caspary’ego. Dwie rośliny z Wielkiego Jeziora wyróżniono tłustym drukiem: poryblin i lobelię „w kwiecie”. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
 ### Majątek w kawałkach
 
 W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
 
-W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże gospodarstwa. Gustav Streitz miał 131 hektarów i cegielnię, Schmieder 198 hektarów, a wdowa Kaun na młynie 224 hektary. Największe gospodarstwo, 276 hektarów, należało do Richarda Reicha. Było w nim 300 owiec, 40 sztuk bydła, 12 koni i 10 świń. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+### Pszczoły i kandydat
 
-W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
 
-W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy były to dawne pola pani von Lieber, nie wiemy. Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy.
-
-![Fabryka Isenberga](assets/u_cemryc1908.webp)
-
-Wpis fabryki wyrobów z cementu w Barkowie, 10 listopada 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35)
+W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
 
 ### Barkowo na egzaminie oficerskim
 
 W 1894 roku młyn w Barkowie trafił na egzamin do berlińskiej Akademii Wojennej. Kandydaci mieli w trzy godziny narysować dokładny szkic okolicy od młyńskiego stawu po Schildberg. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157) Żaden nie musiał tu przyjeżdżać. Wystarczyła mapa.
 
-### Wypadki i strzał
+### Dwa wypadki i grad
 
 W czerwcu 1885 roku parobek Gustav Jantz wjechał wozem do jeziora w niebezpiecznym miejscu. „W mgnieniu oka” zniknęły konie, wóz i on sam. Kobiety, które z nim jechały, zdołały się uratować. Ciało parobka znaleziono następnego dnia. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_140_137910/page/n1/mode/1up)
 
 18 stycznia 1893 roku na szosie do Bińcza zginął robotnik Nitz ze Strzeczony. Schodził z wozu, kiedy w plecy uderzył go dyszel następnego. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n4/mode/1up)
+
+30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+
+### Potrzebny piekarz
+
+W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry piekarz znajdzie w Barkowie pewnych klientów i dobry zarobek, bo nie ma tu jeszcze konkurencji. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7) Kto je dał, nie napisano. Czy ktoś przyjechał, nie wiemy.
+
+### Strzał przy wypłacie
 
 Pod koniec wieku przed sądem stanął 65-letni właściciel gospody, Fritz A. Postrzelił śrutem własnego parobka. W aktach zapisano, że „pan i parobek uchodzili za jednako brutalnych”. Obrońca poprosił o badanie lekarskie. Lekarze zobaczyli człowieka zniszczonego przez alkohol, który drżał, bał się i miał omamy. Uznali go za chorego i sprawę zamknięto. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407)
 
@@ -292,23 +296,13 @@ Po polsku: właściciel gospody Affeldt. Ostatni wiersz zaczyna już inną wiado
 
 W marcu 1900 roku gazeta podała, że przedsiębiorca sprzedał gospodarstwo Affeldta w Barkenfelde w kawałkach za 46 000 marek. Należały do niego gospoda, 300 mórg pola, czyli około 75 hektarów, i 17 mórg łąk z torfem. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_072_260171/page/n4) Powiatu nie podała, ale zgadzają się nazwisko, gospoda i nazwa wsi. To najpewniej nasze Barkowo.
 
-### Potrzebny piekarz
-
-W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry piekarz znajdzie w Barkowie pewnych klientów i dobry zarobek, bo nie ma tu jeszcze konkurencji. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7) Kto je dał, nie napisano. Czy ktoś przyjechał, nie wiemy.
-
-### Pszczoły i kandydat
-
-W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
-
-30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up) W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
-
 ### Wiatrak na parę
 
 We wrześniu 1897 roku młynarz Jahnke z Barkowa chciał od razu i tanio sprzedać swój wiatrak. Młyn i stodołę zbudowano na nowo w 1891 roku. Były też dom, stajnia i siedem mórg pola, czyli niecałe dwa hektary. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740/page/n6)
 
 W listopadzie gazeta napisała, że w Barkowie powstaje młyn spółdzielczy, czyli wspólny młyn kilku lub wielu gospodarzy. Kupiono do tego za 9000 marek wiatrak pana Janke. Miała go napędzać maszyna parowa. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1) Janke i Jahnke to najpewniej ten sam człowiek, tylko nazwisko zapisano inaczej. Czy młyn parowy ruszył, nie wiemy.
 
-### Lekarz przy aparacie
+### Telefon we wsi
 
 We wrześniu 1898 roku gazeta z Grudziądza napisała, że z Barkowa można już zadzwonić do Człuchowa, Debrzna i ponad trzydziestu innych miejscowości. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów, a przywołanie rozmówcy drugie tyle. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -318,7 +312,7 @@ Gazeta podała przykład. Ktoś ze wsi rozmawia z lekarzem albo weterynarzem w�
 
 Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała iść przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/), Słupię i Barkowo, a dalej przez Uniechów i Lędyczek. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapach z lat 1935 i 1938 torów w Barkowie nie ma. [74](http://igrek.amzp.pl/TK25_2369)
 
-### Wiosna 1900 roku
+### Kłamstwo po morderstwie w Chojnicach
 
 W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli miejscowych Żydów i doszło do zamieszek. Sędzia śledczy szukał trzech parobków, którzy mogli coś wiedzieć. Jego wezwanie przedrukowała nawet gazeta z Kaiserslautern. Jeden miał pochodzić „z Chrząstowa albo z Barkowa”. [41](https://www.digitale-sammlungen.de/de/view/bsb12042325?page=703) Zabójcy nigdy nie znaleziono. Oskarżenie Żydów było kłamstwem.
 
@@ -352,7 +346,7 @@ Urzędowa wiadomość z 1903 roku o Robercie Richardzie Höhnem. „Barkenfel
 
 Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [77](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie))
 
-### Kasa i order
+### Kasa i wójt Kaun
 
 We wsi działała kasa pożyczkowa. Założono ją 23 maja 1883 roku. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10) W 1893 roku wpłynęło do niej 44 526 marek, a wyszło 44 352. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_127_246899/page/n5) W 1902 roku na jej czele stanął pastor. [31](https://www.digitale-sammlungen.de/de/view/bsb11654111?page=374) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Na początku 1913 roku pastor Richard Höhne odszedł z zarządu. Przewodniczącym wybrano właściciela majątku Ernsta Panknina. Do zarządu wszedł też Franz Rutz. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Wójtem okręgu, do którego należały też Uniechów, Strzeczona i Schildberg, był przez lata Kaun. W 1899 roku dostał Order Korony czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_228_259472/page/n1/mode/1up) Najpewniej to ten sam Kaun, który oddał szkole dokumenty młyna.
 
@@ -366,6 +360,18 @@ Paul Dogs urodził się w 1879 roku, a Wilhelm Dogs w 1881. Obaj zdali matur
 
 Willy Brüssau i Paul Brüssau skończyli progimnazjum w Debrznie, pierwszy w 1909, drugi w 1911 roku. Willy chciał zostać technikiem, a Paul iść do marynarki. [94](https://archive.org/details/kpbc.umk.pl.1781_Preusich_Friedland_Konigliches_Progymnasium_zu_1909_002_243532/page/n9) [95](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534/page/n10) Kto z nich został tym, kim chciał, nie wiemy.
 
+### Majątki w nowych rękach
+
+W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże gospodarstwa. Gustav Streitz miał 131 hektarów i cegielnię, Schmieder 198 hektarów, a wdowa Kaun na młynie 224 hektary. Największe gospodarstwo, 276 hektarów, należało do Richarda Reicha. Było w nim 300 owiec, 40 sztuk bydła, 12 koni i 10 świń. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+
+W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+
+W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy były to dawne pola pani von Lieber, nie wiemy. Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy.
+
+![Fabryka Isenberga](assets/u_cemryc1908.webp)
+
+Wpis fabryki wyrobów z cementu w Barkowie, 10 listopada 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35)
+
 ### Następca tronu i haubice
 
 We wrześniu 1912 roku pod Człuchowem ćwiczyło wojsko. Przy drodze z Bińcza do Barkowa stanęła bateria haubic. Nikt nie pilnował jej od tyłu. Zauważył to następca tronu Wilhelm i kazał swoim huzarom ruszyć do ataku. Oficerowie sami pomagali obracać działa, padło kilka strzałów, ale było już za późno. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
@@ -374,7 +380,7 @@ We wrześniu 1912 roku pod Człuchowem ćwiczyło wojsko. Przy drodze z Bińcz
 
 Relacja z manewrów w toruńskiej gazecie „Die Presse”, 13 września 1912 roku. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
-Widzowie myśleli, że książę pojedzie teraz na kwaterę do [Uniechowa](https://adamzorib.github.io/uniechow/). On jednak zatrzymał huzarów na północ od Barkowa, kazał im zsiąść z koni i strzelać do cofającej się piechoty. Potem zapytał o dalsze rozkazy. Odpowiedź brzmiała: „Wróg całkowicie zniszczony, huzarzy mogą odjechać na kwatery”. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up) Dwa lata później wybuchła prawdziwa wojna.
+Widzowie myśleli, że książę pojedzie teraz na kwaterę do [Uniechowa](https://adamzorib.github.io/uniechow/). On jednak zatrzymał huzarów na północ od Barkowa, kazał im zsiąść z koni i strzelać do cofającej się piechoty. Potem zapytał o dalsze rozkazy. Odpowiedź brzmiała: „Wróg całkowicie zniszczony, huzarzy mogą odjechać na kwatery”. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
 ### Żyto w sylwestra
 
@@ -399,8 +405,6 @@ Wilhelm Latz z 43. pułku piechoty jest na listach trzy razy. W grudniu 1914 i
 Po pierwszej wojnie majątek Ritgena w Barkowie dawał ogłoszenia do berlińskiej gazety dla rolników. W lutym 1919 roku sprzedawał łubin i sporek do siewu oraz sadzonki żywokostu. Żywokost miał dawać dużo paszy dla świń, krów i koni. Tysiąc sadzonek kosztowało 12 marek. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQU2NES2UZEM2ZKGR4PK4IFCLKKXBNU?issuepage=8)
 
 We wrześniu 1920 roku na sprzedaż był mało używany rozrzutnik nawozu, szeroki na cztery metry. Powód podano wprost: „weil für Berge zu schwer”, czyli za ciężki na górki. Kosztował 3000 marek. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7) Kilka dni później majątek miał do sprzedania 600 cetnarów sadzeniaków. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RMOCZGTN5U3BN2IFHXLB2F3ZCZROEA45?issuepage=6)
-
-W 1942 roku przy młynie mieszkał Georg Ritgen. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Czy był z tej samej rodziny, nie wiemy.
 
 ### Jedna szkoła dla wszystkich
 
@@ -434,11 +438,11 @@ W spisie telefonów z 1942 roku jest młyn gospodarza Georga Ritgena. [48](ht
 
 ### Czterdzieści dziewięć samotnych zagród
 
-W 1939 roku wieś miała 808 mieszkańców i 177 gospodarstw domowych. Aż 49 zagród stało poza wsią, rozrzuconych po polach. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) W sierpniu tego roku zbierało się tu wojsko przed atakiem na Polskę. W czasie wojny w gospodarstwach pracowali Polacy przywiezieni na roboty przymusowe. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Ich nazwisk nie znamy. Wspomnienie rodzinne byłoby tu bezcenne.
+W 1939 roku wieś miała 808 mieszkańców i 177 gospodarstw domowych. Aż 49 zagród stało poza wsią, rozrzuconych po polach. [66](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) W sierpniu tego roku zbierało się tu wojsko przed atakiem na Polskę. W czasie wojny w gospodarstwach pracowali Polacy przywiezieni na roboty przymusowe. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Ich nazwisk nie znamy.
 
 ### Kto miał telefon w 1942 roku
 
-Centrala Barkenfelde obsługiwała też sąsiednie wsie. Jej lista z 1942 roku jest jak spacer po okolicy. Telefon miała położna Klara Guse i rybak Paul Wegner. Miał go Wilhelm Thiede, właściciel firmy budowlanej, i Robert Janke z obwodu drogowego. W samym Barkowie byli trzej karczmarze: Bannhagel, Podlass i Albert Rutz. Pod dwunastką odzywał się gospodarz Georg Ritgen z młyna. Pod dwudziestką trójką dom misyjny w Bińczu, a pod siedemdziesiątką jedynką burmistrz Biskupnicy. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+Centrala Barkenfelde obsługiwała też sąsiednie wsie. Jej lista z 1942 roku jest jak spacer po okolicy. Telefon miała położna Klara Guse i rybak Paul Wegner. Miał go Wilhelm Thiede, właściciel firmy budowlanej, i Robert Janke z obwodu drogowego. W samym Barkowie byli trzej karczmarze: Bannhagel, Podlass i Albert Rutz. Pod dwunastką odzywał się gospodarz Georg Ritgen z młyna. Czy był z rodziny, która po pierwszej wojnie miała tu majątek, nie wiemy. Pod dwudziestką trójką dom misyjny w Bińczu, a pod siedemdziesiątką jedynką burmistrz Biskupnicy. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 ![Wszystkie telefony centrali Barkenfelde](assets/telefony1942.webp)
 
@@ -450,11 +454,11 @@ Rano 13 lutego 1945 roku rodzina, która uciekała przed frontem, musiała opu�
 
 Wieczorem burmistrz obiecał pomoc. Następnego dnia o dziewiątej zaprzągł konie i zawiózł rodzinę do [Bińcza](https://adamzorib.github.io/bincze/). 16 lutego Anita wróciła na rowerze, bo szukała woźnicy, z którym rodzina się rozminęła. Dojechała aż do pustego Debrzna. W Barkowie dwaj wojskowi nie chcieli jej uwierzyć, że tam była. Myśleli, że miasto leży już za frontem. Dali jej chleb z serem, wódkę i papierosy. [155](https://archive.org/details/courage_202505) Dalszy ciąg tej podróży jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
-### 24 lutego 1945 roku
+### Front w Barkowie
 
-W lutym 1945 roku front ruszył od Chojnic na zachód. Tego dnia dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Generał zapamiętał, że wieś leżała na wzniesieniu. Jeden z jego pułków wziął ją z marszu. Do niewoli poszło 55 żołnierzy. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [78](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+W lutym 1945 roku front ruszył od Chojnic na zachód. 24 lutego dywizja generała Chudałowa zajęła Chrząstowo i Barkowo. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Generał zapamiętał, że wieś leżała na wzniesieniu. Jeden z jego pułków wziął ją z marszu. Do niewoli poszło 55 żołnierzy. [49](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Około piętnastej wieś zaatakował batalion francuskich ochotników z dywizji SS „Charlemagne”, która walczyła po stronie Niemiec. Wyparł radziecką piechotę, ale nie zdołał się utrzymać. W nocy cofnął się do Bińcza. [78](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Według książki, z której korzystał „Głos Koszaliński”, pod Barkowem pluton czołgów podporucznika Dołgopołowa wyszedł na tyły niemieckich dział i zniszczył je. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
-Nazwa wsi obiegła wtedy świat. 25 lutego odczytano ją w Moskwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i [Cierzni](https://adamzorib.github.io/cierznie/) przecięło główną szosę między Gdańskiem a Kostrzynem. [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
+25 lutego nazwę wsi odczytano w Moskwie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) Dwa dni później czytali ją amerykańscy żołnierze w gazecie „The Stars and Stripes”. Depesza wyjaśniała, dlaczego ta mała miejscowość jest ważna. Zajęcie Barkowa i [Cierzni](https://adamzorib.github.io/cierznie/) przecięło główną szosę między Gdańskiem a Kostrzynem. [67](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 W lutym spłonął stary, drewniany kościół katolicki. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Ewangelicki ocalał.
 
@@ -488,11 +492,15 @@ Od 1991 roku grekokatolicy mają własną cerkiew w Człuchowie. Do Barkowa je
 
 Jesienią 1966 roku reporter „Głosu Koszalińskiego” obejrzał na końcu wsi dwie zagrody. Paweł Śledź miał około dziesięciu hektarów, Eliasz Serbin dwa. Obaj postawili w tym roku jednakowe budynki dla krów i koni, murowane, pod czerwoną dachówką. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346)
 
-Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo [Polnicy](https://adamzorib.github.io/polnica/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346) W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
+Murarze skończyli w dwa tygodnie. Reszta trwała miesiącami. Śledź dostał pożyczkę dopiero za czwartym razem, bo zawsze brakowało jakiegoś zaświadczenia. Serbinowi sprzedano złe wapno i wymieniano je dwa miesiące. Tartak w sąsiednim Bińczu nie przyjmował drewna od chłopów, więc kloce wożono do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) albo [Polnicy](https://adamzorib.github.io/polnica/). [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66346)
 
 ### Pięćdziesiąt numerów
 
 W październiku 1967 roku gazeta pisała o telefonach na wsi. W Barkowie ręczną centralę miała zastąpić automatyczna, na 25 numerów. Zanim ją założono, zgłosiło się tylu chętnych, że trzeba było wstawić dwa razy większą, na pięćdziesiąt. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66945)
+
+### Wodociąg i ośrodek zdrowia
+
+W 1972 roku znalazły się pieniądze na wodociąg dla Barkowa i pięciu innych wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71817) W 1973 roku na trasie sejmowej komisji zdrowia był tutejszy ośrodek zdrowia. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72603)
 
 ### Boisko pod asfaltem
 
@@ -508,11 +516,19 @@ Na początku lipca 1985 roku gazeta opisała jeszcze jedno spotkanie nad Biały
 
 W październiku 1995 roku gazeta pokazała na zdjęciu wytwórnię mas bitumicznych w Barkowie. Robiono w niej asfalt na drogi, od 220 do 250 ton dziennie. Należała do przedsiębiorstwa robót drogowych z Człuchowa. Bazalt przywożono ze Złotoryi. Kamienie polne kupowano na miejscu, po sześć złotych za tonę. Okoliczni rolnicy zwozili ich prawie dwa tysiące ton miesięcznie. Nowością była mieszanka robiona według niemieckiej technologii. Miała chronić drogę przed koleinami. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) Czy to ta sama wytwórnia, która zajęła boisko młodzieży, gazeta nie mówi.
 
+W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
+
 ### Kamienie za góry
 
 Wiosną 2000 roku 23 dzieci z Barkowa postanowiło pojechać na obóz do Popradu na Słowacji. Kosztował pięćset złotych od osoby. Większość tych pieniędzy trzeba było zdobyć. Dzieci czyściły rowy w lasach i zbierały kamienie z pól. Za tonę dostawały czternaście złotych. Grupka uczniów potrafiła w trzy godziny zebrać trzy pełne przyczepy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857)
 
 Zajmowała się nimi nauczycielka, która po godzinach prowadziła drużynę piłkarską. Kiedy brakowało zawodnika, sama stawała na bramce. Gdy dziewczyny zapytały, dlaczego trenują tylko chłopcy, założyła im drużynę siatkówki. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59857) Pod koniec sierpnia dzieci opowiadały o wejściu na 2300 metrów i o wygranej z juniorami z Popradu. Wcześniej były nad morzem. „Góry są jednak dużo piękniejsze”, stwierdziły. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59877)
+
+### Gimnazjum w Barkowie
+
+W 2002 roku Barkowo i [Stołczno](https://adamzorib.github.io/stolczno/) podzieliły się szkołami. Podstawówka została w Stołcznie, a gimnazjum tutaj. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+W listopadzie 2003 roku w filii gimnazjum w Barkowie otwarto salę komputerową. Remont i komputery kosztowały 43 tysiące złotych. Zapłaciła gmina. W oknach założono kraty, a w wejściu drzwi przeciw włamaniom. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
 
 ### Poseł w sklepie z meblami
 
@@ -522,19 +538,15 @@ Wójta nie było. Dzień wcześniej rozwieszono jego ogłoszenie, że spotkanie 
 
 W grudniu 2007 roku gmina zapowiadała, że w następnym roku przy tej drodze będą nowe chodniki w [Chrząstowie](https://adamzorib.github.io/chrzastowo/) i Barkowie. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) W grudniu 2008 roku otwarto przebudowaną drogę od Chrząstowa do [Lędyczka](https://adamzorib.github.io/ledyczek/). Czy powstał przy niej chodnik w Barkowie, gazeta nie napisała. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) W sierpniu 2009 roku gotowa była też droga z Barkowa do [Strzeczony](https://adamzorib.github.io/strzeczona/). Miała 5,6 kilometra i kosztowała 8,33 miliona złotych, z czego 5,9 miliona dała Unia Europejska. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) W projekcie tej drogi były nowe chodniki w Barkowie i Strzeczonie, razem ponad kilometr. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
 
-### Piknik w „Bażantarni”
+### Koło łowieckie „Orzeł”
+
+W lipcu 2004 roku gazeta opisała jubileusz Koła Łowieckiego „Orzeł” z Barkowa. Koło miało pięćdziesiąt lat. W czasie uroczystości lał deszcz, ale ksiądz poświęcił nowy sztandar. Myśliwych było wtedy 44. Mówili, że nie tylko polują: sadzą też las i dokarmiają zwierzęta. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
 Myśliwi z koła „Orzeł” mieli pod Barkowem swój ośrodek. Dawniej koło hodowało bażanty w wolierach, czyli dużych klatkach. Ośrodek myśliwi nazwali „Bażantarnią”. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255) [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536) Latem 2007 roku urządzili tam piknik dla rodzin. Kobiety strzelały do baloników. Jedzenie przyrządzono po myśliwsku, ale z wieprzowiny. „O tej porze roku byłoby nam bardzo trudno strzelić jakiegoś dzika”, wyjaśnił człowiek z zarządu koła. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255)
 
 Rok później był już dzik z grilla. Na pikniku było dużo dzieci, więc dla bezpieczeństwa strzelano kulkami z farbą. Kobiety celowały do manekina, który miał na sobie tylko czapkę. Bawiono się do świtu. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536)
 
-### Po roku 2000
-
-W 2002 roku podzielono się szkołami. Podstawówka została w [Stołcznie](https://adamzorib.github.io/stolczno/), a gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) W lipcu 2003 roku w wytwórni asfaltu wybuchł zbiornik. Zginął 54-letni spawacz z Koczały. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78244)
-
-W listopadzie 2003 roku w filii gimnazjum w Barkowie otwarto salę komputerową. Remont i komputery kosztowały 43 tysiące złotych. Zapłaciła gmina. W oknach założono kraty, a w wejściu drzwi przeciw włamaniom. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
-
-W lipcu 2004 roku gazeta opisała jubileusz Koła Łowieckiego „Orzeł” z Barkowa. Koło miało pięćdziesiąt lat. W czasie uroczystości lał deszcz, ale ksiądz poświęcił nowy sztandar. Myśliwych było wtedy 44. Mówili, że nie tylko polują: sadzą też las i dokarmiają zwierzęta. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
+### Dziś
 
 29 listopada 2007 roku kościół wpisano do rejestru zabytków. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Parafia ma zwyczaj, o którym opowiadał proboszcz: gdy jedna z trzech wsi obchodzi odpust, mieszkańcy dwóch pozostałych przychodzą do niej pieszo, a gospodarze częstują ich jedzeniem. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W 2021 roku w Barkowie mieszkało 370 osób. [84](https://www.polskawliczbach.pl/wies_Barkowo_pomorskie) Po kaszubsku wieś nazywa się Barkòwò. [11](https://pl.wikipedia.org/wiki/Barkowo_(wojew%C3%B3dztwo_pomorskie))
 
@@ -578,10 +590,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1861** — Codzienna poczta do Debrzna po nowej szosie. [15](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
-**13 V 1863** — Więzień Friedrich Krause ucieka z miejsca pracy. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up)
-
-**1864** — Pocztę obejmuje były nauczyciel Semrau. [16](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=46)
-
 **1 X 1867** — Poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332)
 
 **III 1869** — Śmierć gospodarza Berndta w dole marglowym. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
@@ -589,6 +597,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Barkowa. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **1871** — 84 domy i 782 mieszkańców. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
+
+**1873** — Chrząstowo znowu ma księdza, a z nim Barkowo. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
 **1878** — 805 mieszkańców i cegielnia. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83)
 
@@ -599,8 +609,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1885** — Parobek Gustav Jantz tonie z wozem w jeziorze. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_140_137910/page/n1/mode/1up)
 
 **1 XII 1885** — Spis: 918 mieszkańców. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
-
-**1885** — Nauczyciel Sommer znajduje koło wsi białe jagody. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10)
 
 **III 1886** — Dwaj zarządcy z Barkowa zbierają pieniądze na plantację w Afryce Wschodniej. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CETEE6WVCXJOZWOARO7LWID6L7CUY2UN?issuepage=5)
 
@@ -616,19 +624,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1894** — Okolica młyna w zadaniu dla oficerów. [36](https://www.digitale-sammlungen.de/de/view/bsb12025683?page=157)
 
-**VI 1894** — Ogłoszenie w gazecie: Barkowo potrzebuje piekarza. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7)
-
 **2 XII 1895** — Spis: 769 mieszkańców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
-
-**V 1896** — Gazeta: Semerau odszedł z poczty, najpewniej w naszym Barkowie. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_109_257670/page/n4)
 
 **30 VII 1896** — Grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
 
 **7 VII 1897** — Gazeta: Affeldt, właściciel gospody, postrzelił parobka. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2)
 
 **XI 1897** — Gazeta: w Barkowie powstaje młyn spółdzielczy na parę. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1)
-
-**7 VIII 1898** — Pastor Zollenkopf zostaje duchownym w Kisielicach. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4)
 
 **30 IX 1898** — Gazeta: z Barkowa można już zadzwonić do Człuchowa i Debrzna. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -646,27 +648,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 811 mieszkańców. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-**VII 1911** — Gazeta: Zander sprzedaje majątek Landbankowi. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
-
 **IV 1912** — Schwarz z Koszalina kupuje majątek. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4)
 
 **IX 1912** — Następca tronu szarżuje na baterię haubic. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
-**31 XII 1912** — Piekarz Brzezinski podobno sieje żyto w sylwestra. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_006_168252/page/n4)
-
 **20 II 1913** — Kasa ma nowego przewodniczącego, Ernsta Panknina. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40)
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
-
-**IX 1920** — Majątek Ritgena sprzedaje rozrzutnik nawozu, za ciężki na górki. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CZ7WM22SYZ2QLT3KBCIJASZSJBMDVPCP?issuepage=7)
 
 **16 VI 1925** — Spis: 801 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 **1 V 1927** — 99 dzieci w czterech klasach. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **I 1930** — Gazety zapowiadają podział majątku między osadników. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEKV4TPJDYELAPWEAXF5N36XIB6VUCKX?issuepage=4)
-
-**II 1930** — Gazety drukują relację rolnika, który oglądał tu ziemię. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZE6RFPAG6HKA7SZFEQ4XYP7JIKTE6XA?issuepage=5)
 
 **VI 1930** — Ośmiu księży i prałat Kaller oglądają nowe osiedle. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3IY5K7M673QAELYK5DXCIUOTSKQ7KEM7?issuepage=5)
 
@@ -684,6 +678,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — 61 rodzin polskich i 46 ukraińskich. [79](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**1954** — Barkowo ma własną radę dla kilku wsi, czyli gromadę. [70](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
 **31 XII 1959** — Bińcze przyłączone do gromady Barkowo. [68](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **1961** — Początek nabożeństw greckokatolickich. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
@@ -700,8 +696,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1985** — Gazeta opisuje zlot turystyczny uczniów nad Białym Zdrojem. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3435)
 
-**X 1995** — Gazeta pisze o skupie kamieni w wytwórni asfaltu. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
-
 **lato 2000** — Obóz w Popradzie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59877)
 
 **II 2002** — Porozumienie szkół, gimnazjum w Barkowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
@@ -713,8 +707,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2004** — Gazeta pisze o pięćdziesięciu latach Koła Łowieckiego „Orzeł”. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
 
 **I 2006** — Młodzi z Barkowa i Człuchowa kolędują w około 120 domach. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
-
-**VIII 2007** — Gazeta opisuje piknik myśliwych pod Barkowem. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255)
 
 **29 XI 2007** — Kościół w rejestrze zabytków, nr A-1819. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -779,7 +771,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Hans Zollenkopf** — pierwszy duchowny ewangelicki
 
-**Robert Richard Hoehne** — duchowny od 1902 roku, pastor od 1903
+**Robert Richard Höhne** — duchowny od 1902 roku, pastor od 1903
 
 **Klara Guse** — położna w 1942 roku
 
