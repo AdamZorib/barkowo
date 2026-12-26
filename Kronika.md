@@ -146,6 +146,8 @@ Miał pracę dla ludzi, którzy lubią nie spać. Według rozkładu z 1865 rok
 
 Od października 1867 roku doszła poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332) Semrau, najpewniej ten sam, został później także sołtysem i urzędnikiem stanu cywilnego. W 1878 roku zastąpił go w urzędzie gospodarz Rutz. [22](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=272) Ten sam albo inny Rutz prowadził już wcześniej miejscowe towarzystwo rolnicze. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239)
 
+W maju 1896 roku gazeta podała, że Semerau, który prowadził pocztę w Barkenfelde, odszedł z własnej woli. Zamiast powiatu wymieniła tylko okręg pocztowy, Bydgoszcz. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_109_257670/page/n4) Należał do niego także nasz powiat, więc to najpewniej Barkowo. Imienia nie ma. Dlatego nie wiemy, czy to ten sam człowiek, który przejął pocztę ponad trzydzieści lat wcześniej.
+
 ### Sześć blizn
 
 Friedrich Martin Krause urodził się w Barkowie i pracował przy owcach. W marcu 1863 roku sąd w Bydgoszczy dał mu rok więzienia za trzy kradzieże. 13 maja uciekł z miejsca pracy. List gończy opisał go od głowy do rąk: 28 lat, jasny wąs, szare oczy, brak dwóch zębów trzonowych. I blizny: na czole, pod brodą, trzy małe na lewym kciuku i jedna przy łokciu, po puszczaniu krwi. [72](https://archive.org/details/pbc.gda.pl.Nr_21_74765/page/n0/mode/1up) Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
@@ -230,6 +232,8 @@ Nazwisko Streitz trafiło też do reklamy. W grudniu 1883 roku szczecińska ga
 
 W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda majątek w Barkowie i [Uniechowie](https://adamzorib.github.io/uniechow/). Było tego około 1800 mórg, czyli około 460 hektarów. Majątek należał do pani von Lieber ze Śląska. Można było kupić całość albo jeden kawałek. Przez trzy dni, od 12 do 14 listopada, agent miał czekać na kupców we dworze w Barkowie. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5) Czy coś sprzedano, nie wiemy.
 
+W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+
 W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy to były dawne pola pani von Lieber, nie wiemy.
 
 ### Barkowo na egzaminie oficerskim
@@ -242,11 +246,21 @@ W czerwcu 1885 roku parobek Gustav Jantz wjechał wozem do jeziora w niebezpi
 
 18 stycznia 1893 roku na szosie do Bińcza zginął robotnik Nitz ze Strzeczony. Schodził z wozu, kiedy w plecy uderzył go dyszel następnego. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n4/mode/1up)
 
-Pod koniec wieku przed sądem stanął 65-letni właściciel gospody, Fritz A. Postrzelił śrutem własnego parobka. W aktach zapisano, że „pan i parobek uchodzili za jednako brutalnych”. Obrońca poprosił o badanie lekarskie. Lekarze zobaczyli człowieka zniszczonego przez alkohol, który drżał, bał się i miał omamy. Uznali go za chorego i sprawę zamknięto. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407) Co stało się z parobkiem, nie wiadomo.
+Pod koniec wieku przed sądem stanął 65-letni właściciel gospody, Fritz A. Postrzelił śrutem własnego parobka. W aktach zapisano, że „pan i parobek uchodzili za jednako brutalnych”. Obrońca poprosił o badanie lekarskie. Lekarze zobaczyli człowieka zniszczonego przez alkohol, który drżał, bał się i miał omamy. Uznali go za chorego i sprawę zamknięto. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407)
 
 ![Sprawa oberżysty Fritza A.](assets/karczmarz1899.webp)
 
 Sprawozdanie zakładu dla chorych psychicznie. Nazwisko skrócono już w druku. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407)
+
+Najpewniej o tej samej sprawie pisała w lipcu 1897 roku gazeta z Grudziądza. 7 lipca Affeldt, właściciel gospody w Barkowie, pokłócił się przy wypłacie ze swoim parobkiem Rotschollem. Chwycił strzelbę i trafił go w nogi. Pastor Zollenkopf wyjął z rany kilka śrucin, założył opatrunek i wysłał rannego do szpitala w Człuchowie. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2) Co stało się z parobkiem potem, nie wiemy.
+
+Że Fritz A. to Affeldt, jest naszym wnioskiem. Zgadzają się wieś, gospoda, litera A, parobek i śrut. Sprawozdanie lekarzy nie podaje jednak ani nazwiska, ani dnia strzału. [39](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=407)
+
+![„Der Gasthofbesitzer Affeldt”](assets/u_strzal1897.webp)
+
+Po polsku: właściciel gospody Affeldt. Ostatni wiersz zaczyna już inną wiadomość. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2)
+
+W marcu 1900 roku gazeta podała, że przedsiębiorca sprzedał gospodarstwo Affeldta w Barkenfelde w kawałkach za 46 000 marek. Należały do niego gospoda, 300 mórg pola, czyli około 75 hektarów, i 17 mórg łąk z torfem. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_072_260171/page/n4) Powiatu nie podała, ale zgadzają się nazwisko, gospoda i nazwa wsi. To najpewniej nasze Barkowo.
 
 ### Potrzebny piekarz
 
@@ -257,6 +271,12 @@ W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry p
 W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
 
 30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up) W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
+
+### Wiatrak na parę
+
+We wrześniu 1897 roku młynarz Jahnke z Barkowa chciał od razu i tanio sprzedać swój wiatrak. Młyn i stodołę zbudowano na nowo w 1891 roku. Były też dom, stajnia i siedem mórg pola, czyli niecałe dwa hektary. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740/page/n6)
+
+W listopadzie gazeta napisała, że w Barkowie powstaje młyn spółdzielczy, czyli wspólny młyn kilku lub wielu gospodarzy. Kupiono do tego za 9000 marek wiatrak pana Janke. Miała go napędzać maszyna parowa. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1) Janke i Jahnke to najpewniej ten sam człowiek, tylko nazwisko zapisano inaczej. Czy młyn parowy ruszył, nie wiemy.
 
 ### Lekarz przy aparacie
 
@@ -271,6 +291,16 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała i
 ### Wiosna 1900 roku
 
 W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli miejscowych Żydów i doszło do zamieszek. Sędzia śledczy szukał trzech parobków, którzy mogli coś wiedzieć. Jego wezwanie przedrukowała nawet gazeta z Kaiserslautern. Jeden miał pochodzić „z Chrząstowa albo z Barkowa”. [41](https://www.digitale-sammlungen.de/de/view/bsb12042325?page=703) Zabójcy nigdy nie znaleziono, a opowieści o żydowskim mordzie były zmyślone.
+
+### Las, woda i nauczyciel
+
+W maju 1900 roku w gazecie z Grudziądza było ogłoszenie z Barkenfelde w Prusach Zachodnich. Dwoje dzieci, które potrzebowały odpoczynku, mogło zamieszkać w majątku na dowolny czas. Obiecywano „dobry pensjonat”, czyli pokój z jedzeniem, najpewniej za pieniądze. Na miejscu był las, woda i domowy nauczyciel. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_108_260205/page/n5)
+
+![„Zwei erholungsbedürft. Kinder”](assets/u_letnicy1900.webp)
+
+Po polsku: dwoje dzieci, które potrzebują odpoczynku. Zgłoszenia pod literami B. v. S. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_108_260205/page/n5)
+
+Zgłoszenia zbierano pod literami „B. v. S.”. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_108_260205/page/n5) Kto to był i czy dzieci przyjechały, nie wiemy. Powiatu w ogłoszeniu nie ma. Innego Barkenfelde w Prusach Zachodnich nie znamy, więc to najpewniej nasze Barkowo.
 
 ### Kościół, na który czekano kilkanaście lat
 
@@ -480,7 +510,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — Spis: 769 mieszkańców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
+**V 1896** — Gazeta: Semerau odszedł z poczty, najpewniej w naszym Barkowie. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_109_257670/page/n4)
+
 **30 VII 1896** — Grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+
+**7 VII 1897** — Gazeta: Affeldt, właściciel gospody, postrzelił parobka. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2)
+
+**XI 1897** — Gazeta: w Barkowie powstaje młyn spółdzielczy na parę. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1)
 
 **30 IX 1898** — Gazeta: z Barkowa można już zadzwonić do Człuchowa i Debrzna. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -493,6 +529,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1907** — Nowy kościół ewangelicki. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
 **1 XII 1910** — Spis: 811 mieszkańców. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**VII 1911** — Gazeta: Zander sprzedaje majątek Landbankowi. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
 
 **IV 1912** — Schwarz z Koszalina kupuje majątek. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4)
 
@@ -1052,6 +1090,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
    S. 46, poz. 267–270: P. Klemann, Gutsbesitzer; C. Kannenberg, Rentier; Verw. Oberst J. Bruun, geb. v. Leska; V. Rutz, Freischulzenbesitzer. Wszyscy Barkenfelde, po 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 109, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_109_257670/page/n4) · DE  
+   Zmiany na pocztach: „Freiwillig ausgeschieden ist der Postagent Semerau in Barkenfelde (Bez. Bromberg)” — Odczyt ze skanu · XII 2026
+
+114. [„Der Gesellige”, Grudziądz, nr 159, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2) · DE  
+   Wiadomość z Człuchowa z 8 lipca: właściciel gospody Affeldt postrzelił parobka Rotscholla — Odczyt ze skanu · XII 2026
+
+115. [„Der Gesellige”, Grudziądz, nr 221, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740/page/n6) · DE  
+   Ogłoszenie młynarza Jahnkego z „Barkenfelde, Kreis Schlochau”: wiatrak na sprzedaż — Odczyt ze skanu · XII 2026
+
+116. [„Der Gesellige”, Grudziądz, nr 262, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_262_264803/page/n1) · DE  
+   Wiadomość z Człuchowa z 5 listopada: młyn spółdzielczy w Barkenfelde — Odczyt ze skanu · XII 2026
+
+117. [„Der Gesellige”, Grudziądz, nr 72, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_072_260171/page/n4) · DE  
+   „Das Affeldt’sche Grundstück in Barkenfelde” sprzedane w kawałkach. Powiatu nie podano — Odczyt ze skanu · XII 2026
+
+118. [„Der Gesellige”, Grudziądz, nr 108, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_108_260205/page/n5) · DE  
+   Ogłoszenie „B. v. S. Barkenfelde Wpr.”: płatny pobyt dla dwojga dzieci. Powiatu nie podano — Odczyt ze skanu · XII 2026
+
+119. [„Die Presse”, Toruń, nr 166, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 lipca: Zander sprzedaje majątek w Barkenfelde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
