@@ -710,7 +710,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 203 | Pruski kataster podatkowy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
 | 1818 | 248 | 37 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) |
-| przed 1867 | 686 | 76 domów. W młynie dodatkowo 25 osób. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
+| 1864 | 686 | 76 domów. W młynie dodatkowo 25 osób. Druk z 1868 roku. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) |
 | 1867 | 767 | Spis powszechny. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1871 | 782 | 84 domy. 402 ewangelików, 372 katolików, 8 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1878 | 805 | Opis pocztowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=83) |
