@@ -1077,7 +1077,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Heimatkreis Schlochau, Pr. Friedland und umliegende Gemeinden](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
    Barkenfelde w 1939 r.: 2092 ha, 808 mieszkańców, 177 gospodarstw domowych, 49 wybudowań. — Opracowanie wtórne · odczyt XII 2026
 
-67. [The Stars and Stripes, 27 II 1945 (po angielsku)](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) · DE  
+67. [The Stars and Stripes, 27 II 1945 (po angielsku)](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) · EN  
    Depesza z Moskwy z 26 II: zajęcie Debrzna, Barkowa i Peterswalde przecina główną szosę Gdańsk–Kostrzyn. — Tekst rozpoznany maszynowo · XII 2026
 
 68. [Uchwały nr 19 i 20 WRN w Koszalinie z 30 IX 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
@@ -1110,7 +1110,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 77. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie)) · PL  
    Autor podpisuje się Gdaniec, 2007 rok, licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-78. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
+78. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · FR  
    Popularny magazyn w języku francuskim, bez przypisów. 24 II 1945 roku batalion Obitza pod Barkowem. — Tekst rozpoznany maszynowo · XII 2026
 
 79. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
