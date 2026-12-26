@@ -316,7 +316,7 @@ Gazeta podała przykład. Ktoś ze wsi rozmawia z lekarzem albo weterynarzem w�
 
 ### Kolej na papierze
 
-Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała iść przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/), [Słupię](https://adamzorib.github.io/slupia/) i Barkowo, a dalej przez Uniechów i Lędyczek. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapach z lat 1935 i 1938 torów w Barkowie nie ma. [74](http://igrek.amzp.pl/TK25_2369)
+Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Miała iść przez [Dębnicę](https://adamzorib.github.io/debnica/), [Mosiny](https://adamzorib.github.io/mosiny/), Słupię i Barkowo, a dalej przez Uniechów i Lędyczek. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapach z lat 1935 i 1938 torów w Barkowie nie ma. [74](http://igrek.amzp.pl/TK25_2369)
 
 ### Wiosna 1900 roku
 
@@ -476,7 +476,7 @@ Wśród nowych mieszkańców byli Ukraińcy, przesiedleni w 1947 roku z połu
 
 Od 1961 roku msze we wschodnim obrządku odprawiano w kościele w Barkowie. Według innego źródła zaczęło się to rok wcześniej. Księża dojeżdżali z Wałcza, [Białego Boru](https://adamzorib.github.io/bialy-bor/) i Koszalina, wierni z całej okolicy. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Nie zawsze było zgodnie. 12 kwietnia 1969 roku miejscowy proboszcz odmówił przyjezdnemu księdzu klucza. Oddał go dopiero, gdy wstawili się za nim wierni. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) W styczniu 1970 roku urządzono we wsi „małankę”, ukraińską zabawę noworoczną. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70182)
 
-Od 1991 roku grekokatolicy mają własną cerkiew w Człuchowie. Do Barkowa jednak nadal przyjeżdżali. W 2009 roku proboszcz mówił o nich: „bardzo sympatyczni ludzie”, i dodawał, że cieszy się ze wspólnego kościoła. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+Od 1991 roku grekokatolicy mają własną cerkiew w Człuchowie. Do Barkowa jednak nadal przyjeżdżali. W styczniu 2006 roku młodzi grekokatolicy z Barkowa i Człuchowa chodzili po kolędzie. Odwiedzili około 120 domów, także w [Słupi](https://adamzorib.github.io/slupia/#wertep2006). W scenkach o narodzeniu Chrystusa przypominali też o przesiedleniu na „Ziemie Odzyskane”. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566) W 2009 roku proboszcz mówił o nich: „bardzo sympatyczni ludzie”, i dodawał, że cieszy się ze wspólnego kościoła. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Dwie takie same obory
 
@@ -496,6 +496,8 @@ Niedługo później prostowano drogę. Świetlica podobno przeszkadzała, więc 
 
 W 1985 roku zaczęli od nowa. Było ich dwudziestu czterech. Urządzili festyn ze strażakami, na który przyszła prawie cała wieś, i drugi nad jeziorem Biały Zdrój. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
+Na początku lipca 1985 roku gazeta opisała jeszcze jedno spotkanie nad Białym Zdrojem. Na koniec roku szkolnego ponad stu uczniów z siedmiu szkół przyjechało tam na dwudniowy zlot turystyczny. Był turniej rycerski i przeciąganie liny, a wieczorem przy ognisku konkurs na najlepsze naśladowanie odgłosów przyrody. Uczniowie z Barkowa pokazali wesołe skecze. Do zabawy dołączyli młodzi z miejscowego koła Związku Młodzieży Wiejskiej. Wygrała drużyna „Trampki Dionizego” z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Trzecie miejsce zajęła drużyna z Barkowa. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3435)
+
 ### Kamienie dla drogowców
 
 W październiku 1995 roku gazeta pokazała na zdjęciu wytwórnię mas bitumicznych w Barkowie. Robiono w niej asfalt na drogi, od 220 do 250 ton dziennie. Należała do przedsiębiorstwa robót drogowych z Człuchowa. Bazalt przywożono ze Złotoryi. Kamienie polne kupowano na miejscu, po sześć złotych za tonę. Okoliczni rolnicy zwozili ich prawie dwa tysiące ton miesięcznie. Nowością była mieszanka robiona według niemieckiej technologii. Miała chronić drogę przed koleinami. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) Czy to ta sama wytwórnia, która zajęła boisko młodzieży, gazeta nie mówi.
@@ -513,6 +515,12 @@ W piątek 21 listopada 2003 roku poseł Sojuszu Lewicy Demokratycznej spotkał
 Wójta nie było. Dzień wcześniej rozwieszono jego ogłoszenie, że spotkanie „zdaje się mieć wybitnie partyjny i prywatny charakter”. Wójt tłumaczył, że dowiedział się o nim dopiero we wtorek, a na piątek miał już umówione spotkanie w Gdańsku. Niezręcznie byłoby mu też rozmawiać z posłem w prywatnym lokalu. Organizator i poseł odpowiadali, że nie chodzi o partię. „Tu chodzi o dobro wsi”, mówił organizator i dodawał, że gmina wszystko blokuje. Na pytania odpowiadał sekretarz gminy. On i poseł obiecali upominać się o chodnik. Wójt powiedział gazecie, że gmina wstąpiła do stowarzyszenia, które stara się o przebudowę drogi nr 22. Gazeta uznała, że to szansa na chodnik w Barkowie. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
 
 W grudniu 2007 roku gmina zapowiadała, że w następnym roku przy tej drodze będą nowe chodniki w [Chrząstowie](https://adamzorib.github.io/chrzastowo/) i Barkowie. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) W grudniu 2008 roku otwarto przebudowaną drogę od Chrząstowa do [Lędyczka](https://adamzorib.github.io/ledyczek/). Czy powstał przy niej chodnik w Barkowie, gazeta nie napisała. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) W sierpniu 2009 roku gotowa była też droga z Barkowa do [Strzeczony](https://adamzorib.github.io/strzeczona/). Miała 5,6 kilometra i kosztowała 8,33 miliona złotych, z czego 5,9 miliona dała Unia Europejska. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) W projekcie tej drogi były nowe chodniki w Barkowie i Strzeczonie, razem ponad kilometr. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
+
+### Piknik w „Bażantarni”
+
+Myśliwi z koła „Orzeł” mieli pod Barkowem swój ośrodek. Dawniej koło hodowało bażanty w wolierach, czyli dużych klatkach. Ośrodek myśliwi nazwali „Bażantarnią”. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255) [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536) Latem 2007 roku urządzili tam piknik dla rodzin. Kobiety strzelały do baloników. Jedzenie przyrządzono po myśliwsku, ale z wieprzowiny. „O tej porze roku byłoby nam bardzo trudno strzelić jakiegoś dzika”, wyjaśnił człowiek z zarządu koła. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255)
+
+Rok później był już dzik z grilla. Na pikniku było dużo dzieci, więc dla bezpieczeństwa strzelano kulkami z farbą. Kobiety celowały do manekina, który miał na sobie tylko czapkę. Bawiono się do świtu. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536)
 
 ### Po roku 2000
 
@@ -684,6 +692,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1985** — Festyn ze strażakami i drugi nad jeziorem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
+**VII 1985** — Gazeta opisuje zlot turystyczny uczniów nad Białym Zdrojem. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3435)
+
 **X 1995** — Gazeta pisze o skupie kamieni w wytwórni asfaltu. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
 
 **lato 2000** — Obóz w Popradzie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59877)
@@ -695,6 +705,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 XI 2003** — Spotkanie z posłem w sklepie z meblami. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
 
 **VII 2004** — Gazeta pisze o pięćdziesięciu latach Koła Łowieckiego „Orzeł”. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78240)
+
+**I 2006** — Młodzi z Barkowa i Człuchowa kolędują w około 120 domach. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566)
+
+**VIII 2007** — Gazeta opisuje piknik myśliwych pod Barkowem. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255)
 
 **29 XI 2007** — Kościół w rejestrze zabytków, nr A-1819. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1349,6 +1363,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 157. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W trzecim Strzeczona, Barkowo i Uniechów. — Odczyt ze skanu · XII 2026
+
+158. [Głos Pomorza, 1 VII 1985, nr 151 (10277)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3435) · PL  
+   S. 8: „Razem weselej”, zlot szkolnych kół turystycznych nad jeziorem Biały Zdrój. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 I 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81566) · PL  
+   S. 5: „Chodzenie z wertepem”, kolędowanie młodzieży z Człuchowa i Barkowa. — Tekst rozpoznany maszynowo · XII 2026
+
+160. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82255) · PL  
+   S. 7: piknik Koła Łowieckiego „Orzeł” koło Barkowa. — Tekst rozpoznany maszynowo · XII 2026
+
+161. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82536) · PL  
+   S. 14: „Pieczyste z dzika i wielkie strzelanie”, piknik myśliwych pod Barkowem. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
