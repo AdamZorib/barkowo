@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Siedemdziesiąt cztery włóki i kapusta
 
-Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z [Debrzna](https://adamzorib.github.io/debrzno/) do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](http://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
+Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](http://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
 ### Wały na półwyspie
 
@@ -444,7 +444,7 @@ Rolnicy, karczmarze, położna, rybak, młyn i posterunek żandarmerii w Bisku
 
 ### Nocleg w młynie
 
-Rano 13 lutego 1945 roku rodzina, która uciekała przed frontem, musiała opuścić Debrzno. Zabrali ją żołnierze, którzy wieźli amunicję do Barkowa. Jedna z kobiet prowadziła dziennik. Po latach wydrukowało go niemieckie pismo i podpisało imieniem Anita M. „Mamy przyjemny pokój z kilkoma łóżkami”, zapisała. Był to pokój w młynie w Barkowie, u gospodarza Rittkena. [155](https://archive.org/details/courage_202505) Chodzi najpewniej o Georga Ritgena, który miał tam telefon. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+Rano 13 lutego 1945 roku rodzina, która uciekała przed frontem, musiała opuścić [Debrzno](https://adamzorib.github.io/debrzno/#dziennik1945). Zabrali ją żołnierze, którzy wieźli amunicję do Barkowa. Jedna z kobiet prowadziła dziennik. Po latach wydrukowało go niemieckie pismo i podpisało imieniem Anita M. „Mamy przyjemny pokój z kilkoma łóżkami”, zapisała. Był to pokój w młynie w Barkowie, u gospodarza Rittkena. [155](https://archive.org/details/courage_202505) Chodzi najpewniej o Georga Ritgena, który miał tam telefon. [48](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 Wieczorem burmistrz obiecał pomoc. Następnego dnia o dziewiątej zaprzągł konie i zawiózł rodzinę do [Bińcza](https://adamzorib.github.io/bincze/). 16 lutego Anita wróciła na rowerze, bo szukała zgubionego wozu. Dojechała aż do pustego Debrzna. W Barkowie dwaj wojskowi nie chcieli jej uwierzyć, że tam była. Myśleli, że miasto leży już za frontem. Dali jej chleb z serem, wódkę i papierosy. [155](https://archive.org/details/courage_202505) Dalszy ciąg tej podróży jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
