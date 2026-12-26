@@ -160,6 +160,12 @@ Gazeta dodała, że był w kwiecie wieku. I że wystarczyło przed pracą obej
 
 Toruńska gazeta z 14 kwietnia 1869 roku przedrukowała tę wiadomość z grudziądzkiego „Geselligera”. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
 
+### Cztery podpisy na liście
+
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei z Węgorzyna do Chojnic. Na liście jest czworo ludzi z Barkowa, a przy każdym stoi 200 talarów. To właściciel majątku P. Klemann, C. Kannenberg, który żył ze swojego kapitału, właściciel wolnego sołectwa V. Rutz i pani J. Bruun z domu von Leska, wdowa po pułkowniku. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+
+Spis z 1869 roku podaje, że miejscowym towarzystwem rolniczym kierował Rutz. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239) Czy ten sam, nie wiemy, bo imienia tam nie ma. Nie wiemy też, czy ktoś z czworga zapłacił, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale poszła przez [Biskupnicę](https://adamzorib.github.io/biskupnica/#stacja), nie przez Barkowo. [74](http://igrek.amzp.pl/TK25_2369)
+
 ### Wieś w 1871 roku
 
 W grudniu 1867 roku Barkowo miało 767 mieszkańców, a cztery lata później 782. W 1871 roku żyło tu 402 ewangelików, 372 katolików i 8 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Obie grupy były więc prawie równe, a dzieci chodziły do jednej szkoły. [24](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=438) Kościół stał jednak tylko jeden, katolicki.
@@ -447,6 +453,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1867** — Poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332)
 
 **III 1869** — Śmierć gospodarza Berndta w dole marglowym. [21](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282560/page/n1/mode/1up)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Są na niej cztery osoby z Barkowa. [112](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **1871** — 84 domy i 782 mieszkańców. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
@@ -1041,6 +1049,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+112. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 46, poz. 267–270: P. Klemann, Gutsbesitzer; C. Kannenberg, Rentier; Verw. Oberst J. Bruun, geb. v. Leska; V. Rutz, Freischulzenbesitzer. Wszyscy Barkenfelde, po 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
