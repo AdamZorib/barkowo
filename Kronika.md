@@ -344,7 +344,7 @@ Urzędowa wiadomość z 1903 roku o Robercie Richardzie Höhnem. „Barkenfel
 
 ![Kościół Trójcy Świętej](assets/kosciol07.webp)
 
-Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [77](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie))
+Dawny kościół ewangelicki. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [77](https://commons.wikimedia.org/wiki/File:Holy_Trinity_church_in_Barkowo,_Poland.jpg)
 
 ### Kasa i wójt Kaun
 
@@ -1119,7 +1119,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
-77. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/Category:Barkowo_(pomorskie)) · PL  
+77. [Wikimedia Commons, zdjęcie kościoła w Barkowie](https://commons.wikimedia.org/wiki/File:Holy_Trinity_church_in_Barkowo,_Poland.jpg) · PL  
    Autor podpisuje się Gdaniec, 2007 rok, licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
 78. [Axe & Alliés, numer specjalny 1, Des Français dans la SS](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · FR  
