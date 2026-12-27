@@ -18,7 +18,7 @@ Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów 
 
 Ziemia dla proboszcza miała służyć „na cześć Trójcy Świętej, Marii Panny i świętego Bartłomieja”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół w Barkowie do dziś nosi wezwanie Trójcy Świętej, choć jest to już inny budynek. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
-Nowi gospodarze mieli pięć lat wolnych od opłat. Potem co roku na świętego Marcina oddawali od włóki osiem korców żyta, cztery jęczmienia, cztery owsa i dwie kury. Trzy dni w roku pracowali dla zamku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W polskich opracowaniach można przeczytać o czterech korcach żyta. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) W łacińskim tekście jest jednak „octo”, czyli osiem.
+Nowi gospodarze mieli pięć lat wolnych od opłat. Potem co roku na świętego Marcina oddawali od włóki osiem korców żyta, cztery jęczmienia, cztery owsa i dwie kury. Od każdej włóki pracowali też trzy dni w roku dla zamku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W polskich opracowaniach można przeczytać o czterech korcach żyta. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) W łacińskim tekście jest jednak „octo”, czyli osiem.
 
 Karczma miała być we wsi tylko jedna. Należało do niej 12 mórg pola. Najbardziej domowe zdanie dotyczy kawałka ziemi tuż obok. Janek dostał tam dla siebie i swoich spadkobierców bagienko, mniej więcej ćwierć morgi, „na sianie i sadzenie kapusty”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -34,7 +34,7 @@ Komtur i wieś nazywają się tak samo. Starsi autorzy uważali, że wieś dost
 
 ### Młyn dla każdego, kto chce mleć
 
-14 kwietnia 1375 roku następny dokument, tym razem po niemiecku, dostał Ditterich, syn młynarza Clawsa. Mógł spiętrzać wodę, która płynęła z jeziora Swarn, i łowić ryby w młyńskim stawie. Płacił cztery marki rocznie, po jednej co kwartał. Zakon obiecał mu, że nikt nie zabuduje tej wody. Chodziło najpewniej o drugi młyn albo tamę. Za to klientów nikt mu nie ograniczał: mleć mógł u niego „każdy, kto tylko zechce”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+14 kwietnia 1375 roku następny dokument, tym razem po niemiecku, dostał Ditterich, syn młynarza Clawsa. Mógł spiętrzać wodę, która płynęła ze Swarn, najpewniej z jeziora. W młyńskim stawie wolno mu było łowić małym sprzętem. Płacił cztery marki rocznie, po jednej co kwartał. Zakon obiecał mu, że nikt nie zabuduje tej wody. Chodziło najpewniej o drugi młyn albo tamę. Za to klientów nikt mu nie ograniczał: mleć mógł u niego „każdy, kto tylko zechce”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-108)
 
