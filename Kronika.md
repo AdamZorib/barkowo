@@ -380,6 +380,8 @@ Willy Brüssau i Paul Brüssau skończyli progimnazjum w Debrznie, pierwszy w�
 
 W 1903 roku książka adresowa majątków wymieniła w Barkowie cztery duże gospodarstwa. Gustav Streitz miał 131 hektarów i cegielnię, Schmieder 198 hektarów, a wdowa Kaun na młynie 224 hektary. Największe gospodarstwo, 276 hektarów, należało do Richarda Reicha. Było w nim 300 owiec, 40 sztuk bydła, 12 koni i 10 świń. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
+W sierpniu 1909 roku gazeta z Chojnic w ciągu tygodnia podała dwie wiadomości. Bardt sprzedał swoją posiadłość w Barkowie za 120 000 marek. [166](https://pbc.gda.pl/dlibra/publication/edition/41927) Wollenschläger, dawniej z majątku Hammer, kupił majątek w Barkowie za 200 000. [167](https://pbc.gda.pl/dlibra/publication/edition/41930) Kto kupił ziemię od Bardta i od kogo kupił Wollenschläger, gazeta nie napisała.
+
 W lipcu 1911 roku gazeta z Torunia napisała o szybkim zarobku. Zander kupił majątek w Barkowie mniej więcej rok wcześniej za 90 000 marek. Teraz sprzedał go za 150 000. Nowym właścicielem został Landbank, czyli bank ziemski. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
 
 W kwietniu 1912 roku Isenberg sprzedał swój majątek w Barkowie za 380 000 marek. Kupił go Schwarz z Koszalina. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_089_166574/page/n4) Czy były to dawne pola pani von Lieber, nie wiemy. Friedrich Isenberg miał w Barkowie także fabrykę wyrobów z cementu. Sąd wpisał ją do księgi w listopadzie 1908 roku. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WUUXNCIPMS6Z5J55ESCV5IFZPUIFX5Y?issuepage=35) Wykreślił ją 28 czerwca 1912 roku, dwa miesiące po wiadomości o sprzedaży majątku. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIX2UUQO7XJNHY4GFTKL3RLHDEREZLX4?issuepage=21) Jakie to były wyroby, nie wiemy.
@@ -663,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1905** — Spis: 741 mieszkańców. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 **21 III 1907** — Poświęcenie kościoła ewangelickiego. [164](https://pbc.gda.pl/dlibra/publication/edition/29331)
+
+**VIII 1909** — Dwie sprzedaże ziemi, za 120 000 i 200 000 marek. [166](https://pbc.gda.pl/dlibra/publication/edition/41927) [167](https://pbc.gda.pl/dlibra/publication/edition/41930)
 
 **1 XII 1910** — Spis: 811 mieszkańców. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
@@ -1403,6 +1407,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 165. [„Danziger Zeitung”, nr 16331, 28 II 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677931/page/n1) · DE  
    S. 2, wiadomość z Człuchowa z 25 lutego: kradzież pieniędzy kościelnych u Kanitza w Barkowie (Barkenfelde) — Odczyt ze skanu · XII 2026
+
+166. [„Konitzer Tageblatt”, Chojnice, nr 184, 8 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41927) · DE  
+   S. 2, wiadomość z Człuchowa z 5 sierpnia. — Odczyt ze skanu · XII 2026
+
+167. [„Konitzer Tageblatt”, Chojnice, nr 187, 12 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41930) · DE  
+   S. 2, wiadomość z Człuchowa z 9 sierpnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
