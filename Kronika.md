@@ -270,9 +270,9 @@ W 1894 roku młyn w Barkowie trafił na egzamin do berlińskiej Akademii Woje
 
 W czerwcu 1885 roku parobek Gustav Jantz wjechał wozem do jeziora w niebezpiecznym miejscu. „W mgnieniu oka” zniknęły konie, wóz i on sam. Kobiety, które z nim jechały, zdołały się uratować. Ciało parobka znaleziono następnego dnia. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_140_137910/page/n1/mode/1up)
 
-18 stycznia 1893 roku na szosie do Bińcza zginął robotnik Nitz ze Strzeczony. Schodził z wozu, kiedy w plecy uderzył go dyszel następnego. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n4/mode/1up)
+18 stycznia 1893 roku na szosie do [Bińcza](https://adamzorib.github.io/bincze/#wiadomosci89) zginął robotnik Nitz ze Strzeczony. Schodził z wozu, kiedy w plecy uderzył go dyszel następnego. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77411268/page/n4/mode/1up)
 
-30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+30 lipca 1896 roku około szóstej po południu spadł na pola grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up) Ta sama burza przeszła nad [Chrząstowem](https://adamzorib.github.io/chrzastowo/#grad1896).
 
 ### Potrzebny piekarz
 
