@@ -14,6 +14,8 @@ Ludzie mieszkali tu na długo przed założeniem wsi. Około dwóch kilometrów 
 
 3 lutego 1347 roku komtur człuchowski Johannes de Barkenfelde wystawił [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) dla sołtysa. W łacińskim tekście sołtys nazywa się Janco, po polsku powiedzielibyśmy Janek. Dostał 74 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) do zasiedlenia. Osiem z nich mógł zatrzymać dla siebie, cztery przeznaczono dla proboszcza. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-20)
+
 Ziemia dla proboszcza miała służyć „na cześć Trójcy Świętej, Marii Panny i świętego Bartłomieja”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kościół w Barkowie do dziś nosi wezwanie Trójcy Świętej, choć jest to już inny budynek. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
 Nowi gospodarze mieli pięć lat wolnych od opłat. Potem co roku na świętego Marcina oddawali od włóki osiem korców żyta, cztery jęczmienia, cztery owsa i dwie kury. Trzy dni w roku pracowali dla zamku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W polskich opracowaniach można przeczytać o czterech korcach żyta. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) W łacińskim tekście jest jednak „octo”, czyli osiem.
@@ -32,7 +34,9 @@ Komtur i wieś nazywają się tak samo. Starsi autorzy uważali, że wieś dost
 
 ### Młyn dla każdego, kto chce mleć
 
-14 kwietnia 1375 roku następny dokument, tym razem po niemiecku, dostał Ditterich, syn młynarza Clawsa. Mógł spiętrzać wodę płynącą z jeziora Swarne i łowić ryby w młyńskim stawie. Płacił cztery marki rocznie, po jednej co kwartał. Zakon obiecał mu, że nikt nie postawi obok drugiego młyna. Za to klientów nikt mu nie ograniczał: mleć mógł u niego „każdy, kto tylko zechce”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+14 kwietnia 1375 roku następny dokument, tym razem po niemiecku, dostał Ditterich, syn młynarza Clawsa. Mógł spiętrzać wodę, która płynęła z jeziora Swarn, i łowić ryby w młyńskim stawie. Płacił cztery marki rocznie, po jednej co kwartał. Zakon obiecał mu, że nikt nie zabuduje tej wody. Chodziło najpewniej o drugi młyn albo tamę. Za to klientów nikt mu nie ograniczał: mleć mógł u niego „każdy, kto tylko zechce”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-108)
 
 ![„Unsir mole zcum Barkenfelde”](assets/mlyn1375.webp)
 
@@ -41,6 +45,8 @@ Przywilej na młyn, spisany po niemiecku. Pod koniec wymieniono świadków, wśr
 ### Obietnica, że nikt więcej nie będzie mierzył
 
 7 stycznia 1379 roku komtur Konrad von Wallenrode dał sołtysowi Gyrkemu i chłopom połowę dóbr Muckenhol za dwie marki rocznie. Przy okazji okazało się, że wieś uprawia więcej ziemi, niż ma w papierach. Komtur dorzucił tę nadwyżkę i obiecał, że odtąd nikt nie będzie z nimi pól mierzył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dwanaście lat później sam został wielkim mistrzem. To jego nazwisko pożyczył Mickiewicz.
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-124)
 
 ![Połowa dóbr Muckenhol](assets/muckenhol1379.webp)
 
@@ -64,7 +70,7 @@ W połowie szesnastego wieku Barkowo miało własną parafię. Trzydziestu gosp
 
 ### Zasadzka przy młynie
 
-Najgłośniejsza opowieść z Barkowa dotyczy roku 1612. Przez okolicę szli zaciężni żołnierze pułkownika Denhoffa. Nie dostali żołdu, więc rabowali. Chłopi z Barkowa, Chrząstowa, Uniechowa, Biskupnicy i Strzeczony wzięli kosy, siekiery i widły. Ukryli się w zaroślach koło młyna i napadli na nich na grobli. Zginęło 33 żołnierzy. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html)
+Najgłośniejsza opowieść z Barkowa dotyczy roku 1612. Przez okolicę szli zaciężni żołnierze pułkownika Denhoffa. Nie dostali żołdu, więc rabowali. Chłopi z Barkowa, Chrząstowa, Uniechowa, Biskupnicy i Strzeczony wzięli kosy, siekiery i widły. Ukryli się w zaroślach koło młyna i napadli na nich na grobli. Zginęło 33 żołnierzy. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Strona gminy Czarne dodaje do tej listy Bińcze, a do zabitych markietankę. Piszemy o tym w [kronice Biskupnicy](https://adamzorib.github.io/biskupnica/#zasadzka).
 
 Tak podaje opracowanie Adama Kisielowskiego. Nie wskazuje ono jednak dokumentu, z którego pochodzi ta liczba. Szukaliśmy zapisu z epoki i na razie go nie mamy. Traktujemy więc tę historię jako przekaz do potwierdzenia.
 
@@ -143,6 +149,8 @@ W grudniu 1861 roku codzienna poczta z Człuchowa do Debrzna zaczęła jeźdz
 Według rozkładu z 1865 roku dyliżans z Piły odjeżdżał z Barkowa o wpół do drugiej w nocy, a dyliżans z Chojnic o drugiej. Pierwszy był w Chojnicach o wpół do piątej, drugi w Pile dopiero o dziesiątej rano. [17](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=291) Oba wozy mijały się więc gdzieś w pobliżu wsi.
 
 Od października 1867 roku doszła poczta do Czarnego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=332) Semrau, najpewniej ten sam, został później także sołtysem i urzędnikiem stanu cywilnego. W 1878 roku zastąpił go w urzędzie gospodarz Rutz. [22](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=272) Ten sam albo inny Rutz prowadził już wcześniej miejscowe towarzystwo rolnicze. [20](https://www.digitale-sammlungen.de/de/view/bsb10296066?page=239)
+
+Od 16 lipca 1875 roku zmieniono godziny poczty między Debrznem a Czarnem. Rano wóz ruszał z Debrzna o 7.30 i przez Barkowo dojeżdżał do Czarnego o 10.50. Wieczorem wracał. O 18.15 wyjeżdżał z Czarnego, a o 21.35 był w Debrznie. Przestał za to przychodzić posłaniec, który nosił pocztę między Barkowem a Debrznem. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1)
 
 W maju 1896 roku gazeta podała, że Semerau, który prowadził pocztę w Barkenfelde, odszedł z własnej woli. Zamiast powiatu wymieniła tylko okręg pocztowy, Bydgoszcz. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_109_257670/page/n4) Należał do niego także nasz powiat, więc to najpewniej Barkowo. Imienia nie ma. Dlatego nie wiemy, czy to ten sam człowiek, który przejął pocztę ponad trzydzieści lat wcześniej.
 
@@ -237,6 +245,10 @@ Koniec listu z Afryki. Pod nim gazeta dodała, że Streitz i Hilgendorff pojec
 Ta ziemia nie była niczyja. Stacja Dunda stała w Usaramo, kraju ludu Zaramo. W 1885 roku wysłannik towarzystwa kolonialnego podpisał tam 25 umów o oddaniu ziemi. Sam przyznał, że ludzie, którzy je podpisali, nawet w przybliżeniu ich nie rozumieli. [129](https://de.wikipedia.org/wiki/Usaramo_(Landschaft))
 
 Latem 1887 roku gazeta wymieniła rolnika Hilgendorffa na innej stacji. To najpewniej ten sam człowiek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5BOUXUE62HYHR5C6EDRDX25IAVXZXD42?issuepage=3) W 1888 roku ludzie na wybrzeżu wystąpili przeciw rządom towarzystwa. Niemcy stłumili powstanie siłą. Zginęło kilka tysięcy osób. [130](https://de.wikipedia.org/wiki/Aufstand_der_ostafrikanischen_K%C3%BCstenbev%C3%B6lkerung) W 1898 roku gazeta żałowała, że przez to powstanie przepadło, co zaczęli Hilgendorff i Streitz. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IECM625RDZW3KVMD3KRU3L7BI6YSUNVF?issuepage=10) Co było dalej z rodziną Streitza, nie wiemy. W 1903 roku majątek w Barkowie miał Gustav Streitz. [120](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) Czy był krewnym Leo, też nie wiemy.
+
+### Pieniądze kościoła w szafie
+
+W nocy z 24 na 25 lutego 1887 roku w Barkowie okradziono gospodarza Kanitza. Należał do rady parafialnej i trzymał u siebie pieniądze kościoła. Złodzieje wybili kawałek ściany, weszli do środka i włamali się do szafy. Zabrali około 400 marek. [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677931/page/n1) Gazeta nie napisała, którego kościoła. We wsi stał wtedy tylko katolicki, [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up) więc to najpewniej jego pieniądze. Czy złodziei złapano, nie wiemy.
 
 ### Dwaj nauczyciele
 
@@ -334,9 +346,13 @@ Ewangelicy z Barkowa należeli kolejno do parafii w Bińczu i w [Olszanowie](
 
 Opis pięciu wsi połączonych w jedną parafię. Ostatnie zdanie mówi o ciasnej sali w katolickiej szkole. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
-Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. Pastor Zollenkopf odszedł, zanim go zbudowano. 7 sierpnia 1898 roku w Kisielicach, wtedy Freystadt, uroczyście wprowadzono go na nowe stanowisko. Został tam drugim duchownym. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi stał kościół katolicki, a w żadnej ewangelicki. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up)
+Parafia kupiła plac i wybudowała plebanię. W 1897 roku stowarzyszenie z innego powiatu dorzuciło 400 marek na spłatę długu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500/page/n1/mode/1up) W październiku tego roku gazeta zapowiedziała, że „dzięki łasce cesarza” budowa kościoła jest już bliska. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_232_264755/page/n1) Nie była. Na kościół wciąż brakowało pieniędzy. Pastor Zollenkopf odszedł, zanim go zbudowano. 7 sierpnia 1898 roku w Kisielicach, wtedy Freystadt, uroczyście wprowadzono go na nowe stanowisko. Został tam drugim duchownym. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_185_259243/page/n4) W maju 1900 roku gazeta przypomniała, że starania trwają od dziewięciu lat, a powiat człuchowski jest wprawdzie największy w prowincji, ale i najbiedniejszy. W każdej z czterech dużych wsi parafii stał kościół katolicki, a nigdzie, jak pisała, nie było „godnego” kościoła ewangelickiego. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1/mode/1up) W [Biskupnicy](https://adamzorib.github.io/biskupnica/#gaf1896) ewangelicy mieli jednak jakiś kościół już w sierpniu 1896 roku. Gazeta o nim nie wspomniała.
 
-Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W marcu 1903 roku gazeta podała, że jej pastorem zostaje Robert Richard Höhne. Dotąd był tu duchownym pomocniczym. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Pod koniec tego roku parafia dostała 150 marek od Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. [150](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4) Za rok budowy kościoła uznaje się 1907. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Niektóre opracowania podają 1917, ale nie pasuje to do daty organów. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+Zgodzono się wtedy zbierać na Barkowo w całej prowincji. W 1902 roku powstała pełna parafia. W marcu 1903 roku gazeta podała, że jej pastorem zostaje Robert Richard Höhne. Dotąd był tu duchownym pomocniczym. [148](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n1) W listopadzie 1905 roku szukano stolarza, który zrobi drzwi, okna i ławki. W 1906 roku warsztat z Elbląga zbudował organy. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html) Pod koniec tego roku parafia dostała 150 marek od Towarzystwa Gustawa Adolfa, które wspierało ubogie parafie ewangelickie. [150](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592505/page/n4)
+
+Kościół poświęcono w czwartek 21 marca 1907 roku. Zrobił to generalny superintendent Döblin z Gdańska, zwierzchnik pastorów w całej prowincji. Nad ulicami wisiały girlandy. Ludzie zebrali się w szkole ewangelickiej, gdzie krótko przemówił dawny pastor Zollenkopf. Potem w pochodzie poszli do kościoła. Śpiewał chór seminarium z Debrzna, a kazanie wygłosił Höhne. Na obiedzie były 53 osoby. Jedzenie dostarczył hotelarz Curt Oloff z Debrzna. [164](https://pbc.gda.pl/dlibra/publication/edition/29331)
+
+Niektóre opracowania podają, że kościół stoi od 1917 roku. [8](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) To pomyłka o dziesięć lat. Gazeta opisała poświęcenie trzy dni po nim. [164](https://pbc.gda.pl/dlibra/publication/edition/29331)
 
 ![Nowy pastor](assets/u_hoehne1903.webp)
 
@@ -614,6 +630,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VIII 1886** — Leo Streitz pisze list z afrykańskiego „Barkenfelde”. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCQXFBY3LT7ICX4SYOC6VHCSPCQ2MPVV?issuepage=2)
 
+**24/25 II 1887** — W nocy złodzieje zabierają Kanitzowi około 400 marek kościelnych pieniędzy. [165](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677931/page/n1)
+
 **18 VIII 1887** — Robert Caspary bada jeziora. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 **12–14 XI 1891** — Agent chce sprzedać majątek pani von Lieber, w całości albo w kawałkach. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_257_245833/page/n5)
@@ -644,7 +662,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1905** — Spis: 741 mieszkańców. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-**1907** — Nowy kościół ewangelicki. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
+**21 III 1907** — Poświęcenie kościoła ewangelickiego. [164](https://pbc.gda.pl/dlibra/publication/edition/29331)
 
 **1 XII 1910** — Spis: 811 mieszkańców. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
@@ -817,7 +835,7 @@ Młyn działał już w 1375 roku. Tu miała się rozegrać zasadzka z 1612 r
 
 Wielkie Jezioro, nazywane też Wieldządzem. W 1887 roku kwitła w nim lobelia. Na półwyspie leży grodzisko. [29](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
-### Podlasie (Schildberg)
+### Kamień (Schildberg)
 
 Dwór należący do okręgu Barkowa. W 1893 roku także do nowej parafii ewangelickiej. [25](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=547) [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
 
@@ -1377,6 +1395,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 162. [„Głos Koszaliński”, nr 337 (5730), 4 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70647) · PL  
    S. 5: rozmowy przed powiatową konferencją partii w Człuchowie, pracownik PGR w Buchowie. — Tekst rozpoznany maszynowo · XII 2026
 
+163. [„Danziger Zeitung”, nr 9208, 7 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1) · DE  
+   Poczty, które przestają jeździć 15 lipca 1875 roku, i godziny nowych od 16 lipca. — Odczyt ze skanu · XII 2026
+
+164. [„Konitzer Tageblatt”, Chojnice, nr 71, 24 III 1907](https://pbc.gda.pl/dlibra/publication/edition/29331) · DE  
+   S. 2, wiadomość z Barkowa z 22 marca: poświęcenie kościoła w czwartek, goście, pochód ze szkoły, obiad na 53 osoby. — Odczyt ze skanu · XII 2026
+
+165. [„Danziger Zeitung”, nr 16331, 28 II 1887, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81677931/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa z 25 lutego: kradzież pieniędzy kościelnych u Kanitza w Barkowie (Barkenfelde) — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Zasadzkę z 1612 roku i dzieje parafii przed 1772 rokiem znamy tylko z opracowań. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 2007 roku, autor podpisuje się Gdaniec, Wikimedia Commons, licencja CC BY-SA 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Zasadzkę z 1612 roku i dzieje parafii przed 1772 rokiem znamy tylko z opracowań. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 2007 roku, autor podpisuje się Gdaniec, Wikimedia Commons, licencja CC BY-SA 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Barkowa, w: Ziemia Czarne, https://adamzorib.github.io/barkowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
