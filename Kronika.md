@@ -428,6 +428,10 @@ Wilhelm Latz z 43. pułku piechoty jest na listach trzy razy. W grudniu 1914 i
 
 ## 1918–1945 · Czterdzieści dwa telefony
 
+### Zbiegły jeniec
+
+W lipcu 1917 roku gazeta napisała o gospodarzu Pöplau z Barkowa. Próbował zatrzymać rosyjskiego jeńca, który uciekł z obozu w Pile, i powalił go na ziemię. Jeniec pchnął go nożem w brzuch i zniknął w lesie. Rannego odwieziono do domu. [170](https://polona.pl/preview/41861fdc-3ec9-4418-b499-da0368bcde17) Co było z nim dalej, nie wiemy.
+
 ### Za ciężki na górki
 
 Po pierwszej wojnie majątek Ritgena w Barkowie dawał ogłoszenia do berlińskiej gazety dla rolników. W lutym 1919 roku sprzedawał łubin i sporek do siewu oraz sadzonki żywokostu. Żywokost miał dawać dużo paszy dla świń, krów i koni. Tysiąc sadzonek kosztowało 12 marek. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQU2NES2UZEM2ZKGR4PK4IFCLKKXBNU?issuepage=8)
@@ -691,6 +695,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 II 1913** — Kasa ma nowego przewodniczącego, Ernsta Panknina. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40)
 
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
+
+**VII 1917** — Gazeta pisze o gospodarzu, którego zbiegły jeniec ranił nożem. [170](https://polona.pl/preview/41861fdc-3ec9-4418-b499-da0368bcde17)
 
 **16 VI 1925** — Spis: 801 mieszkańców. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/barkowo.html)
 
@@ -1433,6 +1439,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 169. [„Danziger Zeitung”, nr 14682, 20 VI 1884, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1) · DE  
    Wystawa w Człuchowie 18 czerwca: nagroda za maszyny i narzędzia rolnicze dla Karowa z Barkowa. — Odczyt ze skanu · I 2027
+
+170. [„Kurjer Poznański”, 19 VII 1917](https://polona.pl/preview/41861fdc-3ec9-4418-b499-da0368bcde17) · PL  
+   Obraz 6, „Walka z jeńcem”: gospodarz Pöplau z Barkowa ranny nożem. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
