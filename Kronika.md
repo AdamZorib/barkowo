@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Siedemdziesiąt cztery włóki i kapusta
 
-Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z [Człuchowa](https://adamzorib.github.io/czluchow/) do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](http://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
+Barkowo leży w dolinie, którą płynie strumień. Po obu jego stronach ciągną się dwa rzędy domów. Na środku wsi krzyżują się drogi z Człuchowa do Wałcza i z Debrzna do Czarnego. Do 1945 roku nazywała się Barkenfelde. [74](http://igrek.amzp.pl/TK25_2369) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0009_NDIGCZAS038538_106406090/page/n1/mode/1up)
 
 ### Wały na półwyspie
 
@@ -216,6 +216,10 @@ Dziesięć lat później jest o 149 osób mniej. [35](https://www.digitale-sam
 
 Język polski prawie zanikł. W 1910 roku podało go trzynaście osób, a dwa języki 26. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [86](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n62/mode/1up) Polski badacz Stefan Ramułt doliczył się pod koniec dziewiętnastego wieku 22 Kaszubów. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
+### Nagroda obok wielkich fabryk
+
+18 czerwca 1884 roku w Człuchowie była [wystawa zwierząt i maszyn rolniczych](https://adamzorib.github.io/czluchow/#wystawa1884). Przyjechały duże firmy, między innymi z Berlina i Tczewa. Nagrodę za maszyny i narzędzia dostał też Karow z Barkowa. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1) Co pokazał i kim był z zawodu, gazeta nie napisała.
+
 ### Białe jagody
 
 W 1885 roku nauczyciel Sommer znalazł koło Barkowa białe jagody. To były zwykłe czarne jagody, tylko bez barwnika. Nie były chore i smakowały tak samo. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TGW2YY3A7L4PW35A3474LB5EMCUXDMW?issuepage=10)
@@ -270,7 +274,7 @@ W listopadzie 1891 roku agent ze Złotowa ogłosił w gazecie, że sprzeda ma
 
 ### Pszczoły i kandydat
 
-W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wyniku nie znamy.
+W styczniu 1893 roku powstało towarzystwo pszczelarskie. Kierował nim nauczyciel z Bińcza, pomagał mu nauczyciel z Chrząstowa. Z Barkowa byli w zarządzie Rutz i Pöpplau. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.018.10605978/page/n1/mode/1up) W tym samym roku katolicka partia Centrum wystawiła Rutza z Barkowa w wyborach do sejmu pruskiego. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_253_246327/page/n1/mode/1up) Wiosną 1894 roku posłem z tego samego okręgu był [Hilgendorff z Płaszczycy](https://adamzorib.github.io/przechlewo/#kolej1895). W 1898 roku okręg [wybierał jednak dwóch posłów](https://adamzorib.github.io/pawlowko/#wybory), więc nie wiemy, czy Rutz też się dostał.
 
 W 1925 roku kołem pszczelarzy z Barkowa kierował leśniczy Röpke z [Bińcza](https://adamzorib.github.io/bincze/). [107](https://archive.org/details/mab-15/page/n72)
 
@@ -289,6 +293,12 @@ W czerwcu 1885 roku parobek Gustav Jantz wjechał wozem do jeziora w niebezpi
 ### Potrzebny piekarz
 
 W czerwcu 1894 roku w gazecie ukazało się ogłoszenie dla piekarzy. Dobry piekarz znajdzie w Barkowie pewnych klientów i dobry zarobek, bo nie ma tu jeszcze konkurencji. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_130_246902/page/n7) Kto je dał, nie napisano. Czy ktoś przyjechał, nie wiemy.
+
+### Ulice jak wąwozy
+
+W piątek 21 maja 1897 roku po południu nad Barkowem przeszła burza z gradem i ulewą. Woda zniszczyła pola i ogrody, najbardziej kiełkujące zboże jare i ziemniaki. Niektóre ulice wyglądały potem jak wąwozy. W piwnicach stała woda. Gospodyniom zginęły kurczęta i młode kaczki. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528336/page/n4)
+
+O mało nie utonął uczeń, którego gazeta nazywa U. Uratował go E. Niesler. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528336/page/n4)
 
 ### Strzał przy wypłacie
 
@@ -622,6 +632,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 V 1883** — Powstaje kasa pożyczkowa. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2RZI2USAAXZEHME5M5RFO5JQJP3ZD6IG?issuepage=10)
 
+**18 VI 1884** — Karow z Barkowa dostaje nagrodę na wystawie w Człuchowie. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1)
+
 **III 1885** — Owce mleczne zarządcy Streitza. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81670141/page/n1/mode/1up)
 
 **VI 1885** — Parobek Gustav Jantz tonie z wozem w jeziorze. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_140_137910/page/n1/mode/1up)
@@ -647,6 +659,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 769 mieszkańców. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **30 VII 1896** — Grad wielkości kurzych jaj. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72283417/page/n1/mode/1up)
+
+**21 V 1897** — Burza z gradem. E. Niesler ratuje ucznia od utonięcia. [168](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528336/page/n4)
 
 **7 VII 1897** — Gazeta: Affeldt, właściciel gospody, postrzelił parobka. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_159_264644/page/n2)
 
@@ -1413,6 +1427,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [„Konitzer Tageblatt”, Chojnice, nr 187, 12 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41930) · DE  
    S. 2, wiadomość z Człuchowa z 9 sierpnia. — Odczyt ze skanu · XII 2026
+
+168. [„Danziger Zeitung”, dodatek do nr 22589, 27 V 1897, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528336/page/n4) · DE  
+   Wiadomość z Barkowa z 24 maja: burza z gradem w piątek, E. Niesler ratuje ucznia. — Odczyt ze skanu · I 2027
+
+169. [„Danziger Zeitung”, nr 14682, 20 VI 1884, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1) · DE  
+   Wystawa w Człuchowie 18 czerwca: nagroda za maszyny i narzędzia rolnicze dla Karowa z Barkowa. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
